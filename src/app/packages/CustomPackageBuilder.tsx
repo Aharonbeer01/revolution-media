@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState, FormEvent } from "react";
+import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 
 /* ------------------------------------------------------------------ */
@@ -9,16 +10,16 @@ import { Button } from "@/components/ui/Button";
 
 const foundations = [
   {
-    id: "organic",
-    label: "Organic Foundation",
+    id: "visibility",
+    label: "Visibility",
     description:
-      "Social media management, content, and reporting. The equivalent of our Visibility package as your starting point.",
+      "Build awareness and attract the right guests. Strategic content, social media management, optimised listings, and monthly reporting.",
   },
   {
-    id: "paid",
-    label: "Paid Ads Foundation",
+    id: "boost",
+    label: "Boost",
     description:
-      "Campaign management with conversion tracking from day one. The equivalent of our Boost package as your starting point.",
+      "Go further with expanded support across more channels. Everything in Visibility, plus paid campaign management, email marketing, and guest journey optimisation.",
   },
 ] as const;
 
@@ -84,6 +85,15 @@ const addOnShortLabels: Record<string, string> = {
   "Content Calendar & Scripts": "Content Calendar & Scripts",
   "Ad Campaign Setup": "Ad Campaign Setup",
   "Google Business Profile Overhaul": "GBP Overhaul",
+};
+
+// Add-ons that have a service page worth reading before choosing.
+const optionLinks: Record<string, string> = {
+  "Photography bundle (South Africa only)": "/services/content-creation",
+  "Remote Content System (international-friendly: content calendars, shot guides, and remote creative direction; your team films on a phone)":
+    "/services/content-creation#remote-content-system",
+  "Video production by Revolution Motion (South Africa only)":
+    "/services/content-creation",
 };
 
 const roomBands = [
@@ -381,6 +391,14 @@ export function CustomPackageBuilder() {
                           />
                           <span className="leading-relaxed">{option}</span>
                         </label>
+                        {optionLinks[option] && (
+                          <Link
+                            href={optionLinks[option]}
+                            className="ml-7 mt-1 inline-block text-xs font-medium text-gold underline underline-offset-2 hover:text-gold-deep"
+                          >
+                            Learn more
+                          </Link>
+                        )}
                       </li>
                     );
                   })}
@@ -608,7 +626,8 @@ export function CustomPackageBuilder() {
           <Button
             type="submit"
             variant="primary"
-            className={`w-full ${!canSubmit ? "cursor-not-allowed opacity-60" : ""}`}
+            disabled={!canSubmit}
+            className="w-full"
           >
             {status === "sending" ? "Sending..." : "Send My Custom Package Request"}
           </Button>

@@ -20,6 +20,7 @@ interface ButtonAsButton extends ButtonBaseProps {
   href?: never;
   onClick?: () => void;
   type?: "button" | "submit";
+  disabled?: boolean;
 }
 
 type ButtonProps = ButtonAsLink | ButtonAsButton;
@@ -55,11 +56,15 @@ export function Button({
     );
   }
 
+  const disabled = (props as ButtonAsButton).disabled;
+
   return (
     <button
       type={(props as ButtonAsButton).type || "button"}
       onClick={(props as ButtonAsButton).onClick}
-      className={classes}
+      disabled={disabled}
+      aria-disabled={disabled || undefined}
+      className={`${classes}${disabled ? " cursor-not-allowed opacity-60" : ""}`}
       data-track={dataTrack}
     >
       {children}
