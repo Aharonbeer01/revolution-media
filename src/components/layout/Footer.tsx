@@ -1,6 +1,6 @@
 import Link from "next/link";
-import Image from "next/image";
 import { Container } from "@/components/ui/Container";
+import { Wordmark } from "./Wordmark";
 import { blogCategories } from "@/lib/blog-categories";
 import { SOCIAL_LINKS } from "@/lib/constants";
 import { PreferredSourceButton } from "@/components/seo/PreferredSourceButton";
@@ -40,19 +40,9 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-5">
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <Link href="/" className="inline-flex items-center gap-2">
-              <Image
-                src="/images/logo/r-monogram-180.png"
-                alt="Revolution Media"
-                width={40}
-                height={40}
-                className="h-10 w-10"
-              />
-              <span className="text-lg font-bold text-soft-white">Revolution Media</span>
-            </Link>
+            <Wordmark variant="dark" />
             <p className="mt-4 text-sm text-soft-white/60">
               Digital marketing built exclusively for travel &amp; hospitality.
-              More guests. Fewer commissions.
             </p>
             <div className="mt-6 flex gap-4">
               <a
