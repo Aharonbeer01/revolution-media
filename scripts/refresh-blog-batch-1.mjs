@@ -79,6 +79,23 @@ function setText(block, s) {
   block.children = [{ _type: "span", _key: key(), text: s, marks: [] }];
 }
 
+/**
+ * In the one block linking to `href`, replace the sentence `from` (plain text,
+ * link text included) with `to`, dropping the link. Only for blocks whose
+ * sole mark is that link, so no other formatting is lost.
+ */
+function stripDeadLink(body, href, from, to) {
+  const hits = body.filter((b) => b._type === "block" && (b.markDefs || []).some((m) => m.href === href));
+  if (hits.length !== 1) fail(`stripDeadLink: ${href} found in ${hits.length} blocks`);
+  const block = hits[0];
+  const linkKeys = block.markDefs.filter((m) => m.href === href).map((m) => m._key);
+  const otherMarks = block.children.some((c) => (c.marks || []).some((m) => !linkKeys.includes(m)));
+  if (block.markDefs.length !== linkKeys.length || otherMarks) fail(`stripDeadLink: ${href} block has other marks`);
+  const t = text(block);
+  if (t.split(from).length !== 2) fail(`stripDeadLink: sentence not found once for ${href}`);
+  setText(block, t.replace(from, to));
+}
+
 function insertAfter(body, block, ...blocks) {
   const i = body.indexOf(block);
   if (i === -1) fail("insertAfter: anchor block not in body");
@@ -261,6 +278,20 @@ const POSTS = {
     replaceIn(startsWith(b, "Yes, for one modern reason above the old ones"),
       "substantially powers ChatGPT search and Copilot",
       "powers Copilot, DuckDuckGo and Yahoo, and is one of the sources behind ChatGPT search");
+    // Change 6 (owner decision, 8 Dec): the Bing, Apple and Clarity guides were
+    // planned for Batches 8 and 9 and never written. Strip the three forward
+    // links and the "coming" wording until they exist.
+    stripDeadLink(b, "/blog/bing-for-hotels",
+      "The full walkthrough is coming in our dedicated Bing guide, but the verification and sitemap alone close most of the gap.",
+      "The verification and sitemap alone close most of the gap.");
+    stripDeadLink(b, "/blog/apple-business-connect-hotels",
+      " Our Apple Business walkthrough covers every step.", "");
+    stripDeadLink(b, "/blog/microsoft-clarity-for-hotels",
+      " Full guide coming in our Clarity for hotels post.", "");
+    replaceIn(startsWith(b, "Keep the Google foundation, then spend one hour"),
+      " The next three posts in this series walk through each one step by step.", "");
+    if (JSON.stringify(b).match(/bing-for-hotels|apple-business-connect-hotels|microsoft-clarity-for-hotels/))
+      fail("a dead link survived");
   },
 };
 
