@@ -292,6 +292,11 @@ const POSTS = {
       " The next three posts in this series walk through each one step by step.", "");
     if (JSON.stringify(b).match(/bing-for-hotels|apple-business-connect-hotels|microsoft-clarity-for-hotels/))
       fail("a dead link survived");
+    // Change 7 (owner decision, 8 Dec): two leftovers of the old Bing claim.
+    setCell(tableAfter(b, "The Forgotten Channels, Ranked"), "Bing Webmaster Tools + Bing Places", 1,
+      "The index behind ChatGPT search, Copilot, DuckDuckGo, Yahoo",
+      "The index behind Copilot, DuckDuckGo and Yahoo, and one source for ChatGPT search");
+    setText(find(b, (t) => t === "Not from Google.", "intro hook"), "Not where most hotel marketers assume.");
   },
 };
 
