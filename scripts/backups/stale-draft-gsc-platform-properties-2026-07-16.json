@@ -1,0 +1,658 @@
+{
+  "_createdAt": "2026-07-16T15:02:02Z",
+  "_id": "drafts.post-google-search-console-platform-properties-hotels",
+  "_rev": "RBIRsGiM9cVbQ5zD8qKv2v",
+  "_type": "post",
+  "_updatedAt": "2026-07-16T15:02:02Z",
+  "author": "Revolution Media",
+  "body": [
+    {
+      "_key": "cnw2gn9s",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "jsbj3xui",
+          "_type": "span",
+          "marks": [],
+          "text": "Every hotelier who has ever questioned the value of social media just received an answer from an unexpected source: Google."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "x9x8g8r6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ngpitmgk",
+          "_type": "span",
+          "marks": [],
+          "text": "In July 2026, Google launched platform properties in Search Console, a new property type that lets you connect your Instagram, TikTok, X, and YouTube accounts and see how that content performs in Google Search and Discover. Which searches surface your Reels. How many people saw your TikToks in results. How many clicked. For a decade, the search performance of social content was a black box. It just opened."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "uqflv350",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "zj4bvajg",
+          "_type": "span",
+          "marks": [],
+          "text": "For hospitality brands, which pour effort into exactly these platforms, this is not a minor analytics update. It is the missing measurement layer, and being early to it is an advantage. Here is the full picture."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "dsohiqw2",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7828k1we",
+          "_type": "span",
+          "marks": [],
+          "text": "What Are Platform Properties in Google Search Console?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "3fynbffn",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "xe97inyt",
+          "_type": "span",
+          "marks": [],
+          "text": "Until now, Search Console only understood websites: properties you own and verify at the domain level. Platform properties break that pattern. You can now add a social account as its own property, even though you do not own instagram.com or tiktok.com, and Google reports how that account's content performs in its search results."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "35hs86u7",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "npesbsv8",
+          "_type": "span",
+          "marks": [],
+          "text": "Four platforms are supported at launch: Instagram, TikTok, X, and YouTube. Each account you connect becomes its own property with its own reports:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ju1o99vq",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "17eullc6",
+          "_type": "span",
+          "marks": [],
+          "text": "Performance report: total clicks, impressions, click-through rate, and position for your content in Google Search, filterable to see which posts and which search queries drive the traffic, with export available"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "sfxblzo8",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "skecp8lb",
+          "_type": "span",
+          "marks": [],
+          "text": "Insights report: a high-level view of traffic trends, top-performing posts, and how people discover your account through Google"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0jsnc4ow",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "s79ym71z",
+          "_type": "span",
+          "marks": [],
+          "text": "Worth knowing: Google experimented with surfacing social channel data inside Search Console Insights in late 2025, and platform properties are the full realisation of that idea. They are also distinct from Search profiles, Google's public-facing creator pages. Platform properties are pure analytics."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "kyyjd21r",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ifvw9znb",
+          "_type": "span",
+          "marks": [],
+          "text": "Why This Matters for Hotels Specifically"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "z39er6pz",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "djosk6wc",
+          "_type": "span",
+          "marks": [],
+          "text": "Three reasons this lands harder in hospitality than almost any other industry."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "qdgmizz4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "4bniff4h",
+          "_type": "span",
+          "marks": [],
+          "text": "First, travellers already search this way. A meaningful share of accommodation discovery now starts on social platforms or surfaces social content in Google results: room tours, guest videos, destination Reels. Your social content has been ranking in Google searches without you being able to see it."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "krxldvb4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "3j7s3onl",
+          "_type": "span",
+          "marks": [],
+          "text": "Second, it ends the ROI stalemate. The oldest objection to social investment is that it cannot be measured beyond likes. Now the content your team produces feeds the same measurement conversation as your website: real queries, real impressions, real clicks. It slots directly into the dashboard from our "
+        },
+        {
+          "_key": "w82l2sjd",
+          "_type": "span",
+          "marks": [
+            "5zrcosg8"
+          ],
+          "text": "hotel marketing ROI guide"
+        },
+        {
+          "_key": "z7tonnsv",
+          "_type": "span",
+          "marks": [],
+          "text": "."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "5zrcosg8",
+          "_type": "link",
+          "href": "/blog/measure-hotel-marketing-roi"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "6qlyze0f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "46cjxemm",
+          "_type": "span",
+          "marks": [],
+          "text": "Third, it reveals demand you did not know you had. When the query report shows searches like your lodge's name plus honeymoon, or your region plus where to stay, surfacing your Instagram content, you are looking at booking intent, mapped to content you already know how to make."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "u44fuiss",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "8k41zkvu",
+          "_type": "span",
+          "marks": [],
+          "text": "How to Add Instagram and TikTok to Google Search Console"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "acjny8a4",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "fg34jxca",
+          "_type": "span",
+          "marks": [],
+          "text": "Setup takes minutes per account:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ru8bafg9",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "1prrxam4",
+          "_type": "span",
+          "marks": [],
+          "text": "Sign in to Google Search Console with the Google account you want to manage reporting under."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "je64wete",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "mcp5pw86",
+          "_type": "span",
+          "marks": [],
+          "text": "Open the property selector (the dropdown in the top left) and click Add property."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "ka5wn0wh",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "nu321af2",
+          "_type": "span",
+          "marks": [],
+          "text": "Choose the platform: Instagram, TikTok, X, or YouTube."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8nvq612p",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "rpbutkx7",
+          "_type": "span",
+          "marks": [],
+          "text": "Follow the on-screen steps to sign in to that social account and authorise the connection. This is how Google verifies you own the account."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "kvgokdlp",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "22wgvmrw",
+          "_type": "span",
+          "marks": [],
+          "text": "Repeat for each account. Every profile becomes its own separate property, so a lodge with an Instagram and a TikTok adds two."
+        }
+      ],
+      "level": 1,
+      "listItem": "number",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "0m3bbjlx",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "pa01en61",
+          "_type": "span",
+          "marks": [],
+          "text": "Three practical notes. The rollout is gradual, so if the platform options have not appeared in your account yet, check back rather than assuming an error. Data collects from the time you connect, so add your accounts now to start building history even if you will only analyse it later. And ownership is re-checked periodically: if the social login expires, reporting pauses until you re-verify, after which your data is intact."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "gv7fvguw",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "xr7ykul0",
+          "_type": "span",
+          "marks": [],
+          "text": "What It Shows, and What It Does Not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "ts8qbixg",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bo0gplqq",
+          "_type": "span",
+          "marks": [],
+          "text": "Platform properties measure one thing: how your content performs on Google Search and Discover. Impressions count when your content appears in results, including Instagram Stories, and clicks count when a searcher opens it, including video plays in Google's own viewer."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "bfuvi7yn",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "x5b2kow4",
+          "_type": "span",
+          "marks": [],
+          "text": "What it does not show is in-platform performance: TikTok views, Instagram reach, follower growth, or engagement. Your native platform analytics still own that. Think of it as a new window, not a replacement dashboard. Facebook and LinkedIn are also not included at launch, so measurement for those channels stays as it was."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "1hj9jeqc",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "7qbxr60y",
+          "_type": "span",
+          "marks": [],
+          "text": "How Hotels Should Actually Use It"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "4utpjku6",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "la2bb7yb",
+          "_type": "span",
+          "marks": [],
+          "text": "Treat the query data as a content brief. Once a month, open each platform property and ask three questions. Which searches surface our content? Make more content that answers those exact queries, using the five-pillar system from our "
+        },
+        {
+          "_key": "29p04s3d",
+          "_type": "span",
+          "marks": [
+            "2e7nj232"
+          ],
+          "text": "content creation guide"
+        },
+        {
+          "_key": "sawgppnf",
+          "_type": "span",
+          "marks": [],
+          "text": ". Which posts earn impressions but no clicks? Their thumbnails, captions, or hooks need work, because Google is offering visibility your content is not converting. And which queries surface our social content but not our website? Those are pages your site is missing, and your blog should fill them."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "2e7nj232",
+          "_type": "link",
+          "href": "/blog/hotel-content-creation-drives-bookings"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "di15jhhs",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "onfc11vf",
+          "_type": "span",
+          "marks": [],
+          "text": "Then close the loop commercially: content that ranks for a booking-intent query should always carry a path to book, per the make-every-piece-bookable mechanics we use across "
+        },
+        {
+          "_key": "cvh43bxe",
+          "_type": "span",
+          "marks": [
+            "vux9z8m6"
+          ],
+          "text": "our social strategy work"
+        },
+        {
+          "_key": "9gt4kdd2",
+          "_type": "span",
+          "marks": [],
+          "text": ". Visibility is the input. Direct bookings remain the score."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "vux9z8m6",
+          "_type": "link",
+          "href": "/blog/tiktok-marketing-hotels-vs-instagram"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "zbwgj6ng",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "bfldizkw",
+          "_type": "span",
+          "marks": [],
+          "text": "What This Signals About Where Search Is Going"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "cjcwzhtv",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "qqlnh764",
+          "_type": "span",
+          "marks": [],
+          "text": "Zoom out and the feature is a statement of direction. Google building first-class analytics for content it does not host is an admission that discovery no longer belongs to websites alone: a traveller's journey now runs through short video, social profiles, AI assistants, and search results interchangeably, and Google intends to measure all of it. For hotels, the strategic read is simple. Your Instagram and TikTok are no longer side channels feeding a website; they are search-visible assets in their own right, and they deserve the same intentionality your site gets: consistent naming, location signals, content mapped to real queries, and a booking path never more than a tap away. The properties that treat social content as searchable inventory, rather than decoration, will compound this advantage for years. The measurement layer arriving first is your invitation to be one of them."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "2hhpioxm",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "r38kkb7t",
+          "_type": "span",
+          "marks": [],
+          "text": "Frequently Asked Questions"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "5qizpk7k",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "540xsczw",
+          "_type": "span",
+          "marks": [],
+          "text": "Is Google Search Console free, and does this cost anything?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "c33t30tw",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "486ro714",
+          "_type": "span",
+          "marks": [],
+          "text": "Yes, Search Console is free, including platform properties. The only requirement is admin access to the social accounts you want to connect."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "8gbjy6wd",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "z8qr3gz8",
+          "_type": "span",
+          "marks": [],
+          "text": "Why can I not see the option to add Instagram or TikTok yet?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "xvsrk4hx",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "ge52rjgb",
+          "_type": "span",
+          "marks": [],
+          "text": "The feature is rolling out gradually across accounts. If the platform options are missing from your Add property screen, wait and check again rather than troubleshooting a setup that is not broken."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k2246z5t",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "sw6cpniq",
+          "_type": "span",
+          "marks": [],
+          "text": "Does this show my TikTok views or Instagram engagement?"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "isjt74ra",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "cgnfmkrx",
+          "_type": "span",
+          "marks": [],
+          "text": "No. Platform properties report Google Search and Discover performance only: impressions, clicks, queries, and position. In-app metrics stay in each platform's native analytics."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "xvy26g90",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "sg18h7zq",
+          "_type": "span",
+          "marks": [],
+          "text": "Be Early to the New Scoreboard"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "5momk4lx",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "n7ts9zfd",
+          "_type": "span",
+          "marks": [],
+          "text": "Connect your accounts this week, let the data accumulate, and bring the query report into your monthly content planning. Early adopters get months of insight their competitors will not have. And if you want your social content built, measured, and converted into direct bookings as one system, that is exactly what Revolution Media does for hospitality brands. "
+        },
+        {
+          "_key": "2z89gtn7",
+          "_type": "span",
+          "marks": [
+            "2kqqtjz2"
+          ],
+          "text": "Book a discovery call"
+        },
+        {
+          "_key": "b0vve8so",
+          "_type": "span",
+          "marks": [],
+          "text": " and we will bring the scoreboard."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "2kqqtjz2",
+          "_type": "link",
+          "href": "/contact"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": "Industry News",
+  "excerpt": "In July 2026 Google quietly shipped one of the most useful measurement features hotel marketers have seen in years: Search Console platform properties, which show exactly how your Instagram, TikTok, X, and YouTube content performs in Google Search. Here is what it is, how to set it up, and how to use it to win bookings.",
+  "publishedAt": "2026-07-28T08:00:00Z",
+  "slug": {
+    "_type": "slug",
+    "current": "google-search-console-platform-properties-hotels"
+  },
+  "title": "Google Search Console Now Tracks Your Instagram and TikTok: A Hotel Marketer's Guide"
+}
