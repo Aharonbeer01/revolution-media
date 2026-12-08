@@ -3,6 +3,7 @@ import Image from "next/image";
 import { urlFor } from "@/sanity/image";
 import { Badge } from "@/components/ui/Badge";
 import { categorySlugForName } from "@/lib/blog-categories";
+import { formatDate } from "@/lib/dates";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -64,11 +65,7 @@ export function PostCard({ post }: { post: PostCardData }) {
           </p>
 
           <p className="mt-4 text-xs text-midnight/40">
-            {new Date(post.publishedAt).toLocaleDateString("en-US", {
-              year: "numeric",
-              month: "long",
-              day: "numeric",
-            })}
+            {formatDate(post.publishedAt)}
           </p>
         </Link>
       </div>

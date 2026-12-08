@@ -15,6 +15,7 @@ import { CTABanner } from "@/components/sections/CTABanner";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
 import { categorySlugForName } from "@/lib/blog-categories";
+import { formatDate } from "@/lib/dates";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -154,6 +155,7 @@ export async function generateMetadata({
       url,
       type: "article",
       publishedTime: post.publishedAt,
+      ...(post.updatedAt && { modifiedTime: post.updatedAt }),
       authors: [post.author],
       ...(ogImage && { images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }] }),
     },
@@ -190,7 +192,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       url: "https://revolutionmedia.agency",
     },
     datePublished: post.publishedAt,
-    ...(post._updatedAt && { dateModified: post._updatedAt }),
+    dateModified: post.updatedAt || post.publishedAt,
     url: `https://revolutionmedia.agency/blog/${slug}`,
     ...(post.coverImage?.asset && {
       image: urlFor(post.coverImage).width(1200).height(630).auto("format").url(),
@@ -292,14 +294,18 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {post.title}
           </h1>
 
-          <div className="mt-6 flex items-center gap-4 text-sm text-soft-white/60">
+          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-soft-white/60">
             <time dateTime={post.publishedAt}>
-              {new Date(post.publishedAt).toLocaleDateString("en-US", {
-                year: "numeric",
-                month: "long",
-                day: "numeric",
-              })}
+              {formatDate(post.publishedAt)}
             </time>
+            {post.updatedAt && (
+              <>
+                <span className="text-soft-white/30">|</span>
+                <time dateTime={post.updatedAt}>
+                  Last updated: {formatDate(post.updatedAt)}
+                </time>
+              </>
+            )}
             <span className="text-soft-white/30">|</span>
             <span>{post.author}</span>
           </div>

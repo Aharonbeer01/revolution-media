@@ -191,6 +191,13 @@ export const post = defineType({
       type: "datetime",
       validation: (Rule) => Rule.required(),
     }),
+    defineField({
+      name: "updatedAt",
+      title: "Last Updated",
+      type: "date",
+      description:
+        "Optional. Set when the post's facts are refreshed. Shown as \"Last updated\" in the byline and used for dateModified and the sitemap. Leave Published At unchanged.",
+    }),
   ],
   orderings: [
     {
