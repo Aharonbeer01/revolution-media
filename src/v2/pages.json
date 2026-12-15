@@ -1,0 +1,407 @@
+{
+ "about": {
+  "name": "",
+  "view": "about",
+  "path": "/about",
+  "h1": "Where strategy meets hospitality",
+  "sub": "We started Revolution Media with one conviction: hospitality brands deserve a marketing partner that actually understands their world.",
+  "faqs": []
+ },
+ "ai-search": {
+  "name": "AI Search Visibility",
+  "view": "service",
+  "path": "/services/ai-search",
+  "h1": "A growing share of travellers now ask ChatGPT, Gemini or Claude where to stay.",
+  "sub": "We make sure your property can be found, read and recommended by the AI assistants and search engines that answer those questions.",
+  "faqs": [
+   [
+    "Is this different from SEO?",
+    "It builds on SEO and adds the layers most SEO skips: AI crawler access, Bing and Apple listings, and content written so an assistant can quote it."
+   ],
+   [
+    "Can you guarantee ChatGPT will recommend us?",
+    "Nobody can, and anyone who promises it is guessing. What we can do is remove the reasons you are left out and give the assistants clear, consistent details to work with."
+   ],
+   [
+    "How long does it take?",
+    "The technical fixes and listings take a few weeks. Being cited in answers builds over months as assistants re-read your pages."
+   ],
+   [
+    "Do we need a new website?",
+    "No. Most of this work happens on the site and listings you already have."
+   ]
+  ]
+ },
+ "booking-tracking": {
+  "name": "Booking Tracking and Attribution",
+  "view": "service",
+  "path": "/services/booking-tracking",
+  "h1": "Most properties cannot say which marketing produced which booking.",
+  "sub": "We connect tracking to your booking engine and channel manager, so every booking is traced back to the search, ad or post that brought it in, and shown live in your own Advantage Pro dashboard.",
+  "faqs": [
+   [
+    "Does this work with our booking engine?",
+    "Most modern booking engines support conversion tracking, some fully and some partly. We confirm what yours allows on the discovery call, and say plainly if it limits what we can measure."
+   ],
+   [
+    "Do we have to change our booking engine or website?",
+    "No. We work with the systems and the web person you already have, and hand clear instructions to your team where a change on their side is needed."
+   ],
+   [
+    "What is Advantage Pro?",
+    "Our own reporting platform. You get a login that shows bookings, revenue, ad spend and where each guest came from, refreshed every 12 hours, instead of waiting for a monthly PDF."
+   ],
+   [
+    "Can you track bookings that come through OTAs?",
+    "OTA bookings happen on the OTA's own platform, so they cannot be traced to a click on your site. We track your direct channel properly and compare it with your OTA share and commission."
+   ]
+  ]
+ },
+ "case-boutique-safari-lodge": {
+  "name": "",
+  "view": "case",
+  "path": "/case-studies/boutique-safari-lodge",
+  "h1": "From OTA-dependent to direct booking powerhouse",
+  "sub": "",
+  "faqs": []
+ },
+ "case-event-furniture-rental": {
+  "name": "",
+  "view": "case",
+  "path": "/case-studies/event-furniture-rental",
+  "h1": "Building a high-performance growth engine that outperformed at every stage",
+  "sub": "",
+  "faqs": []
+ },
+ "case-luxury-private-island": {
+  "name": "",
+  "view": "case",
+  "path": "/case-studies/luxury-private-island",
+  "h1": "From hidden gem to market leader with a full-funnel digital strategy",
+  "sub": "",
+  "faqs": []
+ },
+ "case-studies": {
+  "name": "",
+  "view": "case-studies",
+  "path": "/case-studies",
+  "h1": "Results that speak",
+  "sub": "Real stories from real hospitality properties. Every metric is earned, every result is measurable.",
+  "faqs": []
+ },
+ "contact": {
+  "name": "",
+  "view": "contact",
+  "path": "/contact",
+  "h1": "Let's talk about your property",
+  "sub": "Book a free 30-minute discovery call to discuss your property's goals and how we can help.",
+  "faqs": [
+   [
+    "Do you work with properties outside South Africa?",
+    "Yes. All of our digital marketing services, including paid advertising, social media management and SEO, are delivered remotely. We work with hospitality properties across Africa and internationally."
+   ],
+   [
+    "What is the minimum contract period?",
+    "We recommend a minimum of 3 months for any ongoing service. This gives enough time to implement strategies, gather data and start seeing meaningful results."
+   ],
+   [
+    "How quickly will I see results?",
+    "Paid advertising campaigns can generate results within the first few weeks of launch. SEO and organic social media typically take 3 to 6 months to build significant momentum. We set clear expectations upfront so there are no surprises."
+   ],
+   [
+    "What information should I have ready for the call?",
+    "It helps to know your average occupancy rate, your current marketing budget if you have one, and your main goals. If you don't have everything, we will guide the conversation."
+   ]
+  ]
+ },
+ "content-creation": {
+  "name": "Content Creation",
+  "view": "service",
+  "path": "/services/content-creation",
+  "h1": "In hospitality, people book with their eyes first, and that starts on screen.",
+  "sub": "We produce high-quality photo and video content purpose-built for your marketing channels, capturing the textures, colours, energy, and emotion that make your property worth visiting.",
+  "faqs": [
+   [
+    "Do you shoot internationally?",
+    "Our film crew shoots on location in South Africa. For properties elsewhere we run the Remote Content System: seasonal content calendars and shot-by-shot filming guides your own team executes on a phone and gimbal, with our creative direction, editing and publishing behind it."
+   ],
+   [
+    "How much content does a property actually need?",
+    "Less than most owners fear, provided it is planned. A well-run shoot day, or a monthly filming block against a shot list, typically produces enough material to carry a content calendar for weeks rather than days."
+   ],
+   [
+    "Can our own team film it?",
+    "Yes, and for many properties that is the better model. A recent phone, a gimbal and a clip-on microphone cover almost everything social needs. What changes the output is not the equipment but having a shot list and someone directing it."
+   ],
+   [
+    "Do we keep the footage?",
+    "Yes. You receive the edited assets in platform-ready formats along with an organised library, and the material is yours to use across your website, ads, email and booking platforms."
+   ]
+  ]
+ },
+ "copywriting": {
+  "name": "Copywriting",
+  "view": "service",
+  "path": "/services/copywriting",
+  "h1": "Words sell rooms.",
+  "sub": "From the tagline on your website to the description of your signature suite, every piece of copy shapes how guests perceive your property. We write hospitality-specific copy that is as carefully crafted as your guest experience: compelling, on-brand, and designed to convert browsers into bookers.",
+  "faqs": [
+   [
+    "What kind of copy do you write for properties?",
+    "Website and room pages, booking paths, email sequences, ad copy, destination guides and answer pages. The common thread is copy that gives a traveller a concrete reason to choose you rather than adjectives every competitor also uses."
+   ],
+   [
+    "Will it still sound like us?",
+    "That is the point. We work from how you actually describe the place, what your team says to guests, and what returning guests say back, rather than imposing a house style that makes every property read the same."
+   ],
+   [
+    "Does copy affect how AI assistants describe our property?",
+    "Considerably. Assistants assemble answers from published pages, and they favour writing that answers questions directly and carries clear structure. Vague brochure language gives them very little to work with and almost nothing to quote."
+   ],
+   [
+    "Can you work with our existing website?",
+    "Yes. Most of this work replaces the words on pages you already have, which is usually faster and cheaper than a rebuild and frequently moves conversion on its own."
+   ]
+  ]
+ },
+ "email-marketing": {
+  "name": "Email Marketing",
+  "view": "service",
+  "path": "/services/email-marketing",
+  "h1": "Your past guests are your most valuable marketing audience; they already know and love your property.",
+  "sub": "We build email marketing systems that nurture those relationships, keep your property top-of-mind, and give guests compelling reasons to come back again and again.",
+  "faqs": [
+   [
+    "Is our list too small to bother with?",
+    "Almost certainly not. A few hundred past guests is a genuine revenue asset, because they have stayed, they opted in, and one good return offer to them routinely outperforms far more expensive cold advertising."
+   ],
+   [
+    "What should be automated first?",
+    "Booking confirmation, the post-stay thank you with a review request, and a return offer some weeks after checkout. Those three alone start the repeat-booking flywheel, and the abandoned booking email is usually the highest-converting message a property sends."
+   ],
+   [
+    "How do we collect addresses when OTAs withhold them?",
+    "Through the touchpoints you control: the booking engine opt-in, digital check-in registration, the WiFi portal, a genuinely useful destination guide, and spa or restaurant bookings. Consent and easy unsubscribe are built in from the start."
+   ],
+   [
+    "How often should we email past guests?",
+    "Automations run on each guest's own timeline, so they take care of themselves. For campaigns, a small number of well-made sends each quarter keeps the list warm without training people to ignore you."
+   ]
+  ]
+ },
+ "google-ads": {
+  "name": "Google Ads",
+  "view": "service",
+  "path": "/services/google-ads",
+  "h1": "When someone searches 'boutique hotel Cape Town' or 'luxury safari lodge near Kruger,' they are ready to book.",
+  "sub": "We put your property at the top of those results with precision-targeted Google Ads campaigns built specifically for hospitality.",
+  "faqs": [
+   [
+    "Why would I bid on my own property name?",
+    "Because the OTAs already are. A traveller who searches for you by name is the warmest booking you will ever get, and if an OTA sits above you in that result, you pay commission for a guest who was looking for you specifically. Branded search is the first money most properties should spend on Google."
+   ],
+   [
+    "Is ad spend included in your fees?",
+    "No. Ad spend goes directly to Google from your own account, which you own and keep. Our fees cover strategy, campaign build, creative, management and reporting, and you can see exactly what the platform charged versus what we charged."
+   ],
+   [
+    "How quickly do Google Ads produce bookings?",
+    "Branded campaigns often convert in the first weeks because the demand already exists. Destination and category campaigns take longer, because you are reaching travellers earlier in their planning, and they need enough time in your booking window to come back and convert."
+   ],
+   [
+    "Which campaign types actually suit a hotel?",
+    "Search carries branded defence and destination demand, Performance Max and Demand Gen extend reach once tracking is sound, and Hotel Ads plug into your Google Business Profile. The right mix depends on your booking window and whether your conversion tracking is genuinely firing."
+   ]
+  ]
+ },
+ "home": {
+  "name": "",
+  "view": "home",
+  "path": "/",
+  "h1": "More Guests. Fewer Commissions.",
+  "sub": "We help independent hospitality businesses drive direct bookings and reduce their dependency on OTAs, so more revenue stays where it belongs.",
+  "faqs": []
+ },
+ "marketing-strategy": {
+  "name": "Marketing Strategy",
+  "view": "service",
+  "path": "/services/marketing-strategy",
+  "h1": "Most hospitality properties throw money at marketing without a clear plan.",
+  "sub": "We build a strategic foundation first, analysing your competitive landscape, guest personas, seasonal trends, and revenue goals, so every campaign we run has purpose and direction.",
+  "faqs": [
+   [
+    "What does a marketing strategy actually include?",
+    "A documented plan covering where your bookings come from today, which channels can realistically grow them, what each channel is responsible for, how budget splits between them, and the numbers you will judge it all on. It is the layer above the tactics, and it is what stops every channel being run in isolation."
+   ],
+   [
+    "How long before a strategy shows results?",
+    "Paid channels can move within weeks. Organic search, content and email compound over quarters. A good strategy sequences them deliberately, so the faster channels carry the load while the slower ones build, with review points where you decide to continue, adjust or stop."
+   ],
+   [
+    "Do you work with properties that already have an agency?",
+    "Yes, and strategy work often runs alongside existing suppliers. Part of its job is to make every channel accountable to the same booking numbers, whoever is running it. Where existing spend is working, we will say so plainly rather than recommend replacing it."
+   ],
+   [
+    "How do you measure whether the strategy is working?",
+    "Against booking outcomes rather than reach: direct booking enquiries, booking engine entries, calls and WhatsApp taps, and what it costs to acquire each one, measured against the commission an OTA would have charged for the same guest."
+   ]
+  ]
+ },
+ "meta-ads": {
+  "name": "Meta Ads",
+  "view": "service",
+  "path": "/services/meta-ads",
+  "h1": "Your future guests are scrolling Instagram and Facebook right now, deciding where to stay, explore, and celebrate their next getaway.",
+  "sub": "We create visually compelling Meta ad campaigns that interrupt that scroll and make your property the obvious choice.",
+  "faqs": [
+   [
+    "Do Facebook and Instagram ads still work for hotels?",
+    "Yes, but for a different job than search. Google captures travellers already looking. Meta creates demand among travellers who were not searching yet, which is exactly what off-peak dates need, and it is the strongest remarketing surface for people who visited your site and did not book."
+   ],
+   [
+    "What makes a Meta ad work for a property?",
+    "Creative that looks like the place rather than like an advert. Real rooms, real light, short vertical video, and an offer tied to specific dates. Polished stock imagery consistently underperforms footage that shows what a guest will actually walk into."
+   ],
+   [
+    "Do I need a big content library before running ads?",
+    "No. A handful of honest, well-shot clips will carry a campaign, and a phone plus a gimbal produces them. What matters far more than volume is that the creative matches the offer and the dates you are trying to fill."
+   ],
+   [
+    "How is this tracked back to bookings?",
+    "Through the Meta pixel and conversions API feeding the same key events as the rest of your stack: booking engine entries, enquiries, calls and WhatsApp taps. Without that, Meta will report reach and engagement, which tells you nothing about revenue."
+   ]
+  ]
+ },
+ "ota-calculator": {
+  "name": "",
+  "view": "ota-calculator",
+  "path": "/tools/ota-commission-calculator",
+  "h1": "OTA commission calculator",
+  "sub": "See how much you hand to Booking.com, Expedia, Agoda and other platforms every year, and what that budget could do if you won those guests directly.",
+  "faqs": []
+ },
+ "packages": {
+  "name": "",
+  "view": "packages",
+  "path": "/packages",
+  "h1": "Marketing built for hospitality",
+  "sub": "Every package starts with booking tracking, search listings and your own live Advantage Pro dashboard. Choose how far you want to go from there.",
+  "faqs": []
+ },
+ "photography": {
+  "name": "Photography",
+  "view": "service",
+  "path": "/services/photography",
+  "h1": "A single stunning photo can fill your property for the weekend.",
+  "sub": "Our hospitality photographers specialise in making rooms look inviting, spaces look breathtaking, and experiences look unmissable, giving you a visual library that elevates every touchpoint of your marketing.",
+  "faqs": [
+   [
+    "Is photography available outside South Africa?",
+    "Our photography and film crew shoots on location in South Africa. International properties are covered by the Remote Content System instead, where we direct your own team through detailed shot guides and handle the editing, which keeps a consistent library running year round."
+   ],
+   [
+    "How long does a shoot take?",
+    "It depends on how much of the property needs covering and how much can be shot around guests. Most properties are covered in a half day to two days, planned around the light and the quieter parts of your occupancy calendar."
+   ],
+   [
+    "Will the shoot disturb our guests?",
+    "We plan around occupancy deliberately, working during quieter windows and in spaces that are free, while still capturing the atmosphere of a property in use rather than an empty building."
+   ],
+   [
+    "How do we use the images afterwards?",
+    "They are delivered colour graded and in platform-ready crops for your website, booking platforms, social channels and ads, so the same library feeds every channel instead of each one being solved separately."
+   ]
+  ]
+ },
+ "sample-report": {
+  "name": "",
+  "view": "sample-report",
+  "path": "/sample-report",
+  "h1": "Your results, live",
+  "sub": "Every client gets Advantage Pro, a live dashboard refreshed every 12 hours. This sample shows the monthly view: bookings, revenue, what each one cost, and what we are changing next month and why.",
+  "faqs": []
+ },
+ "seo-google-business-profile": {
+  "name": "SEO and Google Business Profile",
+  "view": "service",
+  "path": "/services/seo-google-business-profile",
+  "h1": "When someone Googles 'boutique hotel Cape Town' or 'luxury safari lodge near Kruger,' your Google Business Profile and local SEO determine whether they find you or your competitor.",
+  "sub": "We optimise every element of your local search presence to make sure you show up first, look your best, and convert searchers into guests.",
+  "faqs": [
+   [
+    "Why does Google Business Profile matter so much for a property?",
+    "Because it is where a large share of local and near-me searches resolve, often without the traveller ever reaching a website. A complete, current profile with real photos, answered reviews and correct details frequently decides who receives the call or the directions tap."
+   ],
+   [
+    "How long does SEO take for a hotel?",
+    "Profile work and on-page fixes can move within weeks. Content and authority build over quarters. It is the slowest channel to mature and the last to decay, which is why it belongs alongside paid rather than instead of it."
+   ],
+   [
+    "Do reviews affect search visibility?",
+    "Yes, and increasingly they affect what AI assistants say about you too. Volume, recency and whether you actually respond all feed the picture, which is why review responses are part of the work rather than an afterthought."
+   ],
+   [
+    "Is this the same as being found by ChatGPT and other assistants?",
+    "Related but not identical. Assistants assemble answers from published pages and consistent entity details, so the same groundwork helps, but being cited in AI answers also depends on structured content and whether your site permits those crawlers at all."
+   ]
+  ]
+ },
+ "services": {
+  "name": "",
+  "view": "services",
+  "path": "/services",
+  "h1": "Services built for hospitality growth",
+  "sub": "Full-service digital marketing for independent hotels, lodges and hospitality properties. Every service is designed to turn online visibility into direct bookings and revenue.",
+  "faqs": []
+ },
+ "social-media-management": {
+  "name": "Social Media Management",
+  "view": "service",
+  "path": "/services/social-media-management",
+  "h1": "Your social media is often the first impression a potential guest has of your property, before they ever set foot on site.",
+  "sub": "We manage your social presence end-to-end, crafting content that captures your atmosphere, celebrates your offering, and turns followers into loyal returning guests.",
+  "faqs": [
+   [
+    "How often should a property post?",
+    "A sustainable weekly rhythm beats a burst followed by silence. Consistency matters more than volume, because the feed is most often judged by a traveller checking whether you are still active and whether the place looks like the photos."
+   ],
+   [
+    "Who creates the content you post?",
+    "Either we produce it on location, or we direct your team remotely with shot guides and a calendar and handle the editing and publishing. International properties usually run the second model, which is how we run full programmes for properties thousands of kilometres away."
+   ],
+   [
+    "Do you handle comments and messages?",
+    "Yes. Community management is part of the work, because enquiries increasingly arrive as direct messages rather than through a form, and response speed is often what decides whether that enquiry becomes a booking."
+   ],
+   [
+    "What do you report on?",
+    "Growth and engagement are included, but they are not the headline. The numbers that matter are the actions tied to revenue: link clicks into the booking engine, enquiries, calls and WhatsApp taps generated by social."
+   ]
+  ]
+ },
+ "tiktok-ads": {
+  "name": "TikTok Ads",
+  "view": "service",
+  "path": "/services/tiktok-ads",
+  "h1": "TikTok is where travel decisions are being made right now.",
+  "sub": "From viral destination videos to 'hidden gem' recommendations, the platform drives real bookings for properties that show up authentically. We create TikTok ad campaigns that feel native to the platform and put your property on the map.",
+  "faqs": [
+   [
+    "Is my property right for TikTok?",
+    "If it has something worth filming, which almost every independent property does, then yes. TikTok rewards distinctiveness rather than polish, so a genuinely unusual room, a view, a ritual or a setting travels further there than it does anywhere else."
+   ],
+   [
+    "Do TikTok ads actually produce bookings or just views?",
+    "Both, if the funnel behind them exists. TikTok excels at discovery, reaching travellers who had never heard of you. Those people rarely book on first sight, so the bookings come when remarketing and a fast booking path pick them up afterwards."
+   ],
+   [
+    "How is TikTok different from running Instagram Reels?",
+    "Reach on TikTok is driven by interest rather than by who already follows you, so a new account can still travel. Instagram tends to serve validation, the profile a guest checks before booking. Most properties need both, doing different jobs."
+   ],
+   [
+    "Do we need to appear on camera?",
+    "No. Plenty of high-performing hospitality content is entirely property and place, with no presenter at all. Where a person does help, a staff member doing their actual job usually outperforms anything scripted."
+   ]
+  ]
+ }
+}

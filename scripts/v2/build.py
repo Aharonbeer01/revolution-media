@@ -65,6 +65,14 @@ js = one(js, 'function rtOf(sl) { var a = typeof ARTS !== "undefined" && ARTS &&
             'function rtOf(sl) { return RT[sl] || 0; }')
 for fn in ["function resize() {", "function draw(t) {", "function paintKept(v) {"]:
     js = one(js, fn, fn + " if (!cv.isConnected) return;")
+js = one(js, "if (!rv || root._armed) return;", "if (!rv || !root || root._armed) return;")
+# Each page loads on its own now, so nothing carries over from the homepage
+# calculator: the calculator page starts from its own defaults, and other
+# pages leave the commission line off the call agenda.
+js = one(js, 'function ocSync() { if (ocTouched) return;', 'function ocSync() { if (ocTouched) return; if (!document.getElementById("rooms")) { ocCalc(); return; }')
+js = one(js, 'var f = flagged(), out = ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the homepage calculator</li>"];',
+             'var f = flagged(), out = document.getElementById("rooms") ? ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the calculator above</li>"] : [];')
+js = one(js, "resize(); update(true); route();", "resize(); update(true); route(); refreshAgenda();")
 # routing: the page says which view it is
 js = js.replace('var h = (location.hash || "").replace("#", ""), view =', 'var h = PAGE.key || PAGE.view || "home", view =')
 js = js.replace('var h = (location.hash || "").replace("#", "");\n    if (!(SV[h]', 'var h = PAGE.key || PAGE.view || "home";\n    if (!(SV[h]')
@@ -97,20 +105,48 @@ def clean(h):
     h = h.replace("Mockup. On the live site this sends your request and we confirm by email. Nothing was sent.",
                   "Preview. Bookings are connected before launch, so nothing is sent yet.")
     h = re.sub(r'href="#([a-z0-9-]+)"', lambda m: 'href="%s"' % (ROUTES.get(m.group(1)) or "#" + m.group(1)), h)
+    h = re.sub(r' aria-current="(true|false)"', "", h)   # site.js marks the current page
+    h = re.sub(r'href="#" data-to="([A-Za-z0-9-]+)"', r'href="#\1" data-to="\1"', h)   # chapter links work without script
     h = re.sub(r"\n\s*\n+", "\n", h)
     return h.strip()
-first = None
-for f in sorted(os.listdir(cap)):
-    if not f.endswith(".json"): continue
-    d = json.load(open(os.path.join(cap, f))); k = f[:-5]
-    if first is None:
-        first = d
-        open(os.path.join(frag, "chrome-top.html"), "w").write(clean(d["top"]))
-        open(os.path.join(frag, "chrome-bottom.html"), "w").write(clean(d["bot"]))
+def text(h): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).replace(" ,", ",").replace(" .", ".").strip()
+def drop_div(h, i):
+    """Remove the <div> that starts at i, with everything inside it."""
+    depth, j = 0, i
+    for t in re.finditer(r"<div[\s>]|</div>", h[i:]):
+        depth += 1 if t.group(0).startswith("<div") else -1
+        if depth == 0: return h[:i] + h[i + t.end():]
+    raise SystemExit("unbalanced div")
+NEXTP = re.compile(r'<section class="nextp-band">.*?</section>', re.S)
+caps = {f[:-5]: json.load(open(os.path.join(cap, f))) for f in sorted(os.listdir(cap)) if f.endswith(".json")}
+home = caps["home"]
+open(os.path.join(frag, "chrome-top.html"), "w").write(clean(home["top"]))
+# The booking band is shared. On every page but home it is compact, and on
+# contact its form moves into the page; this tiny script sets that before paint.
+bot = NEXTP.sub("", clean(home["bot"])).strip()
+fixbook = ('<script>(function(){var v=document.documentElement.getAttribute("data-view"),b=document.getElementById("book");'
+           'if(b&&v!=="home"){b.classList.add("compact");if(v==="contact")b.hidden=true;}})()</script>')
+bot = bot.replace("</section>", "</section>" + fixbook, 1) if bot.startswith('<section class="band dark close-band" id="book">') else bot
+assert fixbook in bot, "booking band not first in footer area"
+bot = re.sub(r'<li>\$[0-9,]+ a year in OTA commission, from the homepage calculator</li>', "", bot)
+open(os.path.join(frag, "chrome-bottom.html"), "w").write(bot)
+PAGES_META = {}
+for k, d in caps.items():
     m = clean(d["main"])
-    m = re.sub(r"^<main([^>]*)>|</main>$", "", m).strip()
+    attrs = re.match(r"^<main([^>]*)>", m).group(1)
+    m = re.sub(r"^<main[^>]*>|</main>$", "", m).strip()
+    if k == "contact":   # the form arrives from the booking band at runtime
+        m = drop_div(m, m.index('<div class="resv">', m.index('id="contactSlot"')))
+    nx = NEXTP.search(clean(d["bot"]))
+    if nx: m += "\n" + nx.group(0)
     open(os.path.join(frag, k + ".html"), "w").write(m)
-    print("fragment", k, len(m))
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", m, re.S)
+    sub = re.search(r'<p class="(?:sub|hero-sub|lead)[^"]*"[^>]*>(.*?)</p>', m, re.S)
+    faqs = [[text(q), text(a)] for q, a in re.findall(r'<button class="acc-btn"[^>]*><span>(.*?)</span>.*?<div class="acc-panel">(.*?)</div></div></div></li>', m, re.S)]
+    name = {x["slug"]: x["name"] for x in data["services"]}.get(k, "")
+    PAGES_META[k] = {"name": name, "view": d["view"], "path": ROUTES.get(k, "/"), "h1": text(h1.group(1)) if h1 else "", "sub": text(sub.group(1)) if sub else "", "faqs": faqs}
+    print("fragment", k, len(m), "faqs", len(faqs))
+json.dump(PAGES_META, open(os.path.join(out, "src/v2/pages.json"), "w"), indent=1)
 bad = [w for w in ["Mockup", "—"] if w in js + css + open(os.path.join(frag, "chrome-bottom.html")).read()]
 print("css", len(css), "js", len(js), "routes", len(ROUTES), "leftover:", bad)
 
@@ -119,5 +155,11 @@ for f in os.listdir(frag):
     if f.endswith(".html"):
         open(os.path.join(frag, f[:-5] + ".ts"), "w").write("// Generated by scripts/v2/build.py from design/mockup.html. Do not edit by hand.\nconst html: string = " + json.dumps(open(os.path.join(frag, f)).read()) + ";\nexport default html;\n")
         os.remove(os.path.join(frag, f))
+keys = sorted(f[:-3] for f in os.listdir(frag) if f.endswith(".ts") and f != "index.ts")
+pages = [k for k in keys if not k.startswith("chrome-")]
+idx = "// Generated by scripts/v2/build.py. Every rebuilt page's server HTML, by mockup key.\n"
+idx += "".join('import p%d from "./%s";\n' % (i, k) for i, k in enumerate(pages))
+idx += "\nconst fragments: Record<string, string> = {\n" + "".join('  "%s": p%d,\n' % (k, i) for i, k in enumerate(pages)) + "};\nexport default fragments;\n"
+open(os.path.join(frag, "index.ts"), "w").write(idx)
 pk = json.loads(re.search(r"var PK = (\[.*?\]);", s, re.S).group(1))
 json.dump(pk, open(os.path.join(out, "src/v2/packages.json"), "w"), indent=1)

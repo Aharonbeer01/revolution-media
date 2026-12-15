@@ -9,7 +9,7 @@ export default function NotFound() {
           Page Not Found
         </h2>
         <p className="mx-auto mt-4 max-w-md text-soft-white/60">
-          The page you are looking for doesn't exist or has been moved.
+          The page you are looking for doesn&apos;t exist or has been moved.
           Head back to the homepage and explore from there.
         </p>
         <div className="mt-8">

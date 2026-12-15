@@ -573,7 +573,7 @@
     $(id).addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; var all = $(id).querySelectorAll("button"); for (var j = 0; j < all.length; j++) all[j].setAttribute("aria-pressed", all[j] === b ? "true" : "false"); });
   });
   function agendaItems() {
-    var f = flagged(), out = ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the homepage calculator</li>"];
+    var f = flagged(), out = document.getElementById("rooms") ? ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the calculator above</li>"] : [];
     if (f.length) out.push("<li>" + f.length + (f.length === 1 ? " problem" : " problems") + " you ticked: " + f.join(". ") + "</li>");
     else out.push("<li class=\"empty\">Tick problems on the homepage and they are added here</li>");
     return out.join("");
@@ -837,7 +837,7 @@
   ["ocRooms", "ocRate", "ocOcc", "ocShare", "ocShift", "ocCur"].forEach(function (id) { $(id).addEventListener("input", function () { ocTouched = true; ocCalc(); }); });
   $("ocPlats").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; var j = +b.dataset.i; ocOn[j] = !ocOn[j]; b.setAttribute("aria-pressed", ocOn[j] ? "true" : "false"); ocCalc(); });
   $("ocVis").addEventListener("click", function () { var b = $("ocVis"); b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true"); ocCalc(); });
-  function ocSync() { if (ocTouched) return; $("ocRooms").value = num("rooms", 1, 999); $("ocRate").value = num("rate", 0, 9999); $("ocOcc").value = num("occ", 0, 100); $("ocShare").value = num("ota", 0, 100); ocCalc(); }
+  function ocSync() { if (ocTouched) return; if (!document.getElementById("rooms")) { ocCalc(); return; } $("ocRooms").value = num("rooms", 1, 999); $("ocRate").value = num("rate", 0, 9999); $("ocOcc").value = num("occ", 0, 100); $("ocShare").value = num("ota", 0, 100); ocCalc(); }
   ocCalc();
 
   /* ---------- header, views and reveal ---------- */
@@ -869,7 +869,7 @@
   var rv = null;
   if (window.IntersectionObserver && !reduce) rv = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); rv.unobserve(en.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
   function arm(root) {
-    if (!rv || root._armed) return; root._armed = true;
+    if (!rv || !root || root._armed) return; root._armed = true;
     var els = root.querySelectorAll("section .head, .rows li, .who, .panel, .cases, .ap-panel, .plist li, .pcards li, .feat, .refer, .acc li, .incl li, .rel a, .sx, .gal, .season, .two-pt, .seq li, .nextp, .steps li, .fits, .pks, .cmp-wrap, .track, .ins, .build, .story, .case-block, .bigstats, .resv, .cs-sec, .flow li, .oc-in, .oc-out, .oc-explain");
     for (var q = 0; q < els.length; q++) { if (els[q].getBoundingClientRect().top > window.innerHeight) { els[q].classList.add("rv"); rv.observe(els[q]); } }
   }
@@ -1155,6 +1155,6 @@
     if (b) { var t = $("toast"); t.textContent = "Opens " + b.dataset.mock + "."; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(function () { t.classList.remove("show"); }, 2600); }
   });
   window.addEventListener("resize", function () { pinSetup(); resize(); draw(performance.now() / 1000); if (current === "home") { var cur = document.querySelector("#stages .stage[aria-selected=true]"); if (cur) showStage(+cur.id.slice(2)); var ca = document.querySelector("#apStages .stage[aria-selected=true]"); if (ca) showStep(+ca.id.slice(2)); } });
-  resize(); update(true); route();
+  resize(); update(true); route(); refreshAgenda();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { resize(); draw(0); });
 })();
