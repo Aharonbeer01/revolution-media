@@ -1,22 +1,26 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
-import "./globals.css";
-import { Header } from "@/components/layout/Header";
-import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { GoogleTagManager, GoogleTagManagerNoScript, AhrefsAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { MicrosoftClarity } from "@/components/analytics/MicrosoftClarity";
 import { PreferredSourceScript } from "@/components/seo/PreferredSourceButton";
 import { SITE_URL } from "@/lib/constants";
 
-const dmSans = DM_Sans({
+/*
+ * Shared by both root layouts: the classic pages in app/(classic) and the
+ * rebuilt pages in app/(v2). Analytics, fonts and the site-wide schema live
+ * here so the two can never drift apart while the rebuild is in progress.
+ */
+
+export const dmSans = DM_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  // Variable font with the optical-size axis: the rebuilt pages use weights
+  // from 300 to 700 and rely on opsz for large headings.
+  axes: ["opsz"],
   display: "swap",
   variable: "--font-dm-sans",
 });
 
-export const metadata: Metadata = {
+export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Revolution Media Agency | Digital Marketing for Hotels & Hospitality",
@@ -52,14 +56,9 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export function RootHeadTags() {
   return (
-    <html lang="en" className={dmSans.variable}>
-      <head>
+    <>
         {/* Google tag (gtag.js) */}
         <script
           async
@@ -86,8 +85,13 @@ export default function RootLayout({
             (loaded once, site-wide, via PreferredSourceScript below). */}
         <link rel="preconnect" href="https://news.google.com" />
         <link rel="dns-prefetch" href="https://news.google.com" />
-      </head>
-      <body className="antialiased">
+    </>
+  );
+}
+
+export function RootBodyTags() {
+  return (
+    <>
         <GoogleTagManager />
         <GoogleTagManagerNoScript />
         <AhrefsAnalytics />
@@ -142,17 +146,6 @@ export default function RootLayout({
             }),
           }}
         />
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded focus:bg-gold focus:px-4 focus:py-2 focus:text-midnight focus:font-semibold"
-        >
-          Skip to main content
-        </a>
-        <Header />
-        <main id="main-content">{children}</main>
-        <Footer />
-        <WhatsAppButton />
-      </body>
-    </html>
+    </>
   );
 }

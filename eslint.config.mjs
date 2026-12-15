@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Generated from design/mockup.html by scripts/v2/build.py.
+    "public/v2/**",
+    "src/v2/fragments/**",
   ]),
 ]);
 

@@ -1,0 +1,123 @@
+"""Turn the approved mockup into the files the Next.js site serves.
+usage: build.py mockup.html capdir icon.png repo_out_dir
+Writes public/v2/{site.css,site.js,arts.json,rma-icon-gold.png} and src/v2/fragments/*.html"""
+import sys, os, re, json, shutil
+src, cap, icon, out = sys.argv[1:5]
+s = open(src).read()
+pub = os.path.join(out, "public/v2"); frag = os.path.join(out, "src/v2/fragments")
+os.makedirs(pub, exist_ok=True); os.makedirs(frag, exist_ok=True)
+from PIL import Image
+_im = Image.open(icon).convert("RGBA"); _im.thumbnail((96, 96), Image.LANCZOS); _im.save(os.path.join(pub, "rma-icon-gold.png"), optimize=True)
+
+def one(hay, a, b, n=1):
+    c = hay.count(a)
+    if c != n: raise SystemExit("expected %d of %r, found %d" % (n, a[:70], c))
+    return hay.replace(a, b)
+
+# ---------- data the routes need ----------
+arts = json.loads(re.search(r"var ARTS = (\{.*?\});\n", s, re.S).group(1))
+POSTURL = {k: v["src"].rstrip("/").split("/")[-1] for k, v in arts.items()}
+RT = {k: max(1, round(v["w"] / 230)) for k, v in arts.items()}
+json.dump(arts, open(os.path.join(pub, "arts.json"), "w"), separators=(",", ":"))
+data = json.loads(re.search(r"var DATA = (\{.*?\});\n", s, re.S).group(1))
+SVC = [x["slug"] for x in data["services"]]
+CASES = sorted(set(re.findall(r'"slug": "(case-[a-z0-9-]+)"', s)))
+PAGES = {"home": "/", "services": "/services", "packages": "/packages", "case-studies": "/case-studies", "about": "/about",
+         "contact": "/contact", "blog": "/blog", "ota-calculator": "/tools/ota-commission-calculator", "sample-report": "/sample-report"}
+def path_for(k):
+    if k in PAGES: return PAGES[k]
+    if k in SVC: return "/services/" + k
+    if k in CASES: return "/case-studies/" + k[len("case-"):]
+    if k in POSTURL: return "/blog/" + POSTURL[k]
+    return None
+ROUTES = dict((k, path_for(k)) for k in list(PAGES) + SVC + CASES + list(POSTURL))
+json.dump(ROUTES, open(os.path.join(out, "src/v2/routes.json"), "w"), indent=1)
+
+# ---------- CSS ----------
+styles = re.findall(r"<style>(.*?)</style>", s, re.S)
+css = max(styles, key=len)
+css = re.sub(r"\.curtain[^{]*\{[^}]*\}\n?", "", css)
+css = re.sub(r"\.cur(\.on|\.big)? \{[^}]*\}\n?", "", css)
+css = re.sub(r"@keyframes lift[^\n]*\n", "", css)
+css = re.sub(r"\.view\.play[^{]*\{[^}]*\}\n?", "", css)   # page-change motion goes; a plain fade replaces it
+css = css.replace('"DM Sans"', 'var(--font-dm-sans, "DM Sans"), "DM Sans"').replace("'DM Sans'", 'var(--font-dm-sans, "DM Sans"), "DM Sans"')
+css = css.replace("assets/brand/rma-icon-gold.png", "/v2/rma-icon-gold.png")
+css = ("[hidden]:not([hidden=until-found i]){display:none!important}img{max-width:100%}\n" + css +
+       "\n/* production: a plain fade when a page opens */\n@keyframes v2in{from{opacity:0}}\n.view.play>*:not(:first-child){animation:v2in .45s ease both}\n"
+       "@media (prefers-reduced-motion: reduce){.view.play>*{animation:none}}\n")
+css += ".skip{position:absolute;left:-9999px;top:0}.skip:focus{left:16px;top:16px;z-index:200;background:var(--gold);color:var(--black);padding:10px 16px;font-weight:600}\n"
+open(os.path.join(out, "src/v2/site.css"), "w").write(css)
+
+# ---------- JS ----------
+js = max(re.findall(r"<script>(.*?)</script>", s, re.S), key=len)
+js = one(js, 'var $ = function (id) { return document.getElementById(id); };',
+  'var $ = function (id) { return document.getElementById(id) || document.createElement(id === "cv" ? "canvas" : "div"); };\n'
+  '  var ROUTES = ' + json.dumps(ROUTES, separators=(",", ":")) + ';\n'
+  '  var RT = ' + json.dumps(RT, separators=(",", ":")) + ';\n'
+  '  var pathFor = function (k) { return ROUTES[k] || "#" + k; };\n'
+  '  var PAGE = (document.querySelector("main.view") || {}).dataset || {};\n'
+  '  var fixLinks = function (root) { [].forEach.call((root || document).querySelectorAll("a[href^=\'#\']"), function (a) { var k = a.getAttribute("href").slice(1); if (ROUTES[k]) a.setAttribute("href", ROUTES[k]); }); };\n'
+  '  if (window.MutationObserver) new MutationObserver(function (ms) { ms.forEach(function (m) { [].forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1) { if (n.matches("a[href^=\'#\']")) fixLinks(n.parentNode); else fixLinks(n); } }); }); }).observe(document.documentElement, { childList: true, subtree: true });')
+js = re.sub(r"""document\.querySelector\(("[^"]*"|'[^']*')\)\.(?=[a-zA-Z])""", r"Q(\1).", js)
+js = js.replace('  var ROUTES = ', '  var Q = function (q) { return document.querySelector(q) || document.createElement("div"); };\n  var ROUTES = ', 1)
+js = re.sub(r"var ARTS = \{.*?\};\n", "var ARTS = {};\n", js, count=1, flags=re.S)
+js = one(js, 'function rtOf(sl) { var a = typeof ARTS !== "undefined" && ARTS && ARTS[sl]; return a ? Math.max(1, Math.round(a.w / 230)) : 0; }',
+            'function rtOf(sl) { return RT[sl] || 0; }')
+for fn in ["function resize() {", "function draw(t) {", "function paintKept(v) {"]:
+    js = one(js, fn, fn + " if (!cv.isConnected) return;")
+# routing: the page says which view it is
+js = js.replace('var h = (location.hash || "").replace("#", ""), view =', 'var h = PAGE.key || PAGE.view || "home", view =')
+js = js.replace('var h = (location.hash || "").replace("#", "");\n    if (!(SV[h]', 'var h = PAGE.key || PAGE.view || "home";\n    if (!(SV[h]')
+js = one(js, 'window.addEventListener("hashchange", route);',
+  'window.addEventListener("hashchange", function () { var k = (location.hash || "").slice(1); if (ROUTES[k]) location.replace(ROUTES[k]); });')
+js = js.replace('getAttribute("href") === "#" + navFor', 'getAttribute("href") === pathFor(navFor)')
+js = one(js, '$("nextp").setAttribute("href", "#" + nx[0]);', '$("nextp").setAttribute("href", pathFor(nx[0]));')
+js = one(js, 'location.hash = r.o.h.slice(1);', 'location.href = pathFor(r.o.h.slice(1));')
+# search reads article bodies only once it is opened
+js = one(js, '    document.documentElement.style.overflow = "hidden"; runSearch(); sQ.focus(); sQ.select();\n  }',
+  '    document.documentElement.style.overflow = "hidden"; runSearch(); sQ.focus(); sQ.select();\n'
+  '    if (!ARTS._loaded) { ARTS._loaded = 1; fetch("/v2/arts.json").then(function (r) { return r.json(); }).then(function (a) { for (var k in a) ARTS[k] = a[k]; sIdx = null; if (!srch.hidden) runSearch(); }).catch(function () {}); }\n  }')
+# the live ticker is gone
+js = one(js, 'setInterval(tick, reduce ? 1000 : 100); tick();', '')
+# real destinations instead of mockup toasts
+js = one(js, 'if (b) { var t = $("toast"); t.textContent = "Mockup. On the live site this opens " + b.dataset.mock + ".";',
+  'if (b && /WhatsApp/.test(b.dataset.mock)) { window.open("https://wa.me/27688161597?text=" + encodeURIComponent("Hi Revolution Media, I would like to chat about marketing for my property."), "_blank", "noopener"); return; }\n'
+  '    if (b && /referral/.test(b.dataset.mock)) { location.href = "/referral-program"; return; }\n'
+  '    if (b) { var t = $("toast"); t.textContent = "Opens " + b.dataset.mock + ".";')
+js = js.replace("assets/brand/rma-icon-gold.png", "/v2/rma-icon-gold.png")
+js = js.replace("Mockup. On the live site this sends your request. Nothing was sent.", "Preview. Requests are connected before launch, so nothing was sent.")
+open(os.path.join(pub, "site.js"), "w").write(js)
+import hashlib
+open(os.path.join(out, "src/v2/version.ts"), "w").write('// Generated. Changes whenever site.js changes, so browsers fetch the new file.\nexport const SITE_JS = "/v2/site.js?v=%s";\n' % hashlib.sha1(js.encode()).hexdigest()[:10])
+
+# ---------- HTML fragments ----------
+def clean(h):
+    h = re.sub(r"<style>.*?</style>|<link[^>]*>|<meta[^>]*>|<title>.*?</title>", "", h, flags=re.S)
+    h = h.replace("assets/brand/rma-icon-gold.png", "/v2/rma-icon-gold.png")
+    h = h.replace("Mockup. On the live site this sends your request and we confirm by email. Nothing was sent.",
+                  "Preview. Bookings are connected before launch, so nothing is sent yet.")
+    h = re.sub(r'href="#([a-z0-9-]+)"', lambda m: 'href="%s"' % (ROUTES.get(m.group(1)) or "#" + m.group(1)), h)
+    h = re.sub(r"\n\s*\n+", "\n", h)
+    return h.strip()
+first = None
+for f in sorted(os.listdir(cap)):
+    if not f.endswith(".json"): continue
+    d = json.load(open(os.path.join(cap, f))); k = f[:-5]
+    if first is None:
+        first = d
+        open(os.path.join(frag, "chrome-top.html"), "w").write(clean(d["top"]))
+        open(os.path.join(frag, "chrome-bottom.html"), "w").write(clean(d["bot"]))
+    m = clean(d["main"])
+    m = re.sub(r"^<main([^>]*)>|</main>$", "", m).strip()
+    open(os.path.join(frag, k + ".html"), "w").write(m)
+    print("fragment", k, len(m))
+bad = [w for w in ["Mockup", "—"] if w in js + css + open(os.path.join(frag, "chrome-bottom.html")).read()]
+print("css", len(css), "js", len(js), "routes", len(ROUTES), "leftover:", bad)
+
+# TypeScript modules so the pages import the HTML at build time (no file reads at runtime)
+for f in os.listdir(frag):
+    if f.endswith(".html"):
+        open(os.path.join(frag, f[:-5] + ".ts"), "w").write("// Generated by scripts/v2/build.py from design/mockup.html. Do not edit by hand.\nconst html: string = " + json.dumps(open(os.path.join(frag, f)).read()) + ";\nexport default html;\n")
+        os.remove(os.path.join(frag, f))
+pk = json.loads(re.search(r"var PK = (\[.*?\]);", s, re.S).group(1))
+json.dump(pk, open(os.path.join(out, "src/v2/packages.json"), "w"), indent=1)
