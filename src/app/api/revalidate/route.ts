@@ -14,6 +14,9 @@ export async function POST(request: NextRequest) {
     revalidatePath(`/blog/${body.slug.current}`);
   }
   revalidatePath("/sitemap.xml");
+  // Every rebuilt page carries the post list (search, home, topic pages, llms.txt).
+  revalidatePath("/", "layout");
+  revalidatePath("/llms.txt");
 
   return NextResponse.json({ revalidated: true, now: Date.now() });
 }

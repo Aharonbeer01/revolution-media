@@ -4,6 +4,7 @@ import top from "@/v2/fragments/chrome-top";
 import bottom from "@/v2/fragments/chrome-bottom";
 import { SITE_JS } from "@/v2/version";
 import { View } from "@/v2/View";
+import { notFoundHtml } from "@/v2/notfound";
 import { dmSans, RootHeadTags, RootBodyTags } from "@/lib/root-shell";
 
 /*
@@ -17,12 +18,7 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
-const html = `<section class="page-head"><div class="wrap">
-  <div class="eyebrow">404</div>
-  <h1>We couldn&#39;t find that page</h1>
-  <p class="sub">It may have moved, or the link may be wrong. These are good places to start.</p>
-  <p class="act"><a class="btn btn-primary" href="/">Go to the homepage</a> <a class="btn btn-sec" href="/services">See our services</a> <a class="btn btn-sec" href="/blog">Read the blog</a></p>
-</div></section>`;
+const html = notFoundHtml;
 
 export default function GlobalNotFound() {
   return (

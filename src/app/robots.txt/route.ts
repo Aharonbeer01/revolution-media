@@ -33,6 +33,8 @@ const aiBots = [
   "Perplexity-User",
   "ClaudeBot",
   "Claude-User",
+  "Claude-SearchBot",
+  "Bingbot",
   "Google-Extended",
   "Applebot-Extended",
 ];

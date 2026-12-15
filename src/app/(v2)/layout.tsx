@@ -2,6 +2,7 @@ import "@/v2/site.css";
 import top from "@/v2/fragments/chrome-top";
 import bottom from "@/v2/fragments/chrome-bottom";
 import { SITE_JS } from "@/v2/version";
+import { getPosts, postsJson } from "@/v2/blog";
 import { dmSans, rootMetadata, RootHeadTags, RootBodyTags } from "@/lib/root-shell";
 
 /*
@@ -15,11 +16,15 @@ import { dmSans, rootMetadata, RootHeadTags, RootBodyTags } from "@/lib/root-she
 
 export const metadata = rootMetadata;
 
-export default function V2Layout({
+// The post list below comes from Sanity; refresh it hourly.
+export const revalidate = 3600;
+
+export default async function V2Layout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const posts = await getPosts();
   return (
     <html lang="en" className={dmSans.variable}>
       <head>
@@ -33,6 +38,7 @@ export default function V2Layout({
         <div style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: top }} />
         {children}
         <div style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: bottom }} />
+        <script id="rma-posts" type="application/json" dangerouslySetInnerHTML={{ __html: postsJson(posts) }} />
         <script src={SITE_JS} defer />
       </body>
     </html>

@@ -1,0 +1,172 @@
+{
+ "paths": [
+  [
+   "Cut what you pay OTAs",
+   "For properties where most bookings arrive through Booking.com, Expedia or Airbnb.",
+   [
+    [
+     "post-ota-dependency-the-hidden-risk-facing-south-african-lodg",
+     "Why a high OTA share is a business risk, not just a cost."
+    ],
+    [
+     "post-how-to-reduce-ota-commissions-the-real-maths-behind-15-to",
+     "What commission really costs a year, and seven levers that move it."
+    ],
+    [
+     "post-the-complete-direct-booking-strategy-for-lodges-and-bout",
+     "The full system for winning bookings direct."
+    ],
+    [
+     "post-how-to-set-up-a-booking-engine-that-drives-more-direct-r",
+     "Make sure the last click actually converts."
+    ]
+   ],
+   "ota-calculator",
+   "Work out your own commission bill"
+  ],
+  [
+   "Fill the quiet months",
+   "For seasonal properties with midweek gaps or a low season they dread.",
+   [
+    [
+     "post-meta-ads-for-hotels-how-to-fill-empty-rooms-in-off-peak",
+     "Create demand for dates nobody was searching for."
+    ],
+    [
+     "post-the-festive-season-playbook-fill-your-december-calendar",
+     "Plan peak season early enough to protect the rate."
+    ],
+    [
+     "post-google-ads-for-hotels-the-complete-2026-guide",
+     "Capture travellers who are already looking."
+    ],
+    [
+     "post-email-marketing-for-hotels-build-loyalty-and-drive-repea",
+     "Bring past guests back when you need them most."
+    ]
+   ],
+   "meta-ads",
+   "See how we run off-peak campaigns"
+  ],
+  [
+   "Prove what marketing returns",
+   "For owners who want to know which spend is working before adding more.",
+   [
+    [
+     "post-the-8-point-hotel-digital-marketing-audit-run-it-yoursel",
+     "Find the gaps in an afternoon."
+    ],
+    [
+     "post-how-to-measure-hotel-marketing-roi-and-stop-guessing",
+     "Track bookings, not likes."
+    ],
+    [
+     "post-google-search-console-now-tracks-your-instagram-and-tikt",
+     "Use the free data you already have."
+    ],
+    [
+     "post-hotel-marketing-beyond-google-the-channels-everyone-forg",
+     "Check the channels most properties forget."
+    ]
+   ],
+   "marketing-strategy",
+   "See how we build a strategy"
+  ],
+  [
+   "Build content that books",
+   "For properties ready to show up properly on Instagram and TikTok.",
+   [
+    [
+     "post-hotel-content-creation-that-drives-bookings-not-just-lik",
+     "Content that leads to a booking, not just a like."
+    ],
+    [
+     "post-tiktok-marketing-for-hotels-vs-instagram-where-should-yo",
+     "Choose where your effort goes first."
+    ],
+    [
+     "post-the-complete-phone-filming-kit-for-hotels-gear-by-budget",
+     "Film it well with a phone and a small budget."
+    ],
+    [
+     "post-social-media-strategy-for-hotels-beyond-likes-to-direct",
+     "Turn followers into direct enquiries."
+    ]
+   ],
+   "content-creation",
+   "See our content service"
+  ]
+ ],
+ "cta": {
+  "Direct Bookings and Revenue": [
+   [
+    "ota-calculator",
+    "Tool",
+    "OTA commission calculator",
+    "See what commission costs your property each year, platform by platform."
+   ],
+   [
+    "marketing-strategy",
+    "Service",
+    "Marketing Strategy",
+    "A direct booking plan built around your rooms, rates and seasons."
+   ]
+  ],
+  "Paid Media and Search": [
+   [
+    "google-ads",
+    "Service",
+    "Google Ads",
+    "Campaigns that capture travellers already searching for a stay like yours."
+   ],
+   [
+    "meta-ads",
+    "Service",
+    "Meta Ads",
+    "Demand creation on Facebook and Instagram, tracked to the booking."
+   ]
+  ],
+  "Social and Content": [
+   [
+    "content-creation",
+    "Service",
+    "Content Creation",
+    "Short-form video and photography that makes people want to stay."
+   ],
+   [
+    "social-media-management",
+    "Service",
+    "Social Media Management",
+    "Consistent, on-brand channels that send guests to your booking engine."
+   ]
+  ],
+  "Strategy and Measurement": [
+   [
+    "marketing-strategy",
+    "Service",
+    "Marketing Strategy",
+    "Know where every dollar goes and what it brings back."
+   ],
+   [
+    "ota-calculator",
+    "Tool",
+    "OTA commission calculator",
+    "Put a number on what your OTA mix costs before you plan."
+   ]
+  ],
+  "Hospitality Tech": [
+   [
+    "marketing-strategy",
+    "Service",
+    "Marketing Strategy",
+    "A stack and a plan that work together to win direct bookings."
+   ],
+   [
+    "ota-calculator",
+    "Tool",
+    "OTA commission calculator",
+    "See what moving bookings direct is worth to your property."
+   ]
+  ]
+ }
+}

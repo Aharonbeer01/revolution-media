@@ -1355,3 +1355,14 @@ html:not([data-view="post"]) .top .prog { display: none; }
 .view.play>*:not(:first-child){animation:v2in .45s ease both}
 @media (prefers-reduced-motion: reduce){.view.play>*{animation:none}}
 .skip{position:absolute;left:-9999px;top:0}.skip:focus{left:16px;top:16px;z-index:200;background:var(--gold);color:var(--black);padding:10px 16px;font-weight:600}
+
+.cat-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--g200); }
+.cat-links .k { flex-basis: 100%; margin: 0 0 4px; }
+.cat-links a { color: var(--black); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.cat-links a:hover { text-decoration-thickness: 2px; }
+.cat-intro a, #poMeta a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.po-src { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--g200); }
+.po-src p { margin: 0 0 12px; font-size: 15px; color: var(--g600); }
+.po-src [google-add-preferred-source-btn] { min-height: 60px; }
+.prose figure img { width: 100%; height: auto; border-radius: 12px; }
+.prose figcaption { margin-top: 8px; font-size: 14px; color: var(--g600); }

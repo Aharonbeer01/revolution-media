@@ -87,3 +87,16 @@ export const POSTS_BY_SLUGS_QUERY = groq`
     category
   }
 `;
+
+// The rebuilt site: every post with what lists and search need, and a word
+// count for the reading time.
+export const V2_POSTS_QUERY = groq`
+  *[_type == "post" && publishedAt <= now()] | order(publishedAt desc) {
+    title,
+    "slug": slug.current,
+    excerpt,
+    category,
+    publishedAt,
+    "words": length(string::split(pt::text(body), " "))
+  }
+`;

@@ -46,6 +46,19 @@ css = ("[hidden]:not([hidden=until-found i]){display:none!important}img{max-widt
        "\n/* production: a plain fade when a page opens */\n@keyframes v2in{from{opacity:0}}\n.view.play>*:not(:first-child){animation:v2in .45s ease both}\n"
        "@media (prefers-reduced-motion: reduce){.view.play>*{animation:none}}\n")
 css += ".skip{position:absolute;left:-9999px;top:0}.skip:focus{left:16px;top:16px;z-index:200;background:var(--gold);color:var(--black);padding:10px 16px;font-weight:600}\n"
+# blog topic links and the Google preferred-source slot, new in the rebuild
+css += """
+.cat-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 22px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--g200); }
+.cat-links .k { flex-basis: 100%; margin: 0 0 4px; }
+.cat-links a { color: var(--black); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.cat-links a:hover { text-decoration-thickness: 2px; }
+.cat-intro a, #poMeta a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.po-src { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--g200); }
+.po-src p { margin: 0 0 12px; font-size: 15px; color: var(--g600); }
+.po-src [google-add-preferred-source-btn] { min-height: 60px; }
+.prose figure img { width: 100%; height: auto; border-radius: 12px; }
+.prose figcaption { margin-top: 8px; font-size: 14px; color: var(--g600); }
+"""
 open(os.path.join(out, "src/v2/site.css"), "w").write(css)
 
 # ---------- JS ----------
@@ -94,6 +107,45 @@ js = one(js, 'if (b) { var t = $("toast"); t.textContent = "Mockup. On the live 
   '    if (b) { var t = $("toast"); t.textContent = "Opens " + b.dataset.mock + ".";')
 js = js.replace("assets/brand/rma-icon-gold.png", "/v2/rma-icon-gold.png")
 js = js.replace("Mockup. On the live site this sends your request. Nothing was sent.", "Preview. Requests are connected before launch, so nothing was sent.")
+
+# ---- Phase 3: the blog comes from Sanity, rendered on the server ----
+# The reading paths and the "put this to work" links are design content, so the
+# server renders them from the same data site.js uses.
+def js_literal(name):
+    m = re.search(r"var " + name + r" = (\[.*?\n  \]|\{.*?\n  \});", js, re.S)
+    assert m, name
+    return json.loads(re.sub(r",(\s*[\]}])", r"\1", m.group(1)))
+json.dump({"paths": js_literal("PATHS"), "cta": js_literal("PO_CTA")},
+          open(os.path.join(out, "src/v2/blog-data.json"), "w"), indent=1)
+# The page lists the live posts as JSON; site.js uses them instead of the
+# mockup's fixed list, so new posts appear in search, the blog and the home page.
+js = one(js, "DATA.posts.forEach(function (x) { PO[x.slug] = x; });",
+  '(function () { var el = document.getElementById("rma-posts"); if (!el) return; try { var P = JSON.parse(el.textContent); if (!P.length) return; DATA.posts = P; P.forEach(function (x) { ROUTES[x.slug] = x.path; RT[x.slug] = x.rt; }); } catch (e) {} })();\n'
+  '  DATA.posts.forEach(function (x) { PO[x.slug] = x; });')
+# A post's content is already on the page: only wire the contents list,
+# progress and the active heading.
+RENDER_POST = (
+  '  function renderPost(slug) {\n'
+  '    var body = $("poBody");\n'
+  '    poWords = +(body.dataset.words || 0);\n'
+  '    poHeads = [].slice.call(body.querySelectorAll("h2[id]"));\n'
+  '    var links = document.querySelectorAll("#poToc a");\n'
+  '    if (poIO) poIO.disconnect();\n'
+  '    if (window.IntersectionObserver) {\n'
+  '      poIO = new IntersectionObserver(function (es) { es.forEach(function (en) { if (!en.isIntersecting) return; for (var k = 0; k < links.length; k++) links[k].classList.toggle("on", links[k].dataset.to === en.target.id); }); }, { rootMargin: "-20% 0px -70% 0px" });\n'
+  '      poHeads.forEach(function (h) { poIO.observe(h); });\n'
+  '    }\n'
+  '    if (links[0]) links[0].classList.add("on");\n'
+  '    setTimeout(poProgress, 0);\n'
+  '  }\n')
+m = re.search(r"  function renderPost\(slug\) \{.*?setTimeout\(poProgress, 0\);\n  \}\n", js, re.S)
+js = js[:m.start()] + RENDER_POST + js[m.end():]
+# a reading path never points at a post that is no longer published
+js = one(js, "  function renderPaths(anim) {", '  PATHS.forEach(function (p) { p[2] = p[2].filter(function (x) { return PO[x[0]]; }); });\n  function renderPaths(anim) {')
+# category pages are a view of their own, under Blog in the menu
+js = one(js, 'var VIEWS = ["home", "services", "packages", "case-studies", "about", "contact", "blog", ', 'var VIEWS = ["home", "services", "packages", "case-studies", "about", "contact", "blog", "blog-category", ')
+js = one(js, 'view === "post" ? "blog" : view === "case"', '(view === "post" || view === "blog-category") ? "blog" : view === "case"')
+js = one(js, 'blog: ["contact", "Contact"],', 'blog: ["contact", "Contact"], "blog-category": ["blog", "All articles"],')
 open(os.path.join(pub, "site.js"), "w").write(js)
 import hashlib
 open(os.path.join(out, "src/v2/version.ts"), "w").write('// Generated. Changes whenever site.js changes, so browsers fetch the new file.\nexport const SITE_JS = "/v2/site.js?v=%s";\n' % hashlib.sha1(js.encode()).hexdigest()[:10])
