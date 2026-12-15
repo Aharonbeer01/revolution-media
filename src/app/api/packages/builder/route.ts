@@ -1,86 +1,29 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendNotificationEmail } from "@/lib/email";
 
-interface BuilderFormData {
-  foundations: string[];
-  addOns: string[];
-  propertyName: string;
-  country: string;
-  rooms: string;
-  website: string;
-  notes: string;
-  name: string;
-  email: string;
-  phone: string;
-}
+/*
+ * Custom package requests from the package builder. Emails the agency inbox;
+ * nothing is stored. The rebuilt builder asks for the property and a work
+ * email, so only a foundation and the email are required.
+ */
+
+const str = (v: unknown, max = 200) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+const list = (v: unknown) => (Array.isArray(v) ? v.map((x) => str(x, 120)).filter(Boolean).slice(0, 30) : []);
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 export async function POST(request: NextRequest) {
   try {
-    const body: BuilderFormData = await request.json();
+    const b = await request.json();
+    // A hidden field people never see; bots fill it in.
+    if (str(b.company_site)) return NextResponse.json({ success: true });
+    const foundations = list(b.foundations);
+    const addOns = list(b.addOns);
+    const email = str(b.email);
+    if (!foundations.length) return NextResponse.json({ error: "Please choose at least one foundation." }, { status: 400 });
+    if (!EMAIL.test(email)) return NextResponse.json({ error: "A valid email address is required." }, { status: 400 });
+    const or = (v: unknown, max = 200) => str(v, max) || "Not given";
 
-    const {
-      foundations,
-      addOns,
-      propertyName,
-      country,
-      rooms,
-      website,
-      notes,
-      name,
-      email,
-      phone,
-    } = body;
-
-    // A foundation selection is structurally required.
-    if (!Array.isArray(foundations) || foundations.length === 0) {
-      return NextResponse.json(
-        { error: "Please choose at least one foundation." },
-        { status: 400 }
-      );
-    }
-
-    if (!propertyName || typeof propertyName !== "string" || propertyName.trim().length === 0) {
-      return NextResponse.json(
-        { error: "Property name is required." },
-        { status: 400 }
-      );
-    }
-
-    if (!country || typeof country !== "string" || country.trim().length === 0) {
-      return NextResponse.json(
-        { error: "Country is required." },
-        { status: 400 }
-      );
-    }
-
-    if (!rooms || typeof rooms !== "string" || rooms.trim().length === 0) {
-      return NextResponse.json(
-        { error: "Number of rooms is required." },
-        { status: 400 }
-      );
-    }
-
-    if (!name || typeof name !== "string" || name.trim().length === 0) {
-      return NextResponse.json(
-        { error: "Name is required." },
-        { status: 400 }
-      );
-    }
-
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-    if (!email || typeof email !== "string" || !emailRegex.test(email.trim())) {
-      return NextResponse.json(
-        { error: "A valid email address is required." },
-        { status: 400 }
-      );
-    }
-
-    const addOnLines =
-      Array.isArray(addOns) && addOns.length > 0
-        ? addOns.map((a) => `  - ${a}`)
-        : ["  - None selected"];
-
-    await sendNotificationEmail({
+    const sent = await sendNotificationEmail({
       subject: "New Custom Package Request - Revolution Media",
       body: [
         "A new custom package request has been submitted from the package builder.",
@@ -89,36 +32,29 @@ export async function POST(request: NextRequest) {
         ...foundations.map((f) => `  - ${f}`),
         "",
         "Add-ons:",
-        ...addOnLines,
+        ...(addOns.length ? addOns.map((a) => `  - ${a}`) : ["  - None selected"]),
         "",
         "Property details:",
-        `  Property: ${propertyName.trim()}`,
-        `  Country: ${country.trim()}`,
-        `  Rooms: ${rooms.trim()}`,
-        `  Website: ${website && website.trim().length > 0 ? website.trim() : "Not provided"}`,
+        `  Property: ${or(b.propertyName)}`,
+        `  Type: ${or(b.propertyType, 60)}`,
+        `  Rooms: ${or(b.rooms, 10)}`,
+        `  Country: ${or(b.country, 80)}`,
+        `  Main goal: ${or(b.goal, 80)}`,
+        `  Start: ${or(b.start, 80)}`,
         "",
         "Contact:",
-        `  Name: ${name.trim()}`,
-        `  Email: ${email.trim()}`,
-        `  Phone / WhatsApp: ${phone && phone.trim().length > 0 ? phone.trim() : "Not provided"}`,
+        `  Email: ${email}`,
         "",
-        "Notes:",
-        notes && notes.trim().length > 0 ? notes.trim() : "None",
+        "They expect a tailored proposal by email within two business days.",
       ].join("\n"),
     });
-
-    return NextResponse.json(
-      {
-        success: true,
-        message:
-          "Got it. We'll review your property and come back within two business days with a tailored proposal.",
-      },
-      { status: 200 }
-    );
+    // Tell the visitor if the email did not go, so they can write to us instead.
+    if (!sent.success) return NextResponse.json({ error: "Could not send right now." }, { status: 502 });
+    return NextResponse.json({
+      success: true,
+      message: "Got it. We'll review your property and come back within two business days with a tailored proposal.",
+    });
   } catch {
-    return NextResponse.json(
-      { error: "Invalid request. Please check your submission and try again." },
-      { status: 400 }
-    );
+    return NextResponse.json({ error: "Invalid request. Please check your submission and try again." }, { status: 400 });
   }
 }

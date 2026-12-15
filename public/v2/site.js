@@ -277,7 +277,7 @@
     $("panel").setAttribute("aria-labelledby", "st" + i);
     $("guestSays").textContent = STAGES[i].says;
     var tb = $("st" + i); $("dot").style.left = tb.offsetLeft + "px"; $("dot").style.top = tb.offsetTop + "px";
-    $("svcList").innerHTML = STAGES[i].svc.map(function (s) { return "<li><h3>" + s[0] + "</h3><p>" + s[1] + "</p><a class=\"lnk\" href=\"#" + SLUG[s[0]] + "\">Learn more</a></li>"; }).join("");
+    $("svcList").innerHTML = STAGES[i].svc.map(function (s) { return "<li><h3>" + s[0] + "</h3><p>" + s[1] + "</p><a class=\"lnk\" href=\"#" + SLUG[s[0]] + "\">Learn more<span class=\"vh\"> about " + s[0] + "</span></a></li>"; }).join("");
   }
   $("stages").addEventListener("click", function (e) {
     var b = e.target.closest(".stage"); if (!b) return; var j = +b.id.slice(2); auto.j = false;
@@ -538,12 +538,21 @@
     e.preventDefault();
     var em = $("b3Email").value.trim();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { $("b3Email").setAttribute("aria-invalid", "true"); $("b3Err").textContent = em ? "That email address looks incomplete." : "Add an email so we can send the proposal."; $("b3Email").focus(); return; }
+    if (!this._ok) {
+      var form = this, btn = form.querySelector("button[type=submit]"), label = btn.textContent, pick = function (sel) { return Array.prototype.map.call(document.querySelectorAll(sel), function (b) { return b.textContent; }); };
+      btn.disabled = true; btn.textContent = "Sending"; $("b3Err").textContent = "";
+      fetch("/api/packages/builder", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ foundations: pick("#founds button[aria-pressed=true] .t"), addOns: pick("#addGroups button[aria-pressed=true]"), propertyName: $("b3Name").value.trim(), propertyType: $("b3Type").value, rooms: $("b3Rooms").value.trim(), country: $("b3Where").value.trim(), goal: chosen("b3Goal"), start: chosen("b3When"), email: em, company_site: $("b3Hp").value }) })
+        .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
+        .catch(function () { btn.disabled = false; btn.textContent = label; $("b3Err").textContent = "That did not send. Please email info@revolutionmedia.agency and we will reply from there."; });
+      return;
+    }
+    this._ok = 0;
     var sum = $("sumBtn").parentNode; if (!sumIdle) sumIdle = sum.innerHTML;
     var items = Array.prototype.map.call($("sumList").querySelectorAll("li"), function (l) { return l.textContent; });
     var nm = $("b3Name").value.trim() || "Your property", rm = parseInt($("b3Rooms").value, 10), wh = $("b3Where").value.trim();
     var who = $("b3Type").value + (rm > 0 ? ", " + rm + " " + (rm === 1 ? "room" : "rooms") : "") + (wh ? ", " + wh : "");
     var esc = function (t) { return t.replace(/&/g, "&amp;").replace(/</g, "&lt;"); };
-    sum.innerHTML = "<span class='sent-k'>Proposal request ready</span><p class='sent-t'>" + esc(nm) + "</p><p class='pwho'>" + esc(who) + ". Goal: " + chosen("b3Goal").toLowerCase() + ". Start: " + chosen("b3When").toLowerCase() + ".</p><ul>" + items.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul><ul class='next' aria-label='What happens next'><li><b>Today</b><span>We review your selection against your property type and size.</span></li><li><b>2 days</b><span>Your tailored proposal arrives at " + esc(em) + ", with scope, timeline and reporting.</span></li><li><b>Then</b><span>A 30-minute call to walk through it and adjust anything.</span></li></ul><p class='fine'>Preview. Requests are connected before launch, so nothing was sent.</p><button class='lnk' type='button' id='sumEdit'>Change my package</button>";
+    sum.innerHTML = "<span class='sent-k'>Proposal request sent</span><p class='sent-t'>" + esc(nm) + "</p><p class='pwho'>" + esc(who) + ". Goal: " + chosen("b3Goal").toLowerCase() + ". Start: " + chosen("b3When").toLowerCase() + ".</p><ul>" + items.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul><ul class='next' aria-label='What happens next'><li><b>Today</b><span>We review your selection against your property type and size.</span></li><li><b>2 days</b><span>Your tailored proposal arrives at " + esc(em) + ", with scope, timeline and reporting.</span></li><li><b>Then</b><span>A 30-minute call to walk through it and adjust anything.</span></li></ul><p class='fine'>Sent to our team. We reply by email.</p><button class='lnk' type='button' id='sumEdit'>Change my package</button>";
     $("sumEdit").focus();
     if (window.innerWidth < 960) sum.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
   });
@@ -582,9 +591,22 @@
   function refreshAgenda() { if ($("agenda")) $("agenda").innerHTML = agendaItems(); }
   $("resvForm").addEventListener("submit", function (e) {
     e.preventDefault();
+    if (!this._ok) {
+      var form = this, nm = $("rvName").value.trim(), em = $("rvEmail").value.trim(), btn = form.querySelector("button[type=submit]");
+      $("rvErr").textContent = ""; $("rvEmail").removeAttribute("aria-invalid"); $("rvName").removeAttribute("aria-invalid");
+      if (!nm) { $("rvName").setAttribute("aria-invalid", "true"); $("rvErr").textContent = "Add your name so we know who to expect."; $("rvName").focus(); return; }
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { $("rvEmail").setAttribute("aria-invalid", "true"); $("rvErr").textContent = em ? "That email address looks incomplete." : "Add an email so we can confirm the time."; $("rvEmail").focus(); return; }
+      var dd = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], tt = $("times").querySelector("[aria-pressed=true]").dataset.v;
+      var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending";
+      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ day: longFmt.format(dd).replace(",", ""), time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), page: location.pathname, company_site: $("rvHp").value }) })
+        .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
+        .catch(function () { btn.disabled = false; btn.textContent = label; $("rvErr").textContent = "That did not send. Please email info@revolutionmedia.agency and we will reply from there."; });
+      return;
+    }
+    this._ok = 0;
     var day = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], time = $("times").querySelector("[aria-pressed=true]").dataset.v;
     $("doneWhen").textContent = longFmt.format(day).replace(",", "") + ", " + time + (TZ ? " (" + TZ + ")" : "");
-    $("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + agendaItems().replace(/<li class="empty">.*?<\/li>/, "");
+    $("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + (flagged().length ? "<li>" + flagged().join(". ") + "</li>" : "");
     $("resvForm").hidden = true; $("resvDone").hidden = false; $("resvBack").focus();
   });
   $("resvBack").addEventListener("click", function () { $("resvDone").hidden = true; $("resvForm").hidden = false; });

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
-import { GoogleTagManager, GoogleTagManagerNoScript, AhrefsAnalytics } from "@/components/analytics/GoogleAnalytics";
-import { MicrosoftClarity } from "@/components/analytics/MicrosoftClarity";
+import { GoogleTagManagerNoScript, AhrefsAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { DeferredTags } from "@/components/analytics/DeferredTags";
 import { PreferredSourceScript } from "@/components/seo/PreferredSourceButton";
 import { SITE_URL } from "@/lib/constants";
 
@@ -60,10 +60,8 @@ export function RootHeadTags() {
   return (
     <>
         {/* Google tag (gtag.js) */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-0E82RYW396"
-        ></script>
+        {/* gtag.js itself loads with the other tags (DeferredTags); the
+            calls below queue in dataLayer until it arrives. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
@@ -92,10 +90,9 @@ export function RootHeadTags() {
 export function RootBodyTags() {
   return (
     <>
-        <GoogleTagManager />
+        <DeferredTags />
         <GoogleTagManagerNoScript />
         <AhrefsAnalytics />
-        <MicrosoftClarity />
         <PreferredSourceScript />
         <script
           type="application/ld+json"

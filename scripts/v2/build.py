@@ -59,6 +59,8 @@ css += """
 .prose figure img { width: 100%; height: auto; border-radius: 12px; }
 .prose figcaption { margin-top: 8px; font-size: 14px; color: var(--g600); }
 """
+css += "\n.vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }\n"
+css += "\n.resv input:not(.vh) { height: 48px; width: 100%; border: 1px solid var(--g200); border-radius: 4px; background: var(--white); color: var(--black); padding: 0 12px; font: inherit; font-size: 16px; }\n.resv input:focus { border-color: var(--black); outline: none; box-shadow: 0 0 0 1px var(--black); }\n.resv input[aria-invalid=\"true\"] { border-color: #B3261E; box-shadow: 0 0 0 1px #B3261E; }\n.resv .err { font-size: 13px; color: #B3261E; margin: 0; min-height: 0; }\n.resv .err:empty { display: none; }\n.resv .opt { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--g600); }\n"
 open(os.path.join(out, "src/v2/site.css"), "w").write(css)
 
 # ---------- JS ----------
@@ -146,6 +148,43 @@ js = one(js, "  function renderPaths(anim) {", '  PATHS.forEach(function (p) { p
 js = one(js, 'var VIEWS = ["home", "services", "packages", "case-studies", "about", "contact", "blog", ', 'var VIEWS = ["home", "services", "packages", "case-studies", "about", "contact", "blog", "blog-category", ')
 js = one(js, 'view === "post" ? "blog" : view === "case"', '(view === "post" || view === "blog-category") ? "blog" : view === "case"')
 js = one(js, 'blog: ["contact", "Contact"],', 'blog: ["contact", "Contact"], "blog-category": ["blog", "All articles"],')
+# Phase 4: "Learn more" links say where they go, for screen readers and search
+js = one(js, '"\\">Learn more</a></li>"; }).join("");', '"\\">Learn more<span class=\\"vh\\"> about " + s[0] + "</span></a></li>"; }).join("");')
+# ---- Phase 4: both forms send to the agency inbox (info@) ----
+SEND_FAIL = "That did not send. Please email info@revolutionmedia.agency and we will reply from there."
+# discovery call: who is asking, then post it
+js = one(js, '''  $("resvForm").addEventListener("submit", function (e) {
+    e.preventDefault();''', '''  $("resvForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!this._ok) {
+      var form = this, nm = $("rvName").value.trim(), em = $("rvEmail").value.trim(), btn = form.querySelector("button[type=submit]");
+      $("rvErr").textContent = ""; $("rvEmail").removeAttribute("aria-invalid"); $("rvName").removeAttribute("aria-invalid");
+      if (!nm) { $("rvName").setAttribute("aria-invalid", "true"); $("rvErr").textContent = "Add your name so we know who to expect."; $("rvName").focus(); return; }
+      if (!/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(em)) { $("rvEmail").setAttribute("aria-invalid", "true"); $("rvErr").textContent = em ? "That email address looks incomplete." : "Add an email so we can confirm the time."; $("rvEmail").focus(); return; }
+      var dd = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], tt = $("times").querySelector("[aria-pressed=true]").dataset.v;
+      var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending";
+      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ day: longFmt.format(dd).replace(",", ""), time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), page: location.pathname, company_site: $("rvHp").value }) })
+        .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
+        .catch(function () { btn.disabled = false; btn.textContent = label; $("rvErr").textContent = "''' + SEND_FAIL + '''"; });
+      return;
+    }
+    this._ok = 0;''')
+# the confirmation lists what was sent: the property type and the ticked problems
+js = one(js, '$("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + agendaItems().replace(/<li class="empty">.*?<\\/li>/, "");',
+             '$("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + (flagged().length ? "<li>" + flagged().join(". ") + "</li>" : "");')
+# package request: post it, then show the summary
+js = one(js, '''    var sum = $("sumBtn").parentNode; if (!sumIdle) sumIdle = sum.innerHTML;''', '''    if (!this._ok) {
+      var form = this, btn = form.querySelector("button[type=submit]"), label = btn.textContent, pick = function (sel) { return Array.prototype.map.call(document.querySelectorAll(sel), function (b) { return b.textContent; }); };
+      btn.disabled = true; btn.textContent = "Sending"; $("b3Err").textContent = "";
+      fetch("/api/packages/builder", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ foundations: pick("#founds button[aria-pressed=true] .t"), addOns: pick("#addGroups button[aria-pressed=true]"), propertyName: $("b3Name").value.trim(), propertyType: $("b3Type").value, rooms: $("b3Rooms").value.trim(), country: $("b3Where").value.trim(), goal: chosen("b3Goal"), start: chosen("b3When"), email: em, company_site: $("b3Hp").value }) })
+        .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
+        .catch(function () { btn.disabled = false; btn.textContent = label; $("b3Err").textContent = "''' + SEND_FAIL + '''"; });
+      return;
+    }
+    this._ok = 0;
+    var sum = $("sumBtn").parentNode; if (!sumIdle) sumIdle = sum.innerHTML;''')
+js = one(js, "<p class='fine'>Preview. Requests are connected before launch, so nothing was sent.</p>", "<p class='fine'>Sent to our team. We reply by email.</p>")
+js = one(js, "<span class='sent-k'>Proposal request ready</span>", "<span class='sent-k'>Proposal request sent</span>")
 open(os.path.join(pub, "site.js"), "w").write(js)
 import hashlib
 open(os.path.join(out, "src/v2/version.ts"), "w").write('// Generated. Changes whenever site.js changes, so browsers fetch the new file.\nexport const SITE_JS = "/v2/site.js?v=%s";\n' % hashlib.sha1(js.encode()).hexdigest()[:10])
@@ -155,7 +194,17 @@ def clean(h):
     h = re.sub(r"<style>.*?</style>|<link[^>]*>|<meta[^>]*>|<title>.*?</title>", "", h, flags=re.S)
     h = h.replace("assets/brand/rma-icon-gold.png", "/v2/rma-icon-gold.png")
     h = h.replace("Mockup. On the live site this sends your request and we confirm by email. Nothing was sent.",
-                  "Preview. Bookings are connected before launch, so nothing is sent yet.")
+                  "Sent to our team. We confirm the time by email.")
+    # the discovery call needs to know who is asking
+    h = h.replace('<div class="agenda"><span class="k">On the agenda</span>',
+                  '<div class="fld"><label for="rvName">Your name</label><input id="rvName" autocomplete="name"></div>'
+                  '<div class="fld"><label for="rvEmail">Work email</label><input id="rvEmail" type="email" autocomplete="email" placeholder="you@yourproperty.com" aria-describedby="rvErr"></div>'
+                  '<div class="fld"><label for="rvProp">Property name <span class="opt">(optional)</span></label><input id="rvProp" autocomplete="organization"></div>'
+                  '<input class="vh" id="rvHp" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">'
+                  '<p class="err" id="rvErr" aria-live="polite"></p>'
+                  '<div class="agenda"><span class="k">On the agenda</span>')
+    h = h.replace('<p class="err" id="b3Err" aria-live="polite"></p></div>',
+                  '<p class="err" id="b3Err" aria-live="polite"></p></div><input class="vh" id="b3Hp" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">')
     h = re.sub(r'href="#([a-z0-9-]+)"', lambda m: 'href="%s"' % (ROUTES.get(m.group(1)) or "#" + m.group(1)), h)
     h = re.sub(r' aria-current="(true|false)"', "", h)   # site.js marks the current page
     h = re.sub(r'href="#" data-to="([A-Za-z0-9-]+)"', r'href="#\1" data-to="\1"', h)   # chapter links work without script
@@ -191,6 +240,7 @@ for k, d in caps.items():
         m = drop_div(m, m.index('<div class="resv">', m.index('id="contactSlot"')))
     nx = NEXTP.search(clean(d["bot"]))
     if nx: m += "\n" + nx.group(0)
+    m = re.sub(r'(<h3>([^<]+)</h3><p>.*?</p><a class="lnk" href="[^"]+">)Learn more</a>', lambda x: x.group(1) + 'Learn more<span class="vh"> about ' + x.group(2) + "</span></a>", m)
     open(os.path.join(frag, k + ".html"), "w").write(m)
     h1 = re.search(r"<h1[^>]*>(.*?)</h1>", m, re.S)
     sub = re.search(r'<p class="(?:sub|hero-sub|lead)[^"]*"[^>]*>(.*?)</p>', m, re.S)
