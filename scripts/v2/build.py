@@ -185,6 +185,26 @@ js = one(js, '''    var sum = $("sumBtn").parentNode; if (!sumIdle) sumIdle = su
     var sum = $("sumBtn").parentNode; if (!sumIdle) sumIdle = sum.innerHTML;''')
 js = one(js, "<p class='fine'>Preview. Requests are connected before launch, so nothing was sent.</p>", "<p class='fine'>Sent to our team. We reply by email.</p>")
 js = one(js, "<span class='sent-k'>Proposal request ready</span>", "<span class='sent-k'>Proposal request sent</span>")
+# ---- Fixes phase 1 (live site brief): calculator figure in requests, real links ----
+# What the visitor worked out on this page's calculator, sent with a request.
+CALC_FIG = '''  function calcFigure() {
+    if (document.getElementById("rooms")) return { from: "Homepage calculator", commission: "$" + fmt.format(r100(state.commission || 0)) + " a year", rooms: String(num("rooms", 1, 999)), rate: "$" + num("rate", 0, 9999), occupancy: num("occ", 0, 100) + "%", otaShare: num("ota", 0, 100) + "%" };
+    if (document.getElementById("ocRooms")) return { from: "OTA commission calculator", commission: $("ocBig").textContent + " a year", rooms: $("ocRooms").value, rate: $("ocCur").value + $("ocRate").value, occupancy: $("ocOcc").value + "%", otaShare: $("ocShare").value + "%", platforms: PLAT.filter(function (p, j) { return ocOn[j]; }).map(function (p) { return p[0]; }).join(", ") };
+    return null;
+  }
+'''
+js = one(js, "  /* ---------- header, views and reveal ---------- */", CALC_FIG + "  /* ---------- header, views and reveal ---------- */")
+js = one(js, "problems: flagged(), page: location.pathname,", "problems: flagged(), calculator: calcFigure(), page: location.pathname,")
+js = one(js, 'goal: chosen("b3Goal"), start: chosen("b3When"), email: em,', 'goal: chosen("b3Goal"), start: chosen("b3When"), calculator: calcFigure(), email: em,')
+# the confirmation lists what was sent, now including the calculator line on the homepage
+js = one(js, '$("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + (flagged().length ? "<li>" + flagged().join(". ") + "</li>" : "");',
+             '$("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + agendaItems().replace(/<li class="empty">.*?<\\/li>/, "");')
+# WhatsApp and referral buttons are real links now; the mockup handler and its toast go
+js = one(js, '''    var b = e.target.closest("[data-mock]");
+    if (b && /WhatsApp/.test(b.dataset.mock)) { window.open("https://wa.me/27688161597?text=" + encodeURIComponent("Hi Revolution Media, I would like to chat about marketing for my property."), "_blank", "noopener"); return; }
+    if (b && /referral/.test(b.dataset.mock)) { location.href = "/referral-program"; return; }
+    if (b) { var t = $("toast"); t.textContent = "Opens " + b.dataset.mock + "."; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(function () { t.classList.remove("show"); }, 2600); }
+''', '')
 open(os.path.join(pub, "site.js"), "w").write(js)
 import hashlib
 open(os.path.join(out, "src/v2/version.ts"), "w").write('// Generated. Changes whenever site.js changes, so browsers fetch the new file.\nexport const SITE_JS = "/v2/site.js?v=%s";\n' % hashlib.sha1(js.encode()).hexdigest()[:10])
@@ -205,6 +225,16 @@ def clean(h):
                   '<div class="agenda"><span class="k">On the agenda</span>')
     h = h.replace('<p class="err" id="b3Err" aria-live="polite"></p></div>',
                   '<p class="err" id="b3Err" aria-live="polite"></p></div><input class="vh" id="b3Hp" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">')
+    # ---- fixes phase 1: real WhatsApp and referral links, no mockup controls ----
+    WA = "https://wa.me/27688161597?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20direct%20bookings%20for%20my%20property."
+    h = h.replace('<button class="btn btn-sec" type="button" data-mock="a WhatsApp chat with Revolution Media">Message us on WhatsApp</button>',
+                  '<a class="btn btn-sec" href="%s" target="_blank" rel="noopener">Message us on WhatsApp</a>' % WA)
+    h = re.sub(r'<button class="wa" type="button" aria-label="Message us on WhatsApp" data-mock="a WhatsApp chat with Revolution Media">(.*?)</button>',
+               lambda m: '<a class="wa" href="%s" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">%s</a>' % (WA, m.group(1)), h, flags=re.S)
+    h = h.replace('<button class="btn btn-sec" type="button" data-mock="the referral programme page">Refer a business</button>',
+                  '<a class="btn btn-sec" href="/referral-program">Refer a business</a>')
+    h = h.replace('<div class="toast" id="toast" role="status" aria-live="polite"></div>', '')
+    h = h.replace("Nothing typed here is stored or sent. ", "Nothing typed here is stored. If you book a call, this estimate is sent with your request so we can prepare. ")
     h = re.sub(r'href="#([a-z0-9-]+)"', lambda m: 'href="%s"' % (ROUTES.get(m.group(1)) or "#" + m.group(1)), h)
     h = re.sub(r' aria-current="(true|false)"', "", h)   # site.js marks the current page
     h = re.sub(r'href="#" data-to="([A-Za-z0-9-]+)"', r'href="#\1" data-to="\1"', h)   # chapter links work without script

@@ -541,7 +541,7 @@
     if (!this._ok) {
       var form = this, btn = form.querySelector("button[type=submit]"), label = btn.textContent, pick = function (sel) { return Array.prototype.map.call(document.querySelectorAll(sel), function (b) { return b.textContent; }); };
       btn.disabled = true; btn.textContent = "Sending"; $("b3Err").textContent = "";
-      fetch("/api/packages/builder", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ foundations: pick("#founds button[aria-pressed=true] .t"), addOns: pick("#addGroups button[aria-pressed=true]"), propertyName: $("b3Name").value.trim(), propertyType: $("b3Type").value, rooms: $("b3Rooms").value.trim(), country: $("b3Where").value.trim(), goal: chosen("b3Goal"), start: chosen("b3When"), email: em, company_site: $("b3Hp").value }) })
+      fetch("/api/packages/builder", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ foundations: pick("#founds button[aria-pressed=true] .t"), addOns: pick("#addGroups button[aria-pressed=true]"), propertyName: $("b3Name").value.trim(), propertyType: $("b3Type").value, rooms: $("b3Rooms").value.trim(), country: $("b3Where").value.trim(), goal: chosen("b3Goal"), start: chosen("b3When"), calculator: calcFigure(), email: em, company_site: $("b3Hp").value }) })
         .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
         .catch(function () { btn.disabled = false; btn.textContent = label; $("b3Err").textContent = "That did not send. Please email info@revolutionmedia.agency and we will reply from there."; });
       return;
@@ -598,7 +598,7 @@
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { $("rvEmail").setAttribute("aria-invalid", "true"); $("rvErr").textContent = em ? "That email address looks incomplete." : "Add an email so we can confirm the time."; $("rvEmail").focus(); return; }
       var dd = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], tt = $("times").querySelector("[aria-pressed=true]").dataset.v;
       var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending";
-      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ day: longFmt.format(dd).replace(",", ""), time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), page: location.pathname, company_site: $("rvHp").value }) })
+      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ day: longFmt.format(dd).replace(",", ""), time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), calculator: calcFigure(), page: location.pathname, company_site: $("rvHp").value }) })
         .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
         .catch(function () { btn.disabled = false; btn.textContent = label; $("rvErr").textContent = "That did not send. Please email info@revolutionmedia.agency and we will reply from there."; });
       return;
@@ -606,7 +606,7 @@
     this._ok = 0;
     var day = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], time = $("times").querySelector("[aria-pressed=true]").dataset.v;
     $("doneWhen").textContent = longFmt.format(day).replace(",", "") + ", " + time + (TZ ? " (" + TZ + ")" : "");
-    $("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + (flagged().length ? "<li>" + flagged().join(". ") + "</li>" : "");
+    $("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + agendaItems().replace(/<li class="empty">.*?<\/li>/, "");
     $("resvForm").hidden = true; $("resvDone").hidden = false; $("resvBack").focus();
   });
   $("resvBack").addEventListener("click", function () { $("resvDone").hidden = true; $("resvForm").hidden = false; });
@@ -854,6 +854,11 @@
   function ocSync() { if (ocTouched) return; if (!document.getElementById("rooms")) { ocCalc(); return; } $("ocRooms").value = num("rooms", 1, 999); $("ocRate").value = num("rate", 0, 9999); $("ocOcc").value = num("occ", 0, 100); $("ocShare").value = num("ota", 0, 100); ocCalc(); }
   ocCalc();
 
+  function calcFigure() {
+    if (document.getElementById("rooms")) return { from: "Homepage calculator", commission: "$" + fmt.format(r100(state.commission || 0)) + " a year", rooms: String(num("rooms", 1, 999)), rate: "$" + num("rate", 0, 9999), occupancy: num("occ", 0, 100) + "%", otaShare: num("ota", 0, 100) + "%" };
+    if (document.getElementById("ocRooms")) return { from: "OTA commission calculator", commission: $("ocBig").textContent + " a year", rooms: $("ocRooms").value, rate: $("ocCur").value + $("ocRate").value, occupancy: $("ocOcc").value + "%", otaShare: $("ocShare").value + "%", platforms: PLAT.filter(function (p, j) { return ocOn[j]; }).map(function (p) { return p[0]; }).join(", ") };
+    return null;
+  }
   /* ---------- header, views and reveal ---------- */
   var top = document.querySelector(".top"), waBtn = document.querySelector(".wa");
   var lastY = 0;
@@ -1163,10 +1168,6 @@
     if (st) { var inp = $(st.dataset.for), v = (parseFloat(inp.value) || 0) + parseFloat(st.dataset.d); inp.value = Math.min(+inp.max, Math.max(+inp.min, v)); update(false); return; }
     var sc = e.target.closest("[data-scroll]");
     if (sc) { e.preventDefault(); var tgt = current === "contact" ? $("contactSlot") : $(sc.dataset.scroll); if (tgt === $("book")) $("book").classList.add("open"); tgt.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: current === "contact" ? "center" : "start" }); return; }
-    var b = e.target.closest("[data-mock]");
-    if (b && /WhatsApp/.test(b.dataset.mock)) { window.open("https://wa.me/27688161597?text=" + encodeURIComponent("Hi Revolution Media, I would like to chat about marketing for my property."), "_blank", "noopener"); return; }
-    if (b && /referral/.test(b.dataset.mock)) { location.href = "/referral-program"; return; }
-    if (b) { var t = $("toast"); t.textContent = "Opens " + b.dataset.mock + "."; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(function () { t.classList.remove("show"); }, 2600); }
   });
   window.addEventListener("resize", function () { pinSetup(); resize(); draw(performance.now() / 1000); if (current === "home") { var cur = document.querySelector("#stages .stage[aria-selected=true]"); if (cur) showStage(+cur.id.slice(2)); var ca = document.querySelector("#apStages .stage[aria-selected=true]"); if (ca) showStep(+ca.id.slice(2)); } });
   resize(); update(true); route(); refreshAgenda();

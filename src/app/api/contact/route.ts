@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendNotificationEmail } from "@/lib/email";
+import { rateLimited, TOO_MANY } from "@/lib/rate-limit";
 
 interface ContactFormData {
   name: string;
@@ -10,6 +11,7 @@ interface ContactFormData {
 }
 
 export async function POST(request: NextRequest) {
+  if (rateLimited(request, "contact")) return NextResponse.json(TOO_MANY, { status: 429 });
   try {
     const body: ContactFormData = await request.json();
 

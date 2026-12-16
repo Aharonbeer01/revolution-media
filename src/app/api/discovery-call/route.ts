@@ -1,16 +1,32 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendNotificationEmail } from "@/lib/email";
+import { rateLimited, TOO_MANY } from "@/lib/rate-limit";
 
 /*
  * Discovery call requests from the booking card on every rebuilt page.
- * Emails the agency inbox; nothing is stored. The calculator figures are never
- * part of the request, only what the visitor chose in the card itself.
+ * Emails the agency inbox; nothing is stored. The request includes what the
+ * visitor chose in the card, the problems they ticked and, when the page has a
+ * calculator, the figures they worked out.
  */
 
 const str = (v: unknown, max = 200) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+/** The calculator figures the visitor saw, when the page had a calculator. */
+function calcLines(c: unknown): string[] {
+  if (!c || typeof c !== "object") return ["Calculator: not used on this page"];
+  const o = c as Record<string, unknown>;
+  const s = (k: string) => (typeof o[k] === "string" ? (o[k] as string).trim().slice(0, 120) : "");
+  return [
+    `Calculator (${s("from") || "unknown"}):`,
+    `  OTA commission: ${s("commission") || "not given"}`,
+    `  Rooms: ${s("rooms") || "-"}, nightly rate: ${s("rate") || "-"}, occupancy: ${s("occupancy") || "-"}, OTA share: ${s("otaShare") || "-"}`,
+    ...(s("platforms") ? [`  Platforms: ${s("platforms")}`] : []),
+  ];
+}
+
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 export async function POST(request: NextRequest) {
+  if (rateLimited(request, "discovery-call")) return NextResponse.json(TOO_MANY, { status: 429 });
   try {
     const b = await request.json();
     // A hidden field people never see; bots fill it in.
@@ -39,6 +55,8 @@ export async function POST(request: NextRequest) {
         "",
         "Problems they ticked:",
         ...(problems.length ? problems.map((p: string) => `  - ${p}`) : ["  - None"]),
+        "",
+        ...calcLines(b.calculator),
         "",
         `Sent from: ${str(b.page, 200) || "/"}`,
         "",

@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { sendNotificationEmail } from "@/lib/email";
+import { rateLimited, TOO_MANY } from "@/lib/rate-limit";
 
 /**
  * Expression of interest in the Referral Ambassador Program.
@@ -42,6 +43,7 @@ function present(value: unknown, max: number): value is string {
 }
 
 export async function POST(request: NextRequest) {
+  if (rateLimited(request, "referral")) return NextResponse.json(TOO_MANY, { status: 429 });
   try {
     const body: AmbassadorInterestData = await request.json();
     const { fullName, email, phone, heardAboutUs, network, agreedToTerms, website } = body;
