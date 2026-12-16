@@ -61,6 +61,7 @@ css += """
 """
 css += "\n.vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }\n"
 css += "\n.resv input:not(.vh) { height: 48px; width: 100%; border: 1px solid var(--g200); border-radius: 4px; background: var(--white); color: var(--black); padding: 0 12px; font: inherit; font-size: 16px; }\n.resv input:focus { border-color: var(--black); outline: none; box-shadow: 0 0 0 1px var(--black); }\n.resv input[aria-invalid=\"true\"] { border-color: #B3261E; box-shadow: 0 0 0 1px #B3261E; }\n.resv .err { font-size: 13px; color: #B3261E; margin: 0; min-height: 0; }\n.resv .err:empty { display: none; }\n.resv .opt { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--g600); }\n"
+css += "\na.addr { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }\n.wa-line { margin: 12px 0 0; }\n.wa-line a { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }\n.opts button:disabled { opacity: .4; cursor: not-allowed; }\n"
 open(os.path.join(out, "src/v2/site.css"), "w").write(css)
 
 # ---------- JS ----------
@@ -205,6 +206,19 @@ js = one(js, '''    var b = e.target.closest("[data-mock]");
     if (b && /referral/.test(b.dataset.mock)) { location.href = "/referral-program"; return; }
     if (b) { var t = $("toast"); t.textContent = "Opens " + b.dataset.mock + "."; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(function () { t.classList.remove("show"); }, 2600); }
 ''', '')
+# ---- Fixes phase 2: agenda wording, Friday afternoons, request wording ----
+js = one(js, 'Tick problems on the homepage and they are added here', 'The problems you tick on the homepage will appear here.')
+js = one(js, '"Shown in your time zone (" + TZ + "). We confirm the exact time by email." : "We confirm the exact time by email, in your time zone."',
+             '"This is a request, not a booking. Times are in your time zone (" + TZ + "), and we confirm the exact time by email." : "This is a request, not a booking. We confirm the exact time by email, in your time zone."')
+js = one(js, "  function agendaItems() {", '''  /* no Friday afternoons: we are offline from Friday evening */
+  function syncTimes() {
+    var sel = $("days").querySelector("[aria-pressed=true]"), fri = !!sel && DAYS[+sel.dataset.v].getDay() === 5;
+    var aft = $("times").querySelector("[data-v=afternoon]"), mor = $("times").querySelector("[data-v=morning]");
+    aft.disabled = fri; aft.title = fri ? "Not available on Fridays" : "";
+    if (fri && aft.getAttribute("aria-pressed") === "true") { aft.setAttribute("aria-pressed", "false"); mor.setAttribute("aria-pressed", "true"); }
+  }
+  $("days").addEventListener("click", syncTimes); syncTimes();
+  function agendaItems() {''')
 open(os.path.join(pub, "site.js"), "w").write(js)
 import hashlib
 open(os.path.join(out, "src/v2/version.ts"), "w").write('// Generated. Changes whenever site.js changes, so browsers fetch the new file.\nexport const SITE_JS = "/v2/site.js?v=%s";\n' % hashlib.sha1(js.encode()).hexdigest()[:10])
@@ -225,6 +239,13 @@ def clean(h):
                   '<div class="agenda"><span class="k">On the agenda</span>')
     h = h.replace('<p class="err" id="b3Err" aria-live="polite"></p></div>',
                   '<p class="err" id="b3Err" aria-live="polite"></p></div><input class="vh" id="b3Hp" name="company_site" tabindex="-1" autocomplete="off" aria-hidden="true">')
+    # ---- fixes phase 2: no mockup footer line, real mailto, WhatsApp as text, spaced Next page ----
+    h = h.replace('<span>Website mockup for review. Example figures in USD. No package prices.</span>', '')
+    h = h.replace('<span class="addr" id="mailAddr">info@revolutionmedia.agency</span>',
+                  '<!--email_off--><a class="addr" id="mailAddr" href="mailto:info@revolutionmedia.agency">info@revolutionmedia.agency</a><!--/email_off-->')
+    h = h.replace('<span class="fine" style="margin:0">We reply within 24 hours.</span></div>',
+                  '<span class="fine" style="margin:0">We reply within 24 hours.</span></div><p class="fine wa-line">Or message us on WhatsApp: <a href="https://wa.me/27688161597" target="_blank" rel="noopener">+27 68 816 1597</a></p>', 1)
+    h = h.replace('<span class="k" id="nextK">Next page</span><span class="t">', '<span class="k" id="nextK">Next page</span> <span class="t">')
     # ---- fixes phase 1: real WhatsApp and referral links, no mockup controls ----
     WA = "https://wa.me/27688161597?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20direct%20bookings%20for%20my%20property."
     h = h.replace('<button class="btn btn-sec" type="button" data-mock="a WhatsApp chat with Revolution Media">Message us on WhatsApp</button>',

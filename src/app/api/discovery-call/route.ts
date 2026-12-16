@@ -40,6 +40,9 @@ export async function POST(request: NextRequest) {
     if (!day || !["morning", "afternoon"].includes(time)) {
       return NextResponse.json({ error: "Please choose a day and time." }, { status: 400 });
     }
+    if (/^Fri/i.test(day) && time === "afternoon") {
+      return NextResponse.json({ error: "Friday afternoons are not available. Please choose a morning or another day." }, { status: 400 });
+    }
     const problems = Array.isArray(b.problems) ? b.problems.map((p: unknown) => str(p, 120)).filter(Boolean).slice(0, 6) : [];
 
     const sent = await sendNotificationEmail({

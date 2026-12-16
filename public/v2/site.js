@@ -453,10 +453,10 @@
   var PK = [["Visibility", "Be found and be measured. Tracking, listings and search foundations."], ["Boost", "Ads measured on bookings, not clicks."], ["Foundation", "Own your search results with ongoing SEO and Google Business Profile."], ["Growth", "Search plus paid, with every booking traced."], ["Performance", "Win bookings back from the OTAs with metasearch and rate checks."], ["Total Revenue", "The full direct-revenue programme, email included."]];
   var FITS = [["Boutique property", "Up to 10 rooms", "You need visibility and a consistent online presence.", [0, 2]], ["Medium-sized property", "10 to 50 rooms", "You need growth-focused marketing and a strategy to reduce OTA dependency.", [2, 3]], ["Large property", "50 to 150 rooms", "You need performance at scale across every channel.", [4, 5]], ["Enterprise or group", "150+ rooms or multi-property", "You need a full-service digital partner.", [5]]];
   var Y = true, N = false;
-  var CMP = ["Tracking and systems", ["Booking engine and channel manager tracking", Y, Y, Y, Y, Y, Y], ["Advantage Pro live dashboard", Y, Y, Y, Y, Y, Y], ["Revenue attribution by channel", N, Y, N, Y, Y, Y],
-    "Search", ["Google, Bing and Apple listings", Y, Y, Y, Y, Y, Y], ["Technical SEO and AI search basics", Y, N, Y, Y, Y, Y], ["SEO pages or articles a month", N, N, "1", "1", "2", "4"], ["Google Business Profile management", N, N, Y, Y, Y, Y], ["Google Hotel Ads and metasearch", N, N, N, N, Y, Y],
+  var CMP = ["Tracking and systems", ["Booking tracking and revenue attribution by channel", Y, Y, Y, Y, Y, Y], ["Advantage Pro live dashboard", Y, Y, Y, Y, Y, Y],
+    "Search", ["Google Business Profile management", Y, Y, Y, Y, Y, Y], ["Bing and Apple Maps listings", N, N, Y, Y, Y, Y], ["Technical SEO basics", Y, Y, Y, Y, Y, Y], ["AI search basics", Y, N, Y, Y, Y, Y], ["SEO pages or articles a month", N, N, "1", "1", "2", "4"], ["Google Hotel Ads", N, Y, N, Y, Y, Y], ["Tripadvisor and Trivago metasearch", N, N, N, N, Y, Y],
     "Paid", ["Google and Meta ads", N, Y, N, Y, Y, Y], ["Retargeting booking-engine visitors", N, Y, N, Y, Y, Y],
-    "Revenue and retention", ["OTA rate check", "Once", "Once", "Once", "Once", "Monthly", "Monthly"], ["Email marketing", N, N, N, N, N, Y], ["Quarterly revenue review", N, N, N, N, N, Y],
+    "Revenue and retention", ["OTA rate check in the monthly report", Y, Y, Y, Y, Y, Y], ["Email marketing", N, N, N, N, N, Y], ["Quarterly revenue review", N, N, N, N, N, Y],
     "Content, as support", ["Social posts a month", "6", N, "12", "12", "16", "16+"], ["Strategy calls", "Monthly", "Monthly", "Twice a month", "Weekly", "Weekly", "Fortnightly"]];
   var fitSel = -1, fitTouched = false;
   function renderFit() {
@@ -582,10 +582,18 @@
   ["days", "times"].forEach(function (id) {
     $(id).addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; var all = $(id).querySelectorAll("button"); for (var j = 0; j < all.length; j++) all[j].setAttribute("aria-pressed", all[j] === b ? "true" : "false"); });
   });
+  /* no Friday afternoons: we are offline from Friday evening */
+  function syncTimes() {
+    var sel = $("days").querySelector("[aria-pressed=true]"), fri = !!sel && DAYS[+sel.dataset.v].getDay() === 5;
+    var aft = $("times").querySelector("[data-v=afternoon]"), mor = $("times").querySelector("[data-v=morning]");
+    aft.disabled = fri; aft.title = fri ? "Not available on Fridays" : "";
+    if (fri && aft.getAttribute("aria-pressed") === "true") { aft.setAttribute("aria-pressed", "false"); mor.setAttribute("aria-pressed", "true"); }
+  }
+  $("days").addEventListener("click", syncTimes); syncTimes();
   function agendaItems() {
     var f = flagged(), out = document.getElementById("rooms") ? ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the calculator above</li>"] : [];
     if (f.length) out.push("<li>" + f.length + (f.length === 1 ? " problem" : " problems") + " you ticked: " + f.join(". ") + "</li>");
-    else out.push("<li class=\"empty\">Tick problems on the homepage and they are added here</li>");
+    else out.push("<li class=\"empty\">The problems you tick on the homepage will appear here.</li>");
     return out.join("");
   }
   function refreshAgenda() { if ($("agenda")) $("agenda").innerHTML = agendaItems(); }
@@ -1158,7 +1166,7 @@
   menu.querySelector(".menu-list").addEventListener("pointerover", function (e) { var a = e.target.closest("a"); if (a) mD.textContent = a.dataset.d; });
   menu.querySelector(".menu-list").addEventListener("focusin", function (e) { var a = e.target.closest("a"); if (a) mD.textContent = a.dataset.d; });
   var TZ = ""; try { TZ = (Intl.DateTimeFormat().resolvedOptions().timeZone || "").replace(/_/g, " "); } catch (err) {}
-  $("tz").textContent = TZ ? "Shown in your time zone (" + TZ + "). We confirm the exact time by email." : "We confirm the exact time by email, in your time zone.";
+  $("tz").textContent = TZ ? "This is a request, not a booking. Times are in your time zone (" + TZ + "), and we confirm the exact time by email." : "This is a request, not a booking. We confirm the exact time by email, in your time zone.";
   $("resvOpen").addEventListener("click", function () { $("book").classList.add("open"); var f = document.querySelector("#days button"); if (f) f.focus({ preventScroll: true }); });
 
   /* ---------- mock links ---------- */
