@@ -246,6 +246,7 @@ def clean(h):
     h = h.replace('<span class="fine" style="margin:0">We reply within 24 hours.</span></div>',
                   '<span class="fine" style="margin:0">We reply within 24 hours.</span></div><p class="fine wa-line">Or message us on WhatsApp: <a href="https://wa.me/27688161597" target="_blank" rel="noopener">+27 68 816 1597</a></p>', 1)
     h = h.replace('<span class="k" id="nextK">Next page</span><span class="t">', '<span class="k" id="nextK">Next page</span> <span class="t">')
+    h = h.replace('<div class="menu-foot"><span class="addr">info@revolutionmedia.agency</span>', '<div class="menu-foot"><span class="addr"><!--email_off--><a href="mailto:info@revolutionmedia.agency" style="color:inherit">info@revolutionmedia.agency</a><!--/email_off--></span>')
     # ---- fixes phase 1: real WhatsApp and referral links, no mockup controls ----
     WA = "https://wa.me/27688161597?text=Hi%2C%20I%27d%20like%20to%20talk%20about%20direct%20bookings%20for%20my%20property."
     h = h.replace('<button class="btn btn-sec" type="button" data-mock="a WhatsApp chat with Revolution Media">Message us on WhatsApp</button>',
