@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
+import { EmailLink, EmailText } from "@/components/ui/EmailOff";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -99,7 +100,7 @@ export default function PrivacyPolicyPage() {
               <li>Withdraw consent where processing is based on consent</li>
             </ul>
             <p className="mt-2">
-              To exercise any of these rights, please contact us at info@revolutionmedia.agency.
+              To exercise any of these rights, please contact us at <EmailText email="info@revolutionmedia.agency" />.
             </p>
           </div>
 
@@ -136,12 +137,10 @@ export default function PrivacyPolicyPage() {
             </p>
             <p className="mt-2">
               <strong>Email:</strong>{" "}
-              <a
-                href="mailto:info@revolutionmedia.agency"
+              <EmailLink
+                email="info@revolutionmedia.agency"
                 className="text-gold underline underline-offset-2 hover:text-gold-deep"
-              >
-                info@revolutionmedia.agency
-              </a>
+              />
             </p>
           </div>
         </div>

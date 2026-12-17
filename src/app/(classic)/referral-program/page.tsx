@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FadeIn } from "@/components/motion/FadeIn";
 import { AmbassadorSignupForm } from "@/components/sections/AmbassadorSignupForm";
+import { EmailLink } from "@/components/ui/EmailOff";
 
 /**
  * The referral programme. Since October 2026 it runs on the agency's client
@@ -223,13 +224,12 @@ export default function ReferralProgramPage() {
               </p>
               <p className="mt-2 text-center text-sm text-midnight/60">
                 Prefer to email?{" "}
-                <a
+                <EmailLink
+                  email={JOIN_EMAIL}
                   href={JOIN_HREF}
                   className="font-semibold text-gold-deep underline underline-offset-4"
-                  data-track="referral_join_email"
-                >
-                  {JOIN_EMAIL}
-                </a>
+                  track="referral_join_email"
+                />
               </p>
             </div>
           </FadeIn>

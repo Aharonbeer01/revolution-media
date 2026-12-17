@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/Container";
 import { blogCategories } from "@/lib/blog-categories";
 import { SOCIAL_LINKS } from "@/lib/constants";
 import { PreferredSourceButton } from "@/components/seo/PreferredSourceButton";
+import { EmailLink } from "@/components/ui/EmailOff";
 
 const blogTopicLinks = blogCategories.map((c) => ({
   label: c.name,
@@ -180,7 +181,7 @@ export function Footer() {
               Get in Touch
             </h3>
             <p className="text-sm text-soft-white/60">
-              info@revolutionmedia.agency
+              <EmailLink email="info@revolutionmedia.agency" className="hover:text-gold" />
             </p>
             <p className="mt-1 text-sm text-soft-white/60">
               revolutionmedia.agency

@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
+import { EmailLink } from "@/components/ui/EmailOff";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
@@ -132,12 +133,10 @@ export default function TermsPage() {
             </p>
             <p className="mt-2">
               <strong>Email:</strong>{" "}
-              <a
-                href="mailto:info@revolutionmedia.agency"
+              <EmailLink
+                email="info@revolutionmedia.agency"
                 className="text-gold underline underline-offset-2 hover:text-gold-deep"
-              >
-                info@revolutionmedia.agency
-              </a>
+              />
             </p>
           </div>
         </div>
