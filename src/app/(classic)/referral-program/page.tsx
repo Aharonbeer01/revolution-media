@@ -17,7 +17,7 @@ const JOIN_HREF = `mailto:${JOIN_EMAIL}?subject=${encodeURIComponent("Referral A
 const PORTAL_SIGN_IN = "https://portal.revolutionmedia.agency/login";
 
 export const metadata: Metadata = {
-  title: "Referral Ambassador Program | Revolution Media",
+  title: "Referral Ambassador Program",
   description:
     "Earn 15% commission by referring businesses to Revolution Media. Our Referral Ambassador Program is open to anyone with connections, by invitation.",
   alternates: {

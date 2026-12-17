@@ -47,7 +47,7 @@ export const rootMetadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "en_US",
+    locale: "en_ZA",
     siteName: "Revolution Media Agency",
     url: SITE_URL,
     title: "Revolution Media Agency | Digital Marketing for Hotels & Hospitality",

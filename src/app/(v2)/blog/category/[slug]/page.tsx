@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = getCategoryBySlug((await params).slug);
   if (!category) return {};
   const url = `${SITE_URL}/blog/category/${category.slug}`;
-  const title = `${category.name} for Hotels | Revolution Media Blog`;
+  const title = `${category.name} for Hotels | Blog`;
   return {
     title,
     description: category.metaDescription,
