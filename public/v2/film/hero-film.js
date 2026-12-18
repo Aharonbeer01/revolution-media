@@ -87,7 +87,7 @@
 
   btn.addEventListener("click", function () { stopInline(true); open(); });
 
-  /* ---------- silent autoplay inside the hero panel, looping, once per visit ---------- */
+  /* ---------- silent autoplay inside the hero panel, looping, on every visit ---------- */
   var inl, fi, inlState, lead = document.querySelector(".hero .lead"), ended = 0, origH = "";
   function overlaps(a, b) { var r = a.getBoundingClientRect(), s = b.getBoundingClientRect(); return r.bottom > s.top && r.top < s.bottom && r.right > s.left && r.left < s.right; }
   function tallPanel() { return scene.getBoundingClientRect().width < 520; }
@@ -136,7 +136,6 @@
     btn.hidden = false;
     setTimeout(function () { el.remove(); window.dispatchEvent(new Event("resize")); }, now ? 0 : 450);
   }
-  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches, seen = false;
-  try { seen = sessionStorage.getItem("rfSeen") === "1"; sessionStorage.setItem("rfSeen", "1"); } catch (e) {}
-  if (!reduceMotion && !seen && window.mountFilm6) setTimeout(startInline, 700);
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceMotion && window.mountFilm6) setTimeout(startInline, 700); // every visit
 })();
