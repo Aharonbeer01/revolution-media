@@ -6,9 +6,9 @@ export const revalidate = 3600;
 
 // The hero film: a button on the hero scene opens it (public/v2/film). Bump the
 // versions whenever those files change, so browsers fetch the new copies.
-const FILM_CSS = "/v2/film/hero-film.css?v=7916cfd53f";
+const FILM_CSS = "/v2/film/hero-film.css?v=cac53cc886";
 const FILM_JS = "/v2/film/film.js?v=20dcb95c42";
-const FILM_UI = "/v2/film/hero-film.js?v=16aad596ca";
+const FILM_UI = "/v2/film/hero-film.js?v=94c9f477df";
 
 export default async function HomePage() {
   const posts = await getPosts();

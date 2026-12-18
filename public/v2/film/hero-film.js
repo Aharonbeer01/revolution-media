@@ -85,5 +85,56 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   }
 
-  btn.addEventListener("click", open);
+  btn.addEventListener("click", function () { stopInline(true); open(); });
+
+  /* ---------- silent autoplay inside the hero panel, once per visit ---------- */
+  var inl, fi, inlState, lead = document.querySelector(".hero .lead"), ended = 0, origH = "";
+  function overlaps(a, b) { var r = a.getBoundingClientRect(), s = b.getBoundingClientRect(); return r.bottom > s.top && r.top < s.bottom && r.right > s.left && r.left < s.right; }
+  function tallPanel() { return scene.getBoundingClientRect().width < 520; }
+  function fitInline() {
+    if (!inl) return;
+    var tall = tallPanel(), w = scene.getBoundingClientRect().width;
+    inl.classList.toggle("rf-in-tall", tall);
+    inl.querySelector(".film").classList.toggle("phone", tall);
+    scene.style.height = tall ? Math.round(w * 16 / 9 + 64) + "px" : origH;
+  }
+  function startInline() {
+    if (inl || !window.mountFilm6) return;
+    inl = document.createElement("div");
+    inl.className = "rf rf-in";
+    inl.innerHTML = '<div class="film"><div class="frame">' + LAYER.replace(/rfMove/g, "rfMoveIn") + '</div></div>' +
+      '<div class="rf-in-bar"><button type="button" class="rf-in-snd" data-track="hero_film_sound"><span class="pl" aria-hidden="true"></span>Watch with sound</button>' +
+      '<button type="button" class="rf-in-skip">Skip film</button></div>';
+    inl.querySelector(".end").style.display = "none"; // the hero's own calculator sits beside it
+    scene.appendChild(inl);
+    origH = scene.style.height;
+    scene.style.transition = "height .5s cubic-bezier(.16,.84,.24,1)";
+    fitInline();
+    btn.hidden = true;
+    if (lead && overlaps(lead, scene)) lead.classList.add("rf-hide");
+    inlState = {
+      rooms: num("rooms", 1, 999, 15), rate: num("rate", 1, 9999, 220), occ: num("occ", 0, 100, 65),
+      ota: num("ota", 0, 100, 70), comm: num("comm", 0, 40, 18), move: num("move", 0, 80, 30)
+    };
+    fi = window.mountFilm6(inl.querySelector(".film"), { state: inlState, font: getComputedStyle(document.body).fontFamily });
+    fi.onTick = function (t, T) { if (t >= 62.6 && !ended) ended = setTimeout(function () { stopInline(false); }, 400); };
+    inl.querySelector(".rf-in-snd").addEventListener("click", function () { stopInline(true); open(); });
+    inl.querySelector(".rf-in-skip").addEventListener("click", function () { stopInline(false); });
+    requestAnimationFrame(function () { inl.classList.add("on"); });
+    window.addEventListener("resize", fitInline);
+  }
+  function stopInline(now) {
+    if (!inl) return;
+    var el = inl; inl = null; clearTimeout(ended);
+    window.removeEventListener("resize", fitInline);
+    if (fi) fi.pause();
+    el.classList.remove("on");
+    scene.style.height = origH;
+    if (lead) lead.classList.remove("rf-hide");
+    btn.hidden = false;
+    setTimeout(function () { el.remove(); window.dispatchEvent(new Event("resize")); }, now ? 0 : 450);
+  }
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches, seen = false;
+  try { seen = sessionStorage.getItem("rfSeen") === "1"; sessionStorage.setItem("rfSeen", "1"); } catch (e) {}
+  if (!reduceMotion && !seen && window.mountFilm6) setTimeout(startInline, 700);
 })();
