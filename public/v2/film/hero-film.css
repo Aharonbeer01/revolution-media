@@ -104,8 +104,9 @@ body.rf-lock{overflow:hidden}
 .rf-in-bar .rf-in-snd{padding-left:10px}
 .rf-in-bar button:hover,.rf-in-bar button:focus-visible{border-color:#DC9427}
 .rf-in-bar .pl{width:26px;height:26px;border-radius:50%;background:#DC9427;display:grid;place-items:center;flex:none}
-.rf-in-bar .pl::before{content:"";border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #000;margin-left:3px}
-.rf-in-bar .rf-in-skip{font-weight:500;color:rgba(242,242,242,.8)}
+.rf-in-bar .pl::before{content:"";width:12px;height:12px;background:#000;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z%27/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z%27/%3E%3C/svg%3E") center/contain no-repeat}
+.rf-in-bar .rf-in-skip,.rf-in-bar .rf-in-full{font-weight:500;color:rgba(242,242,242,.85)}
+.rf-in-bar .rf-in-snd.off{border-color:#DC9427}
 .hero .lead{transition:opacity .4s ease}
 .hero .lead.rf-hide{opacity:0;visibility:hidden}
 

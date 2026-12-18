@@ -694,7 +694,9 @@
       t0 = performance.now(); playing = true;
       if (sound && audio && (isNaN(audio.duration) || base < audio.duration)) { // duration is unknown until the file has loaded
         try { audio.currentTime = base; } catch (e) {}
-        var pr = audio.play(); if (pr && pr.catch) pr.catch(function () {});
+        var pr = audio.play(); if (pr && pr.catch) pr.catch(function () { // the browser refused sound: carry on silently
+          if (!sound) return; base = now(); t0 = performance.now(); sound = false; if (opt.onBlocked) opt.onBlocked();
+        });
       }
       kick();
     };

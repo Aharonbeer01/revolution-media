@@ -3,6 +3,7 @@
    any change to the dial back to the hero when it closes. Loaded on the homepage only. */
 (function () {
   var scene = document.getElementById("scene"); if (!scene) return;
+  var VO = "/v2/film/vo.mp3?v=20cd7a4005";
   var LAYER = "<canvas role=\"img\" aria-label=\"Each booking at your property drawn as a ribbon of light. OTA bookings pass a gate that cuts the commission off; direct bookings arrive whole.\"></canvas>\n      <div class=\"layer\">\n        <div class=\"say\" data-a=\"0.1\" data-b=\"2.2\"><div class=\"eb\">Tonight, at your property</div><h2><span data-f=\"sold\"></span> of your <span data-f=\"rooms\"></span> rooms are booked.</h2></div>\n        <div class=\"say\" data-a=\"2.5\" data-b=\"5.5\"><h2>Every booking is money.</h2><p>One ribbon per room, flowing to your property.</p></div>\n        <div class=\"say\" data-a=\"5.85\" data-b=\"11.75\"><div class=\"eb\">Through an OTA</div><h2><span data-f=\"per\"></span> off every booking.</h2><p><span data-f=\"comm\"></span> commission, at your rate.</p></div>\n        <div class=\"say\" data-a=\"12.0\" data-b=\"16.9\"><div class=\"eb\">It adds up</div>\n          <ul class=\"proof tally\">\n            <li data-at=\"12.1\"><b data-f=\"tonight\"></b><span>Tonight</span></li>\n            <li data-at=\"15.0\"><b data-f=\"month\"></b><span>This month</span></li>\n            <li data-at=\"16.0\"><b data-f=\"year\"></b><span>This year</span></li>\n          </ul>\n        </div>\n        <div class=\"say\" data-a=\"17.2\" data-b=\"19.9\"><h2>Revenue you earned.<br>Paid to a middleman.</h2></div>\n        <div class=\"say\" data-a=\"20.25\" data-b=\"23.05\"><h2>We win those guests back.</h2></div>\n        <div class=\"say\" data-a=\"23.1\" data-b=\"28.4\"><div class=\"eb\">Hospitality only</div><h2>We know how your guests search, compare and book.</h2></div>\n        <div class=\"say\" data-a=\"28.6\" data-b=\"33.9\"><h2>Google, social media and paid ads.</h2><p>All pointing guests to your own booking engine.</p></div>\n        <div class=\"say\" data-a=\"34.2\" data-b=\"42.3\"><div class=\"eb\">Tracking</div><h2>Every booking, matched to its source.</h2><p>Tracking connected to your booking engine itself, so each booking is tied to the search, ad or post that brought it in.</p></div>\n        <div class=\"say\" data-a=\"42.4\" data-b=\"45.9\"><h2>See where your money comes from, and where it goes.</h2></div>\n        <div class=\"say\" data-a=\"46.15\" data-b=\"53.3\"><h2>Nothing is guesswork.</h2><p>Every month: your bookings, your revenue, and what each one cost.</p></div>\n        <div class=\"say\" data-a=\"53.6\" data-b=\"58.1\"><ul class=\"proof\"><li><b>8.5x</b><span>Average return on ad spend</span></li></ul></div>\n        <div class=\"say\" data-a=\"58.35\" data-b=\"62.75\"><ul class=\"proof\"><li><b>10% <span class=\"arr\">&rarr;</span> <em data-at=\"61.25\">80%+</em></b><span>Direct bookings at a safari lodge</span></li></ul></div>\n        <div class=\"say end\" data-a=\"63.0\" data-b=\"99\">\n          <div class=\"readout\" data-at=\"65.3\"><div class=\"eb\">Your property, every year</div><div class=\"big rf-kept\">$0</div><div class=\"capx\">stays with your property each year.</div><div class=\"was rf-was\"></div></div>\n          <div class=\"act\" data-at=\"66.7\"><h3>More guests.<br>Fewer commissions.</h3><p class=\"form-note\">Fill in a short form and we'll be in touch to set up your discovery call.</p><div class=\"row\"><button type=\"button\" class=\"btn ghost\" data-rf-replay>Replay</button><a class=\"btn\" href=\"#book\" data-scroll=\"book\" data-rf-cta>Request a discovery call</a></div></div>\n          <div class=\"dial\" data-at=\"64.3\"><div class=\"dial-head\"><label for=\"rfMove\">Drag to move OTA bookings direct</label><output for=\"rfMove\">0%</output></div><input id=\"rfMove\" type=\"range\" min=\"0\" max=\"80\" step=\"1\" value=\"0\"></div>\n          <div class=\"fine\" data-at=\"67.2\">An estimate from your figures, before the cost of winning direct bookings.</div>\n        </div>\n        <div class=\"cap\" aria-hidden=\"true\"></div>\n      </div>\n    </div>";
   var btn = document.createElement("button");
   btn.type = "button"; btn.className = "rf-open"; btn.setAttribute("data-track", "hero_film_open");
@@ -48,7 +49,7 @@
       else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
     });
     film.classList.toggle("phone", phone());
-    f = window.mountFilm6(film, { state: state, audio: "/v2/film/vo.mp3?v=20cd7a4005", font: getComputedStyle(document.body).fontFamily });
+    f = window.mountFilm6(film, { state: state, audio: VO, font: getComputedStyle(document.body).fontFamily });
     f.onTick = function (t, T, playing) {
       if (!drag) scrub.value = t.toFixed(1);
       out.textContent = fmt(t) + " / " + fmt(T);
@@ -87,7 +88,7 @@
 
   btn.addEventListener("click", function () { stopInline(true); open(); });
 
-  /* ---------- silent autoplay inside the hero panel, looping, on every visit ---------- */
+  /* ---------- autoplay inside the hero panel, with the voice where the browser allows it, looping, on every visit ---------- */
   var inl, fi, inlState, lead = document.querySelector(".hero .lead"), ended = 0, origH = "";
   function overlaps(a, b) { var r = a.getBoundingClientRect(), s = b.getBoundingClientRect(); return r.bottom > s.top && r.top < s.bottom && r.right > s.left && r.left < s.right; }
   function tallPanel() { return scene.getBoundingClientRect().width < 520; }
@@ -103,7 +104,8 @@
     inl = document.createElement("div");
     inl.className = "rf rf-in";
     inl.innerHTML = '<div class="film"><div class="frame">' + LAYER.replace(/rfMove/g, "rfMoveIn") + '</div></div>' +
-      '<div class="rf-in-bar"><button type="button" class="rf-in-snd" data-track="hero_film_sound"><span class="pl" aria-hidden="true"></span>Watch with sound</button>' +
+      '<div class="rf-in-bar"><button type="button" class="rf-in-snd" data-track="hero_film_sound" aria-pressed="true"><span class="pl" aria-hidden="true"></span><span class="lb">Sound off</span></button>' +
+      '<button type="button" class="rf-in-full" data-track="hero_film_full">Full screen</button>' +
       '<button type="button" class="rf-in-skip">Skip film</button></div>';
     inl.querySelector(".end").style.display = "none"; // the hero's own calculator sits beside it
     scene.appendChild(inl);
@@ -116,11 +118,19 @@
       rooms: num("rooms", 1, 999, 15), rate: num("rate", 1, 9999, 220), occ: num("occ", 0, 100, 65),
       ota: num("ota", 0, 100, 70), comm: num("comm", 0, 40, 18), move: num("move", 0, 80, 30)
     };
-    fi = window.mountFilm6(inl.querySelector(".film"), { state: inlState, font: getComputedStyle(document.body).fontFamily });
-    fi.onTick = function (t) { // loop back to the start after the safari lodge; the hero's own calculator sits beside it
-      if (t >= 62.6 && !ended) ended = setTimeout(function () { ended = 0; if (inl) fi.replay(); }, 300);
+    var sb = inl.querySelector(".rf-in-snd");
+    function sndLabel(on) { sb.setAttribute("aria-pressed", on); sb.querySelector(".lb").textContent = on ? "Sound off" : "Sound on"; sb.classList.toggle("off", !on); }
+    fi = window.mountFilm6(inl.querySelector(".film"), { state: inlState, audio: VO, font: getComputedStyle(document.body).fontFamily, onBlocked: function () { sndLabel(false); } });
+    fi.onTick = function (t, T) {
+      if (ended) return;
+      if (fi.soundOn()) { // with the voice on, play to the end, then keep looping silently
+        if (t >= T - .05) ended = setTimeout(function () { ended = 0; if (!inl) return; fi.sound(false); sndLabel(false); fi.replay(); }, 600);
+      } else if (t >= 62.6) ended = setTimeout(function () { ended = 0; if (inl) fi.replay(); }, 300); // silent: loop after the safari lodge
     };
-    inl.querySelector(".rf-in-snd").addEventListener("click", function () { stopInline(true); open(); });
+    fi.sound(true); // try to start with the voice; browsers that block it fall back to silent
+    sndLabel(fi.soundOn());
+    sb.addEventListener("click", function () { var on = fi.sound(null, true); sndLabel(on); });
+    inl.querySelector(".rf-in-full").addEventListener("click", function () { stopInline(true); open(); });
     inl.querySelector(".rf-in-skip").addEventListener("click", function () { stopInline(false); });
     requestAnimationFrame(function () { inl.classList.add("on"); });
     window.addEventListener("resize", fitInline);
@@ -129,7 +139,7 @@
     if (!inl) return;
     var el = inl; inl = null; clearTimeout(ended);
     window.removeEventListener("resize", fitInline);
-    if (fi) fi.pause();
+    if (fi) { fi.sound(false); fi.pause(); }
     el.classList.remove("on");
     scene.style.height = origH;
     if (lead) lead.classList.remove("rf-hide");
