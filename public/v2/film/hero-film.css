@@ -1,0 +1,97 @@
+/* Homepage hero film: opened from the hero scene, plays in a full-screen viewer. */
+.rf-open{position:absolute;right:18px;bottom:18px;z-index:5;display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:14px;font-weight:600;color:#F2F2F2;background:rgba(0,0,0,.6);border:1px solid rgba(242,242,242,.35);border-radius:999px;padding:9px 16px 9px 10px;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:border-color .2s,background .2s}
+.rf-open:hover,.rf-open:focus-visible{border-color:#DC9427;background:rgba(0,0,0,.8)}
+.rf-open:focus-visible{outline:2px solid #DC9427;outline-offset:3px}
+.rf-open .pl{width:26px;height:26px;border-radius:50%;background:#DC9427;display:grid;place-items:center;flex:none}
+.rf-open .pl::before{content:"";border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #000;margin-left:3px}
+@media (max-width:760px){.rf-open{right:12px;bottom:12px;font-size:13px}}
+.rf{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 20px 20px;opacity:0;transition:opacity .3s ease;--soft:#F2F2F2;--cream:#F5E6C8;--gold:#DC9427;font-family:var(--font)}
+.rf.on{opacity:1}
+.rf[hidden]{display:none}
+.rf .film{container-type:inline-size;width:min(1200px,100%,calc((100vh - 170px) * 16 / 9));color:#F2F2F2}
+.rf .film.phone{width:min(100%,calc((100vh - 150px) * 9 / 16))}
+.rf .frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(242,242,242,.08)}
+.rf .film.phone .frame{aspect-ratio:9/16}
+.rf .rf-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(242,242,242,.3);background:transparent;color:#F2F2F2;font-size:22px;line-height:1;cursor:pointer}
+.rf .rf-close:hover,.rf .rf-close:focus-visible{border-color:#DC9427}
+.rf .ctl{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.rf .ctl button{font:inherit;font-size:14px;font-weight:500;border:1px solid rgba(242,242,242,.3);background:transparent;color:#F2F2F2;border-radius:6px;padding:8px 14px;cursor:pointer;min-height:40px}
+.rf .ctl button:hover,.rf .ctl button:focus-visible{border-color:#DC9427}
+.rf .ctl input[type=range]{flex:1;min-width:120px;accent-color:#DC9427}
+.rf .ctl output{font-variant-numeric:tabular-nums;font-size:14px;color:rgba(242,242,242,.65);min-width:5.2em;text-align:right}
+@keyframes rfnudge{0%,100%{transform:none}30%{transform:translateX(6px)}60%{transform:translateX(-3px)}}
+body.rf-lock{overflow:hidden}
+.rf .film{container-type:inline-size;width:100%;margin:0 auto}
+.rf .film.phone{max-width:390px}
+.rf .frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden}
+.rf .film.phone .frame{aspect-ratio:9/16}
+.rf .frame canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rf .layer{position:absolute;inset:0;pointer-events:none;color:var(--soft)}
+.rf .say{position:absolute;left:7%;top:17%;width:36%;visibility:hidden}
+.rf .film.tall .say{left:8%;top:6%;width:84%}
+.rf .say .eb{font-size:max(11px,1.05cqw);letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,242,.6);font-weight:600;margin:0 0 1.2cqw}
+.rf .say h2{font-size:max(20px,3.4cqw);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:0}
+.rf .say p{font-size:max(13px,1.45cqw);line-height:1.5;color:rgba(242,242,242,.72);margin:1.4cqw 0 0;max-width:30em}
+.rf .film.tall .eb{font-size:11px;margin-bottom:10px}
+.rf .film.tall .say h2{font-size:7cqw}
+.rf .film.tall .say p{font-size:max(13px,3.7cqw);margin-top:10px}
+.rf .proof{list-style:none;margin:0;padding:0;display:grid;gap:2.2cqw}
+.rf .proof li{border-top:1px solid rgba(242,242,242,.2);padding-top:1.4cqw}
+.rf .proof b{display:block;font-size:max(28px,5cqw);font-weight:600;letter-spacing:-.03em;line-height:1}
+.rf .proof span{display:block;font-size:max(13px,1.4cqw);color:rgba(242,242,242,.72);margin-top:.6cqw}
+.rf .film.tall .proof{gap:14px}
+.rf .film.tall .proof li{padding-top:10px}
+.rf .film.tall .proof b{font-size:10cqw}
+.rf .film.tall .proof span{font-size:3.6cqw;margin-top:4px}
+.rf .end img{width:max(36px,4cqw);height:auto;display:block;margin-bottom:1.6cqw}
+.rf .end .btn{display:inline-block;margin-top:2cqw;background:var(--gold);color:var(--black);font-weight:600;font-size:max(13px,1.3cqw);padding:1cqw 1.9cqw;border-radius:6px;pointer-events:auto;text-decoration:none}
+.rf .end .url{display:block;margin-top:1.4cqw;font-size:max(12px,1.2cqw);color:rgba(242,242,242,.6)}
+.rf .film.tall .end img{width:40px;margin-bottom:12px}
+.rf .film.tall .end .btn{font-size:14px;padding:10px 16px;margin-top:14px}
+.rf .film.tall .end .url{font-size:12px;margin-top:10px}
+.rf .cap{position:absolute;left:50%;bottom:4.5%;transform:translateX(-50%);max-width:min(78%,760px);text-align:center;font-size:max(13px,1.5cqw);line-height:1.4;background:rgba(0,0,0,.62);color:#fff;padding:.5em .9em;border-radius:6px;visibility:hidden}
+.rf .film.tall .cap{max-width:88%;font-size:13px;bottom:3%}
+.rf .film.nocc .cap{display:none}
+.rf .say{left:7%;top:7%;width:58%}
+.rf .film.tall .say{left:8%;top:5%;width:84%}
+.rf .say h2{font-size:max(20px,3cqw)}
+.rf .film.tall .say h2{font-size:6.6cqw}
+.rf .end{inset:0;width:auto!important;left:0!important;top:0!important}
+.rf .end>*{position:absolute}
+.rf .end .readout{left:7%;top:8%;width:52%}
+.rf .end .big{font-size:max(30px,5.2cqw);font-weight:600;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.rf .end .capx{font-size:max(14px,1.6cqw);color:rgba(242,242,242,.85);margin-top:.6cqw}
+.rf .end .was{font-size:max(12px,1.2cqw);color:rgba(242,242,242,.6);margin-top:.5cqw}
+.rf .end .act{right:7%;top:8%;text-align:right}
+.rf .end .act h3{margin:0 0 1.2cqw;font-size:max(16px,1.9cqw);font-weight:600;line-height:1.15;letter-spacing:-.01em}
+.rf .end .act .form-note{margin:0 0 1.1cqw auto;max-width:26em;font-size:max(12px,1.1cqw);line-height:1.45;color:rgba(242,242,242,.7)}
+.rf .film.tall .end .act .form-note{margin:0 0 10px;font-size:12px}
+.rf .end .act .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.rf .end .btn{display:inline-block;background:var(--gold);color:var(--black);font-weight:600;font-size:max(13px,1.2cqw);padding:.9cqw 1.6cqw;border-radius:6px;pointer-events:auto;text-decoration:none;border:0;font-family:inherit;cursor:pointer;margin:0}
+.rf .end .ghost{background:transparent;color:var(--soft);border:1px solid rgba(242,242,242,.4)}
+.rf .end .dial{left:7%;width:86%;top:74%;pointer-events:auto}
+.rf .end .dial-head{display:flex;justify-content:space-between;font-size:max(12px,1.2cqw);color:rgba(242,242,242,.75);margin-bottom:.6cqw}
+.rf .end .dial output{color:var(--soft);font-weight:600;font-variant-numeric:tabular-nums}
+.rf .end input[type=range]{width:100%;accent-color:var(--gold);margin:0}
+.rf .end .fine{left:7%;bottom:5%;font-size:max(11px,1cqw);color:rgba(242,242,242,.45);width:86%}
+/**/.rf .film.ended .end .dial{animation:rfnudge 1.6s ease-out 1}
+.rf .film.tall .end .readout{left:8%;top:5%;width:84%}
+.rf .film.tall .end .big{font-size:11cqw}
+.rf .film.tall .end .capx{font-size:4cqw;margin-top:6px}
+.rf .film.tall .end .was{font-size:3.3cqw;margin-top:4px}
+.rf .film.tall .end .dial{left:8%;width:84%;top:55%}
+.rf .film.tall .end .dial-head{font-size:12px;margin-bottom:6px}
+.rf .film.tall .end .act{left:8%;right:auto;top:68%;text-align:left}
+.rf .film.tall .end .act h3{font-size:16px;margin-bottom:10px}
+.rf .film.tall .end .act .row{justify-content:flex-start}
+.rf .film.tall .end .btn{font-size:14px;padding:10px 14px}
+.rf .film.tall .end .fine{left:8%;width:84%;bottom:3%;font-size:11px}
+.rf .proof b{white-space:nowrap}
+.rf .proof em{font-style:normal;display:inline-block}
+.rf .proof .arr{display:inline;margin:0;font-size:inherit;color:rgba(242,242,242,.6)}
+.rf .film.tally{gap:1.2cqw}
+.rf .film.tally li{display:flex;align-items:baseline;gap:1.2cqw}
+.rf .film.tally b{font-size:max(24px,3.6cqw)}
+.rf .film.tally span{margin:0}
+.rf .film.tall .tally b{font-size:8cqw}
+.rf .film.tall .proof .arr{font-size:inherit}
