@@ -8,7 +8,7 @@ export const revalidate = 3600;
 // versions whenever those files change, so browsers fetch the new copies.
 const FILM_CSS = "/v2/film/hero-film.css?v=cac53cc886";
 const FILM_JS = "/v2/film/film.js?v=20dcb95c42";
-const FILM_UI = "/v2/film/hero-film.js?v=94c9f477df";
+const FILM_UI = "/v2/film/hero-film.js?v=71aad5af4f";
 
 export default async function HomePage() {
   const posts = await getPosts();

@@ -87,7 +87,7 @@
 
   btn.addEventListener("click", function () { stopInline(true); open(); });
 
-  /* ---------- silent autoplay inside the hero panel, once per visit ---------- */
+  /* ---------- silent autoplay inside the hero panel, looping, once per visit ---------- */
   var inl, fi, inlState, lead = document.querySelector(".hero .lead"), ended = 0, origH = "";
   function overlaps(a, b) { var r = a.getBoundingClientRect(), s = b.getBoundingClientRect(); return r.bottom > s.top && r.top < s.bottom && r.right > s.left && r.left < s.right; }
   function tallPanel() { return scene.getBoundingClientRect().width < 520; }
@@ -117,7 +117,9 @@
       ota: num("ota", 0, 100, 70), comm: num("comm", 0, 40, 18), move: num("move", 0, 80, 30)
     };
     fi = window.mountFilm6(inl.querySelector(".film"), { state: inlState, font: getComputedStyle(document.body).fontFamily });
-    fi.onTick = function (t, T) { if (t >= 62.6 && !ended) ended = setTimeout(function () { stopInline(false); }, 400); };
+    fi.onTick = function (t) { // loop back to the start after the safari lodge; the hero's own calculator sits beside it
+      if (t >= 62.6 && !ended) ended = setTimeout(function () { ended = 0; if (inl) fi.replay(); }, 300);
+    };
     inl.querySelector(".rf-in-snd").addEventListener("click", function () { stopInline(true); open(); });
     inl.querySelector(".rf-in-skip").addEventListener("click", function () { stopInline(false); });
     requestAnimationFrame(function () { inl.classList.add("on"); });
