@@ -5,15 +5,13 @@
 .rf-open .pl{width:26px;height:26px;border-radius:50%;background:#DC9427;display:grid;place-items:center;flex:none}
 .rf-open .pl::before{content:"";border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #000;margin-left:3px}
 @media (max-width:760px){.rf-open{right:12px;bottom:12px;font-size:13px}}
-.rf{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.97);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 20px 20px;opacity:0;transition:opacity .3s ease;--soft:#F2F2F2;--cream:#F5E6C8;--gold:#DC9427;font-family:var(--font)}
+.rf{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:56px 20px 20px;opacity:0;transition:opacity .3s ease;--soft:#F2F2F2;--cream:#F5E6C8;--gold:#DC9427;font-family:var(--font)}
 .rf.on{opacity:1}
 .rf[hidden]{display:none}
 .rf .film{container-type:inline-size;width:min(1200px,100%,calc((100vh - 170px) * 16 / 9));color:#F2F2F2}
 .rf .film.phone{width:min(100%,calc((100vh - 150px) * 9 / 16))}
 .rf .frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px rgba(242,242,242,.08)}
 .rf .film.phone .frame{aspect-ratio:9/16}
-.rf .rf-close{position:absolute;top:12px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(242,242,242,.3);background:transparent;color:#F2F2F2;font-size:22px;line-height:1;cursor:pointer}
-.rf .rf-close:hover,.rf .rf-close:focus-visible{border-color:#DC9427}
 .rf .ctl{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}
 .rf .ctl button{font:inherit;font-size:14px;font-weight:500;border:1px solid rgba(242,242,242,.3);background:transparent;color:#F2F2F2;border-radius:6px;padding:8px 14px;cursor:pointer;min-height:40px}
 .rf .ctl button:hover,.rf .ctl button:focus-visible{border-color:#DC9427}
@@ -110,3 +108,9 @@ body.rf-lock{overflow:hidden}
 .rf-in-bar .rf-in-skip{font-weight:500;color:rgba(242,242,242,.8)}
 .hero .lead{transition:opacity .4s ease}
 .hero .lead.rf-hide{opacity:0;visibility:hidden}
+
+/* close: a clear X on the video's own corner */
+.rf .film{position:relative}
+.rf .rf-close{position:absolute;top:12px;right:12px;z-index:5;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.75);background:rgba(0,0,0,.55);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 3px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.rf .rf-close:hover,.rf .rf-close:focus-visible{border-color:#DC9427;background:rgba(0,0,0,.8)}
+.rf .rf-close:focus-visible{outline:2px solid #DC9427;outline-offset:2px}

@@ -692,7 +692,10 @@
       if (playing) return;
       if (base >= T) { base = 0; userMoved = false; endT0 = 0; }
       t0 = performance.now(); playing = true;
-      if (sound && audio && base < audio.duration) { audio.currentTime = base; audio.play(); }
+      if (sound && audio && (isNaN(audio.duration) || base < audio.duration)) { // duration is unknown until the file has loaded
+        try { audio.currentTime = base; } catch (e) {}
+        var pr = audio.play(); if (pr && pr.catch) pr.catch(function () {});
+      }
       kick();
     };
     api.pause = function () { if (!playing) return; base = now(); playing = false; if (audio) audio.pause(); kick(); };
@@ -702,10 +705,12 @@
       if (base < SCENES[11][0] + 4) userMoved = false; kick();
     };
     api.replay = function () { userMoved = false; endT0 = 0; base = 0; playing = false; if (audio) audio.pause(); api.play(); };
-    api.sound = function (on) {
+    api.sound = function (on, keep) { // keep: carry on from the current moment instead of restarting
       if (!audio) return false;
+      var at = keep ? now() : 0;
+      if (at >= T - .05) at = 0;
       sound = on == null ? !sound : on;
-      if (sound) { userMoved = false; endT0 = 0; base = 0; playing = false; audio.currentTime = 0; audio.muted = false; api.play(); }
+      if (sound) { if (!at) { userMoved = false; endT0 = 0; } base = at; playing = false; try { audio.currentTime = at; } catch (e) {} audio.muted = false; api.play(); }
       else { base = now(); t0 = performance.now(); audio.pause(); }
       return sound;
     };

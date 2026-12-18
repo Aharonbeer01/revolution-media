@@ -18,8 +18,8 @@
     modal = document.createElement("div");
     modal.className = "rf"; modal.hidden = true;
     modal.setAttribute("role", "dialog"); modal.setAttribute("aria-modal", "true"); modal.setAttribute("aria-label", "Revolution Media film");
-    modal.innerHTML = '<button type="button" class="rf-close" aria-label="Close the film">&times;</button>' +
-      '<div class="film"><div class="frame">' + LAYER + '</div>' +
+    modal.innerHTML = '<div class="film"><button type="button" class="rf-close" aria-label="Close the film"><span aria-hidden="true">&times;</span></button>' +
+      '<div class="frame">' + LAYER + '</div>' +
       '<div class="ctl"><button type="button" data-rf-pp>Pause</button>' +
       '<input type="range" data-rf-scrub min="0" max="72.6" step="0.1" value="0" aria-label="Position in the film">' +
       '<output data-rf-time>0:00</output>' +
@@ -38,7 +38,7 @@
     scrub.addEventListener("input", function () { drag = true; f.seek(+scrub.value); });
     scrub.addEventListener("change", function () { drag = false; });
     cc.addEventListener("click", function () { var on = cc.getAttribute("aria-pressed") !== "true"; cc.setAttribute("aria-pressed", on); cc.textContent = on ? "Captions on" : "Captions off"; film.classList.toggle("nocc", !on); });
-    snd.addEventListener("click", function () { var on = f.sound(); snd.textContent = on ? "Sound off" : "Sound on"; });
+    snd.addEventListener("click", function () { var on = f.sound(null, true); snd.textContent = on ? "Sound off" : "Sound on"; });
     modal.addEventListener("keydown", function (e) {
       if (e.key === "Escape") { e.preventDefault(); close(); return; }
       if (e.key !== "Tab") return;
