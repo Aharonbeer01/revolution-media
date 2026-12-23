@@ -831,16 +831,16 @@
   $("csChap").addEventListener("click", function (e) { var a = e.target.closest("a"); if (!a) return; e.preventDefault(); $(a.dataset.to).scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); });
 
   /* ---------- OTA commission calculator ---------- */
-  var PLAT = [["Booking.com", 15, 30, true], ["Expedia", 18, 45, true], ["Airbnb", 15, 2, false], ["Agoda", 20, 40, true], ["Hotels.com", 18, 45, true], ["Trivago", 15, 30, false], ["Vrbo", 8, 7, false], ["Tripadvisor", 15, 35, false]];
-  var ocOn = [true, true, false, false, false, false, false, false], ocTouched = false;
-  $("ocPlats").innerHTML = PLAT.map(function (p, j) { return "<button type='button' data-i='" + j + "' aria-pressed='" + ocOn[j] + "'><b>" + p[0] + "</b><span>" + p[1] + "% commission, paid after " + p[2] + (p[2] === 1 ? " day" : " days") + "</span></button>"; }).join("");
+  var PLAT = [["Booking.com", 15, 30, 5], ["Expedia", 18, 45, 5], ["Airbnb", 15, 2, 0], ["Agoda", 20, 40, 5], ["Hotels.com", 18, 45, 5], ["Trivago", 15, 30, 0], ["Vrbo", 8, 7, 0], ["Tripadvisor", 15, 35, 0], ["LekkeSlaap", 15, 0, 3]]; // name, commission %, days to payout (0 = before arrival), visibility programme %
+  var ocOn = [true, true, false, false, false, false, false, false, false], ocTouched = false;
+  $("ocPlats").innerHTML = PLAT.map(function (p, j) { return "<button type='button' data-i='" + j + "' aria-pressed='" + ocOn[j] + "'><b>" + p[0] + "</b><span>" + p[1] + "% commission, paid " + (p[2] ? "after " + p[2] + (p[2] === 1 ? " day" : " days") : "before arrival") + "</span></button>"; }).join("");
   function ocNum(id, lo, hi) { var v = parseFloat($(id).value); if (!isFinite(v)) v = 0; return Math.min(hi, Math.max(lo, v)); }
   function ocCalc() {
     var cur = $("ocCur").value, f = function (n) { return cur + fmt.format(Math.round(n)); };
     var rooms = ocNum("ocRooms", 0, 999), rate = ocNum("ocRate", 0, 99999), occ = ocNum("ocOcc", 0, 100), share = ocNum("ocShare", 0, 100), shift = ocNum("ocShift", 0, 80), vis = $("ocVis").getAttribute("aria-pressed") === "true";
     var sel = PLAT.filter(function (p, j) { return ocOn[j]; });
     var rev = rooms * rate * occ / 100 * 365, ota = rev * share / 100;
-    var blend = sel.length ? sel.reduce(function (a, p) { return a + p[1] + (vis && p[3] ? 5 : 0); }, 0) / sel.length : 0;
+    var blend = sel.length ? sel.reduce(function (a, p) { return a + p[1] + (vis ? p[3] : 0); }, 0) / sel.length : 0;
     var delay = sel.length ? sel.reduce(function (a, p) { return a + p[2]; }, 0) / sel.length : 0;
     var comm = ota * blend / 100, save = comm * shift / 100;
     $("ocShareOut").textContent = share + "%"; $("ocShiftOut").textContent = shift + "%";
@@ -852,8 +852,8 @@
     var otaAfter = ota * (1 - shift / 100), commAfter = comm - save, direct = rev - otaAfter, pc = function (n) { return (rev > 0 ? n / rev * 100 : 0) + "%"; };
     $("ocSd").style.flexBasis = pc(direct); $("ocSo").style.flexBasis = pc(otaAfter - commAfter); $("ocSc").style.flexBasis = pc(commAfter);
     $("ocVd").textContent = f(direct); $("ocVo").textContent = f(otaAfter - commAfter); $("ocVc").textContent = f(commAfter);
-    var lanes = {}, mk = sel.map(function (p) { var lane = lanes[p[2]] = (lanes[p[2]] || 0) + 1; return "<span class='mk' style='left:" + (p[2] / 60 * 100) + "%;--hh:" + (12 + lane * 16) + "px'>" + p[0] + "</span>"; });
-    if (sel.length) mk.push("<span class='mk avg' style='left:" + (delay / 60 * 100) + "%;--hh:76px'>Average " + Math.round(delay) + " days</span>");
+    var lanes = {}, edge = function (d) { return d < 5 ? "transform:none;justify-items:start;" : ""; }, mk = sel.map(function (p) { var day = p[2] < 10 ? 0 : p[2], lane = lanes[day] = (lanes[day] || 0) + 1; return "<span class='mk' style='" + edge(p[2]) + "left:" + (p[2] / 60 * 100) + "%;--hh:" + (12 + lane * 16) + "px'>" + p[0] + "</span>"; });
+    if (sel.length) mk.push("<span class='mk avg' style='" + edge(delay) + "left:" + (delay / 60 * 100) + "%;--hh:76px'>Average " + Math.round(delay) + " days</span>");
     $("ocAxis").innerHTML = mk.join("");
   }
   ["ocRooms", "ocRate", "ocOcc", "ocShare", "ocShift", "ocCur"].forEach(function (id) { $(id).addEventListener("input", function () { ocTouched = true; ocCalc(); }); });
