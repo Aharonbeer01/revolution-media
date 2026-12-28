@@ -1,0 +1,14 @@
+{
+ "direct-booking-strategy-lodges-boutique-hotels": [
+  {
+   "key": "p2l462",
+   "find": ": structure",
+   "replace": ": state the facts guests ask about plainly on your pages"
+  },
+  {
+   "key": "udbdeh02z",
+   "find": " content so AI assistants cite your pages when travellers ask for recommendations, which is fast becoming the new first page of Google",
+   "replace": ", such as where you are, what is included and whether children are welcome, so AI assistants can find them when travellers ask for recommendations"
+  }
+ ]
+}
