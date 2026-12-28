@@ -1,6 +1,7 @@
 import { NextRequest } from "next/server";
 import { createClient } from "next-sanity";
 import { projectId, dataset, apiVersion } from "@/sanity/env";
+import { notRetired } from "@/sanity/queries";
 import { SITE_URL } from "@/lib/constants";
 import { services } from "@/lib/services";
 import { caseStudies } from "@/lib/case-studies";
@@ -50,7 +51,7 @@ export async function GET(request: NextRequest) {
 
   try {
     const slugs: any[] = await client.fetch(
-      `*[_type=="post" && publishedAt <= now()]{ "slug": slug.current }`,
+      `*[_type=="post" && publishedAt <= now() && ${notRetired}]{ "slug": slug.current }`,
     );
     for (const s of slugs) {
       if (s?.slug) urls.add(`${SITE_URL}/blog/${s.slug}`);

@@ -64,7 +64,10 @@ done
 
 echo "== Retired URLs still permanently redirect =="
 for pair in \
-  "google-ads-for-hotels-complete-guide|google-ads-for-hotels-guide-2026" \
+  "google-ads-for-hotels-complete-guide|google-ads-campaign-types-hotels" \
+  "ota-dependency-risks-south-african-lodges|how-to-reduce-ota-commissions" \
+  "google-ads-for-hotels-guide-2026|google-ads-campaign-types-hotels" \
+  "meta-ads-fill-empty-rooms-off-peak|meta-ads-campaign-types-hotels" \
   "5-ways-to-reduce-ota-dependency|how-to-reduce-ota-commissions" \
   "why-your-hotel-needs-tiktok|tiktok-marketing-hotels-vs-instagram" \
   "hotel-seo-rank-higher-direct-bookings|aeo-for-hotels-ai-recommendations"; do

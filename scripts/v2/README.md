@@ -44,3 +44,5 @@ Then `npm run build` and check the pages. Do not edit the generated files by han
 `src/v2/guide-picks.json` chooses the homepage "From the blog" posts and the guides on each service page. The server fills them in from Sanity and site.js leaves them alone. Reading paths live in both `src/v2/blog-data.json` and `PATHS` in site.js; change them together.
 
 `scripts/seo/phase-2-links.json` records the internal links added to post bodies on 28 December 2026, published to Sanity with `publish-phase-2-links.mjs`.
+
+`retired` in `guide-picks.json` lists posts merged into another one: they are redirected in `next.config.ts` and left out of every list.

@@ -195,11 +195,6 @@ export const POST_SEO: Record<string, { title: string; description: string }> = 
     description:
       "See what 15 to 25% OTA commission costs your hotel over a full year, then use seven practical ways to pay less of it without losing your visibility.",
   },
-  "ota-dependency-risks-south-african-lodges": {
-    title: "OTA Dependency: The Risks for South African Lodges",
-    description:
-      "Learn what relying on OTAs costs South African lodges, the five biggest risks, what a healthy booking mix looks like and how to start moving guests direct.",
-  },
   "direct-booking-strategy-lodges-boutique-hotels": {
     title: "Direct Booking Strategy for Lodges and Boutique Hotels",
     description:
@@ -210,20 +205,10 @@ export const POST_SEO: Record<string, { title: string; description: string }> = 
     description:
       "Know which Google Ads campaign types your hotel should fund, test or skip. All ten explained and rated, with a comparison table and a funding order.",
   },
-  "google-ads-for-hotels-guide-2026": {
-    title: "Google Ads for Hotels: The Complete 2026 Guide",
-    description:
-      "Set up Google Ads for your hotel with confidence: the four campaigns that matter, budgets by property size, Google Hotel Ads and local targeting tips.",
-  },
   "meta-ads-campaign-types-hotels": {
     title: "Meta Ads for Hotels: Every Campaign Objective Explained",
     description:
       "Pick the right Meta Ads objective for your hotel. All six explained, with the ad formats, images and copy that suit each one, plus a creative cheat sheet.",
-  },
-  "meta-ads-fill-empty-rooms-off-peak": {
-    title: "Meta Ads for Hotels: Fill Empty Rooms in Low Season",
-    description:
-      "Fill quiet months with Meta ads. The audiences, creative angles, campaign structure and timing that sell off-peak rooms, and the mistakes that waste money.",
   },
   "aeo-for-hotels-ai-recommendations": {
     title: "How to Get Your Hotel Recommended by ChatGPT and Gemini",

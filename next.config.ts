@@ -29,11 +29,25 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        // Consolidation: this older Google Ads post was a near-duplicate of the
-        // stronger 2026 pillar and was crawled-not-indexed for cannibalisation.
-        // Permanently redirect it to the pillar so link equity consolidates.
+        // Older duplicate. Points straight at the merged post, so there is no chain.
         source: "/blog/google-ads-for-hotels-complete-guide",
-        destination: "/blog/google-ads-for-hotels-guide-2026",
+        destination: "/blog/google-ads-campaign-types-hotels",
+        permanent: true,
+      },
+      // Merged into the stronger post on the same topic (SEO Phase 3).
+      {
+        source: "/blog/ota-dependency-risks-south-african-lodges",
+        destination: "/blog/how-to-reduce-ota-commissions",
+        permanent: true,
+      },
+      {
+        source: "/blog/google-ads-for-hotels-guide-2026",
+        destination: "/blog/google-ads-campaign-types-hotels",
+        permanent: true,
+      },
+      {
+        source: "/blog/meta-ads-fill-empty-rooms-off-peak",
+        destination: "/blog/meta-ads-campaign-types-hotels",
         permanent: true,
       },
       // Legacy seed posts, each roughly 650 to 800 words with no tables and no

@@ -9,6 +9,7 @@ import { V2_POSTS_QUERY } from "@/sanity/queries";
 import { urlFor } from "@/sanity/image";
 import { blogCategories } from "@/lib/blog-categories";
 import { AUTHOR } from "@/lib/business";
+import { previewMerge } from "@/lib/merge-preview";
 import routes from "./routes.json";
 import data from "./blog-data.json";
 import picks from "./guide-picks.json";
@@ -51,7 +52,7 @@ export function toRmaPost(p: any): RmaPost {
 export async function getPosts(): Promise<RmaPost[]> {
   try {
     const raw: any[] = await sanityClient.fetch(V2_POSTS_QUERY);
-    return raw.map(toRmaPost);
+    return raw.map(previewMerge).map(toRmaPost);
   } catch {
     return [];
   }
@@ -65,7 +66,6 @@ export function postRow(x: RmaPost) {
 }
 
 /* ---------- hand-picked guides (guide-picks.json) ---------- */
-const RETIRING = new Set(picks.retiring.map((s) => `/blog/${s}`));
 /** The chosen posts in order, skipping any that are not published. */
 const pick = (posts: RmaPost[], slugs: string[] = []) =>
   slugs.map((s) => posts.find((p) => p.path === `/blog/${s}`)).filter((p): p is RmaPost => !!p);
@@ -73,7 +73,7 @@ const pick = (posts: RmaPost[], slugs: string[] = []) =>
 /** Homepage "From the blog": the picks, topped up with the newest posts. */
 export function homePosts(posts: RmaPost[]) {
   const chosen = pick(posts, picks.home);
-  return chosen.concat(posts.filter((p) => !chosen.includes(p) && !RETIRING.has(p.path))).slice(0, 3);
+  return chosen.concat(posts.filter((p) => !chosen.includes(p))).slice(0, 3);
 }
 
 /** Puts a service page's matching guides in its "Related" list, ahead of the services. */
@@ -323,7 +323,7 @@ export function postHtml(post: any, all: RmaPost[], built: ReturnType<typeof art
     `<span class="k" style="padding-top:18px">Put this to work</span>` +
     cta.map((c) => `<a href="${path(c[0])}"><span class="k">${c[1]}</span><span class="t">${c[2]}</span><span class="d">${c[3]}</span><span class="ar" aria-hidden="true">&rarr;</span></a>`).join("") +
     `<a href="/contact"><span class="k">Talk to us</span><span class="t">Book a free 30-minute discovery call</span><span class="d">We look at your property and tell you where the quickest wins are.</span><span class="ar" aria-hidden="true">&rarr;</span></a>`;
-  const others = all.filter((q) => q.path !== me.path && !RETIRING.has(q.path));
+  const others = all.filter((q) => q.path !== me.path);
   let more = others.filter((q) => q.cat === me.cat).slice(0, 3);
   if (more.length < 3) more = more.concat(others.filter((q) => q.cat !== me.cat).slice(0, 3 - more.length));
   const toc = tocHtml(built.toc);

@@ -95,7 +95,6 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     relatedPosts: [
-      "google-ads-for-hotels-guide-2026",
       "google-ads-campaign-types-hotels",
       "how-to-reduce-ota-commissions",
     ],
@@ -130,7 +129,6 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     relatedPosts: [
       "meta-ads-campaign-types-hotels",
-      "meta-ads-fill-empty-rooms-off-peak",
       "festive-season-hotel-marketing-playbook",
     ],
   },

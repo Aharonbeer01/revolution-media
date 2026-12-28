@@ -1,0 +1,5062 @@
+{
+ "google-ads-campaign-types-hotels": {
+  "title": "Every Google Ads Campaign Type Explained (and Rated for Hotels)",
+  "excerpt": "Google Ads offers ten campaign types, and most hotels need only two or three. This guide rates each one for hospitality, then covers what to spend by property size, how to set up Google hotel ads, how to use location targeting, and the mistakes that waste budgets.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "Most hotels should fund two things on Google first: a Search campaign on their own name, and hotel ads that show their direct rate beside the OTAs. Follow-up ads to past website visitors come next. Almost everything else can wait or be skipped.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0003",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "This guide explains every campaign type and what it does for a hotel. It then covers budgets, setup, location targeting and common mistakes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0008",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0005",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "Before you spend anything, make sure your website can take a booking and that each booking is tracked. If it cannot, start with our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0006",
+      "text": "booking engine setup guide",
+      "marks": [
+       "m0005"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0007",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000a",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": "The Full Line-Up at a Glance",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m000b",
+    "headers": [
+     "Campaign type",
+     "Where ads appear",
+     "Hotel verdict"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m000c",
+      "cells": [
+       "Search",
+       "Google results, Maps, search partners",
+       "Fund first"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000d",
+      "cells": [
+       "Hotel campaigns (becoming Search campaigns for Travel)",
+       "Hotel price boxes in Search, Maps and Google Travel",
+       "Fund second"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000e",
+      "cells": [
+       "Display",
+       "Websites and apps, now moving into Demand Gen",
+       "Follow-up ads only"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000f",
+      "cells": [
+       "Demand Gen",
+       "YouTube, Discover, Gmail and Display sites",
+       "Test once the core works"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000g",
+      "cells": [
+       "Video (YouTube)",
+       "YouTube videos and Shorts",
+       "Awareness, if you have good footage"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000h",
+      "cells": [
+       "Performance Max",
+       "All of Google's channels at once",
+       "Test once tracking is solid"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000i",
+      "cells": [
+       "Smart",
+       "Search, Maps and more, automated",
+       "Skip"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000j",
+      "cells": [
+       "Shopping",
+       "Shopping tab, Search, Images",
+       "Not for rooms"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000k",
+      "cells": [
+       "App",
+       "Play Store and across Google",
+       "Only if you have a booking app"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000l",
+      "cells": [
+       "Local Services Ads",
+       "Top of Search results",
+       "Not open to hotels"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000n",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000m",
+      "text": "One thing to clear up: \"branded\" and \"destination\" are not campaign types. They are two ways of choosing keywords, and both live inside Search.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000p",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000o",
+      "text": "The Types Hotels Should Fund",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000r",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000q",
+      "text": "Search on Your Own Name",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000t",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000s",
+      "text": "OTAs advertise on hotel names. A guest who has already chosen you searches for your lodge, clicks the OTA advert above your site, and you pay commission on a booking you had won. A branded Search campaign puts your own site back at the top. Start here.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000v",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000u",
+      "text": "Search on Your Destination",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000w",
+      "text": "These campaigns reach people who do not know you yet: searches for lodges in your area, hotels near an attraction, or a particular kind of stay. You compete with the OTAs, so clicks usually cost more than on your own name. Keep each campaign to one theme, and send people to a page that matches what they searched for.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0015",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000z",
+      "href": "https://www.marketingdive.com/news/google-brings-ai-max-for-search-out-of-beta-will-deprecate-legacy-tools/817688/"
+     },
+     {
+      "_type": "link",
+      "_key": "m0012",
+      "href": "https://www.seroundtable.com/google-ads-migrate-ai-max-sep1-41829.html"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000y",
+      "text": "Google has a setting inside Search called AI Max, which matches your ads to searches beyond your keyword list. It ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0010",
+      "text": "came out of beta in April 2026",
+      "marks": [
+       "m000z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0011",
+      "text": ", and since 1 September Google has been ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0013",
+      "text": "moving campaigns that use campaign-level broad match onto it",
+      "marks": [
+       "m0012"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0014",
+      "text": ". If it is on in your account, read the search terms report every week.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0017",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": "Hotel Campaigns",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001f",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0019",
+      "href": "/blog/best-pms-independent-boutique-hotels"
+     },
+     {
+      "_type": "link",
+      "_key": "m001c",
+      "href": "https://support.google.com/hotelprices/answer/10472394?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "These show your live rate in the price box on your Google profile, in Maps and in Google Travel, right where guests compare you with the OTAs. The rates come from your booking engine or ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001a",
+      "text": "channel manager",
+      "marks": [
+       "m0019"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001b",
+      "text": ". Once that feed is connected, Google also shows ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001d",
+      "text": "free booking links",
+      "marks": [
+       "m001c"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001e",
+      "text": ", which cost nothing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001k",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001h",
+      "href": "https://support.google.com/google-ads/answer/9238461?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001g",
+      "text": "Google is now folding this type into Search. Since late 2026, Hotel campaigns have been ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001i",
+      "text": "moving to Search campaigns for Travel",
+      "marks": [
+       "m001h"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001j",
+      "text": ", with a date for each account sent by email. The setup section below covers what changes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001m",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001l",
+      "text": "The Supporting Types",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001o",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001n",
+      "text": "Display and Demand Gen",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001t",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001q",
+      "href": "https://support.google.com/google-ads/answer/17051545?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001p",
+      "text": "Display ads are banners on other websites and apps. In 2026 Google began ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001r",
+      "text": "moving Display into Demand Gen",
+      "marks": [
+       "m001q"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001s",
+      "text": ", which also covers YouTube, Discover and Gmail, so build anything new there.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001u",
+      "text": "For hotels, Display has one good job: reminding people who visited your website but did not book. Showing banners to strangers mostly buys impressions.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001w",
+      "text": "Demand Gen can also reach people before they search, using photos and short video. Test it once Search and hotel ads are working.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001z",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "Video on YouTube",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0024",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0021",
+      "href": "/blog/hotel-content-creation-drives-bookings"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0020",
+      "text": "Video suits a visual business like hospitality, but only with footage worth watching. If you have it, run a small campaign in the one or two places most of your guests come from. If you do not, make the footage first, using our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0022",
+      "text": "hotel content system",
+      "marks": [
+       "m0021"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0023",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0026",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0025",
+      "text": "Performance Max",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0028",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0027",
+      "text": "One automated campaign across all of Google's channels. It works towards whatever your conversion data tells it, so weak tracking sends money to the wrong place with great confidence. Wait until bookings are tracked properly and come in regularly, then test it beside your other campaigns, not instead of them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002a",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0029",
+      "text": "The Types Hotels Should Skip",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002d",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002b",
+      "text": "Smart campaigns",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002c",
+      "text": " take away the control over keywords and locations that a hotel needs.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002g",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002e",
+      "text": "Shopping campaigns",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002f",
+      "text": " sell physical products. They only make sense for a side shop selling vouchers or gifts.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002j",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002h",
+      "text": "App campaigns",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002i",
+      "text": " are for groups with their own booking app.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002p",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002m",
+      "href": "https://support.google.com/google-ads/answer/17213585"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002k",
+      "text": "Local Services Ads",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002l",
+      "text": " are limited to certain service trades, and accommodation is not one of them. Google started ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002n",
+      "text": "moving them into Performance Max",
+      "marks": [
+       "m002m"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002o",
+      "text": " in the US in August 2026. That does not open them to hotels.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002r",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002q",
+      "text": "How Much Should a Hotel Spend on Google Ads?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002t",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": "Work it out from the bookings you want, not from an average. The sum is:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002u",
+      "text": "Monthly budget = extra bookings you want x cost per click ÷ the share of clicks that become bookings",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002w",
+      "text": "Here is an example. If a click costs $1 and 2% of visitors book, each booking costs $50 in ads.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m002y",
+    "headers": [
+     "Property",
+     "Rooms",
+     "Extra bookings wanted a month",
+     "Monthly budget"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m002z",
+      "cells": [
+       "Guesthouse or B&B",
+       "Under 10",
+       "5",
+       "$250"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0030",
+      "cells": [
+       "Boutique hotel or lodge",
+       "10 to 25",
+       "15",
+       "$750"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0031",
+      "cells": [
+       "Larger independent",
+       "25 to 60",
+       "40",
+       "$2,000"
+      ]
+     }
+    ],
+    "caption": "Worked examples at $1 a click and a 2% booking rate. These are not benchmarks. Use your own click cost and booking rate."
+   },
+   {
+    "_type": "block",
+    "_key": "m0033",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0032",
+      "text": "Then check it against commission. On a $500 booking, an OTA charging 18% takes $90, so $50 in ads is the better deal. But if clicks cost $2, the same booking costs $100 and the OTA is cheaper. At that point a better booking page helps you more than a bigger budget: at a 4% booking rate, you are back to $50.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0035",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0034",
+      "text": "Google's Keyword Planner shows estimated click costs for your own area. Your booking engine or analytics shows your booking rate.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0037",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0036",
+      "text": "What to Fund, in Order",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0039",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": "Search on your own name, with free booking links connected.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": "Hotel ads.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003d",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": "Follow-up ads to website visitors.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003f",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "Search on your destination, starting where most of your guests come from.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003h",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003g",
+      "text": "Demand Gen or video, as a test.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003j",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003i",
+      "text": "Performance Max, once you have steady, tracked bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003o",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003l",
+      "href": "/blog/measure-hotel-marketing-roi"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003k",
+      "text": "A small guesthouse may never need to go past step three. Judge every step by the same measure: cost per direct booking against your OTA commission. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003m",
+      "text": "ROI guide",
+      "marks": [
+       "m003l"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003n",
+      "text": " shows how to track it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003q",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003p",
+      "text": "How to Set Up Google Hotel Ads Without Overspending",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003t",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003r",
+      "text": "Claim and complete your Google Business Profile.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003s",
+      "text": " Your rates appear on it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003z",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003w",
+      "href": "https://support.google.com/hotelprices/announcements/9652284"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003u",
+      "text": "Connect your rates.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003v",
+      "text": " Ask your booking engine or channel manager whether it sends rates to Google. Since 30 July 2025 you ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003x",
+      "text": "can no longer type them in by hand",
+      "marks": [
+       "m003w"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0042",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0040",
+      "text": "Check your own price first.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0041",
+      "text": " If your direct rate is higher than the OTA's in the same box, you are paying to advertise the OTA.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0045",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0043",
+      "text": "Watch the free links.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0044",
+      "text": " See what they bring in before you pay for anything.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0048",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0046",
+      "text": "Bid low, per click.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0047",
+      "text": " Start with a small fixed bid. When your booking engine sends booking values back to Google, you can try automated bidding.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004a",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0049",
+      "text": "What Changes With Search Campaigns for Travel",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004g",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004d",
+      "href": "https://support.google.com/google-ads/answer/9238461?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004b",
+      "text": "Commission, percentage and Enhanced CPC bidding are gone.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004c",
+      "text": " Google ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004e",
+      "text": "lists all three as not available",
+      "marks": [
+       "m004d"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004f",
+      "text": " in the new format.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004j",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004h",
+      "text": "Longer stays no longer raise your bid by themselves.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004i",
+      "text": " You set a length of booking adjustment instead.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004p",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004m",
+      "href": "https://www.hospitalitynet.org/news/4135631/goodbye-google-hotel-campaigns-everything-hoteliers-need-to-know-before-the-migration"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004k",
+      "text": "Reports will not compare cleanly.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004l",
+      "text": " Impressions are ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004n",
+      "text": "counted differently",
+      "marks": [
+       "m004m"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004o",
+      "text": ", so export your past results before your account moves.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004s",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004q",
+      "text": "The settings Google picks may not suit you.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004r",
+      "text": " It copies the closest equivalent. Check bids and budgets in the first week.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004t",
+      "text": "If an agency or booking engine runs this for you, ask how it bids today and what will replace that.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004w",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004v",
+      "text": "How to Use Location Targeting",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004y",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004x",
+      "text": "Location targeting is one of the cheapest ways to improve a hotel account.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0051",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004z",
+      "text": "Feeder cities.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0050",
+      "text": " Find out where your guests come from, then give each main city its own message. \"Three hours from Johannesburg\" only works in one place.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0054",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0052",
+      "text": "Last-minute radius.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0053",
+      "text": " Show ads to people within driving distance who are searching for tonight or this weekend. It is useful for sudden gaps.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0057",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0055",
+      "text": "Airports.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0056",
+      "text": " Set a radius around your nearest airport to reach people who have just landed and still need a room.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005a",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0058",
+      "text": "Exclusions.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0059",
+      "text": " Remove places that click but never book.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005d",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005b",
+      "text": "Season and place together.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005c",
+      "text": " Pair a green season offer with the city most likely to take it, and leave the rest out.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005i",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m005f",
+      "href": "https://support.google.com/google-ads/answer/1722038?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005e",
+      "text": "Check one setting while you are there. Google's default is ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m005g",
+      "text": "\"Presence or interest\"",
+      "marks": [
+       "m005f"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005h",
+      "text": ", which includes people who have only shown interest in a place. For drive-market and last-minute campaigns, choose \"Presence\" so you reach people who are actually there.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005k",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005j",
+      "text": "Common Mistakes That Waste Hotel Budgets",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005n",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005l",
+      "text": "One campaign with every keyword in it.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005m",
+      "text": " You cannot see what works.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005q",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005o",
+      "text": "No booking tracking.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005p",
+      "text": " You end up judging by clicks.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005t",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005r",
+      "text": "Sending people to the homepage.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005s",
+      "text": " Send them to the room or offer the ad promised.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005w",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005u",
+      "text": "Ignoring the search terms report.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005v",
+      "text": " This matters more when AI Max is on.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005z",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005x",
+      "text": "Stopping too early.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005y",
+      "text": " Agree a review date before you start and hold to it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0061",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0060",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0063",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0062",
+      "text": "What is the difference between a branded campaign and a Search campaign?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0065",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0064",
+      "text": "Search is the campaign type. Branded means the keywords are your own property name. Keep branded and destination keywords in separate Search campaigns so you can see what each one costs.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0067",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0066",
+      "text": "How much should a small hotel spend on Google Ads to start?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0069",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0068",
+      "text": "Enough to get a clear answer. Decide how many extra bookings you want, multiply by your expected cost per booking, and start with your own name. In the example above, five extra bookings a month needs $250.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006b",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006a",
+      "text": "Are Google hotel ads worth it for independent properties?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006c",
+      "text": "Yes, if your rates are connected and your direct price is at least as good as the OTA's. The free booking links cost nothing, so start there.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006f",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006e",
+      "text": "Are Demand Gen campaigns worth it for hotels?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006h",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006g",
+      "text": "As a test, once Search, hotel ads and follow-up ads are working. They depend on good photos and short video.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006j",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006i",
+      "text": "Should I run Google Ads myself or hire an agency?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006l",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006k",
+      "text": "You can run a branded Search campaign yourself. Destination campaigns, rate feeds and location strategy take more time and experience. Either way, insist on seeing cost per booking, not just clicks.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006n",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006m",
+      "text": "Check Your Own Account",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006v",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m006p",
+      "href": "/services/google-ads"
+     },
+     {
+      "_type": "link",
+      "_key": "m006s",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006o",
+      "text": "Open your account and compare each campaign with the table at the top. If money is going somewhere this guide says to skip, ask why. If you would rather have someone check it with you, our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m006q",
+      "text": "Google Ads service",
+      "marks": [
+       "m006p"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m006r",
+      "text": " is built for hospitality businesses. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m006t",
+      "text": "Book a discovery call",
+      "marks": [
+       "m006s"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m006u",
+      "text": " and bring your account.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ "how-to-reduce-ota-commissions": {
+  "title": "How to Reduce OTA Commissions: The Real Maths Behind 15 to 25% Fees",
+  "excerpt": "OTA commission looks like a line item until you add up a full year. Here is what 15 to 25% really costs, why relying on OTAs is a risk as well as a cost, what has changed for South African properties, and seven ways to bring the bill down without losing visibility.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "You reduce OTA commission by changing where your bookings come from, not by deleting your listings. Win back the guests who already know you, give them a good reason and an easy way to book direct, and then release fewer rooms to the platforms as your own bookings grow.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0003",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "This guide starts with what commission costs over a year. It then covers the risk of depending on OTAs, what is different for South African properties, and seven ways to bring the bill down.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0005",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "What Commission Do OTAs Actually Charge?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000d",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0007",
+      "href": "https://www.lodgify.com/guides/booking/fees/"
+     },
+     {
+      "_type": "link",
+      "_key": "m000a",
+      "href": "https://wise.com/us/blog/booking-com-commission-percentage"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0006",
+      "text": "Most properties pay between 15 and 25% per booking, depending on the platform, the market and the programmes they join. Booking.com's average is ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0008",
+      "text": "usually quoted at around 15%",
+      "marks": [
+       "m0007"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": ", and joining its Preferred Partner programme ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000b",
+      "text": "adds about three points",
+      "marks": [
+       "m000a"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000c",
+      "text": ". Payment processing can add more.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000e",
+      "text": "So the rate in your contract is the floor. The number that matters is what a booking costs you once every programme and fee is counted.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000h",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000g",
+      "text": "The Real Maths: What OTA Commissions Cost Over a Year",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000j",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000i",
+      "text": "Here are three example properties, each with 80% of bookings arriving through OTAs at an effective rate of 18%.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m000k",
+    "headers": [
+     "Property",
+     "Rooms",
+     "Average rate",
+     "Occupancy",
+     "Annual revenue",
+     "Annual commission"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m000l",
+      "cells": [
+       "Guesthouse",
+       "6",
+       "$80",
+       "65%",
+       "$114,000",
+       "$16,400"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000m",
+      "cells": [
+       "Boutique lodge",
+       "12",
+       "$160",
+       "60%",
+       "$420,000",
+       "$60,500"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000n",
+      "cells": [
+       "Small resort",
+       "30",
+       "$125",
+       "70%",
+       "$958,000",
+       "$138,000"
+      ]
+     }
+    ],
+    "caption": "Worked examples at 80% OTA share and an 18% effective rate. Figures are rounded."
+   },
+   {
+    "_type": "block",
+    "_key": "m000p",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000o",
+      "text": "The boutique lodge pays about $60,500 a year. Move it to 50% direct and the bill drops by around $22,700 every year, before counting any repeat stays from guests it can now contact itself.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000u",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000r",
+      "href": "/tools/ota-commission-calculator"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000q",
+      "text": "Do this for your own property before reading on. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000s",
+      "text": "OTA commission calculator",
+      "marks": [
+       "m000r"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000t",
+      "text": " does the sums in your own currency.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000w",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000v",
+      "text": "Is Relying on OTAs a Risk as Well as a Cost?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000y",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000x",
+      "text": "Yes, once the platforms bring in most of your bookings. Listing on OTAs is sensible. Needing them to stay open is not. Ask yourself whether you could still fill rooms if one of them raised its commission, changed its ranking or suspended your listing tomorrow.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0011",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000z",
+      "text": "You do not own the guest relationship.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0010",
+      "text": " Bookings often arrive with a masked email address and limits on how you may contact the guest, so that guest is hard to invite back.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0014",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0012",
+      "text": "Your ranking can move without warning.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0013",
+      "text": " It depends on rules the platform sets and changes. When most of your income rests on that position, every change is a business risk.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0017",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0015",
+      "text": "Visibility costs creep up.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": " Preferred programmes, sponsored placement and member discounts are easy to join and hard to leave once you rely on the volume.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001a",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "Your property becomes a thumbnail.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0019",
+      "text": " On a results page you are a photo, a price and a score beside your competitors. The guides, the food and the view, the things that justify your rate, hardly show.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001b",
+      "text": "A full calendar does not remove the risk. If nearly all of those bookings come from platforms, you are paying the most commission you can pay, with nothing behind it if the flow slows.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001e",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001d",
+      "text": "Do OTAs Still Bring Value?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001f",
+      "text": "They do. OTAs reach travellers no independent property could reach alone, especially in new markets. Some guests also find you on an OTA and then look for your own website, which is often called the billboard effect.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001h",
+      "text": "The problem is paying OTA rates for bookings you could have won yourself: past guests, people searching your name, and visitors already on your site.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001k",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001j",
+      "text": "What Is Different for South African Lodges and Hotels?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001m",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001l",
+      "text": "You Can Now Price Lower on Your Own Website",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001r",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001o",
+      "href": "https://iol.co.za/business-report/economy/2024-08-14-booking-com-to-change-its-sa-pricing-after-online-travel-giant-settles-with-competition-body/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001n",
+      "text": "In August 2024 Booking.com settled with the Competition Commission and agreed to ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001p",
+      "text": "remove both wide and narrow price parity clauses",
+      "marks": [
+       "m001o"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001q",
+      "text": " from its contracts with South African accommodation providers. The commitment also covers the conditions for programmes such as Genius and Preferred Partner.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001t",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001s",
+      "text": "In plain terms, Booking.com can no longer require your own website to match its price. Other platforms may still have parity terms, so check each contract first.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001v",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001u",
+      "text": "Fewer Guest Details Reach Your System",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0020",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001x",
+      "href": "https://www.smoobu.com/en/blog/booking-com-guest-phone-number-change/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001w",
+      "text": "Since 28 September 2026 Booking.com has ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "stopped sending guest phone numbers",
+      "marks": [
+       "m001x"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001z",
+      "text": " to property management systems and channel managers. You can still see a number in the Extranet or the Pulse app, but it no longer lands in your own software. If you confirm transfers or gate times by WhatsApp, ask for the number yourself at check-in or in your pre-arrival message.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0022",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0021",
+      "text": "What It Looks Like in Rands",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0024",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0023",
+      "text": "Take a ten-room lodge at an average of R2,500 a night and 60% occupancy. That is 2,190 room nights and about R5.5 million a year. With 80% of bookings through OTAs at an effective 18%, commission comes to roughly R788,000 a year. The rate is only an example, so put in your own.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0026",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0025",
+      "text": "Set that beside what the same money could build: a proper booking engine, search ads on your own name, photography, and emails to past guests. You keep all of those. Commission buys the same booking again next year.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0028",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0027",
+      "text": "Your Two Kinds of Guest Need Different Plans",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002b",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0029",
+      "text": "International guests",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002a",
+      "text": " tend to research a safari for a long time before they commit. That gives a lodge with useful content and a working booking page many chances to win the booking direct.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002e",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002c",
+      "text": "Local guests",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002d",
+      "text": " often decide later and drive. A midweek offer sent to past guests, or shown to people in the nearest big city, can fill those dates without a platform.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002f",
+      "text": "Seasonality makes the OTAs tempting in the green season. Use them for those gaps, and keep your peak dates for your own channels first.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002h",
+      "text": "LekkeSlaap and other local platforms belong in the same sum. They charge commission too, so count them in your OTA share and not as direct bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002k",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002j",
+      "text": "Proof That It Can Be Done",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002p",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002m",
+      "href": "/case-studies/boutique-safari-lodge"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002l",
+      "text": "One boutique safari lodge we work with started with 90% of its bookings coming through OTAs. It now takes more than 80% direct. The full story is in our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002n",
+      "text": "case study",
+      "marks": [
+       "m002m"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002o",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002r",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002q",
+      "text": "Seven Ways to Reduce OTA Commissions Without Losing Visibility",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002t",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": "1. Give Guests a Reason to Book Direct",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002u",
+      "text": "Offer something the platform cannot: an airport transfer, a room upgrade, late checkout, a sundowner on arrival or kinder cancellation terms. Where your contracts allow it, offer a lower rate too. Show it beside the rate on your website, not on a separate page.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002x",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002w",
+      "text": "2. Make Your Own Booking Page Worth Using",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0032",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002z",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002y",
+      "text": "Guests who find you on an OTA will check your website. If it is slow or hides its rates, they go back. You need live rates, a short checkout and a page that works on a phone. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0030",
+      "text": "booking engine setup guide",
+      "marks": [
+       "m002z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0031",
+      "text": " covers what to look for.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0034",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0033",
+      "text": "3. Win Your Own Brand Searches",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0039",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0036",
+      "href": "/services/google-ads"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0035",
+      "text": "Search your property's name now. If an OTA advert sits above your website, you may be paying commission on guests who were already looking for you. A small Google Ads campaign on your own name protects those bookings. It is the first thing our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0037",
+      "text": "Google Ads service",
+      "marks": [
+       "m0036"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": " sets up.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": "4. Build and Use Your Guest Database",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003g",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003d",
+      "href": "/blog/email-marketing-hotels-loyalty-repeat-bookings"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": "Ask for an email address at enquiry, booking and check-in, including from OTA guests where the platform's rules allow it. Get consent for marketing, then invite guests back with ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "an email campaign",
+      "marks": [
+       "m003d"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003f",
+      "text": ". A returning guest who books direct costs you no commission at all.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003i",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003h",
+      "text": "5. Use the Free Channels",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003t",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003k",
+      "href": "https://support.google.com/hotelprices/answer/10472394?hl=en"
+     },
+     {
+      "_type": "link",
+      "_key": "m003n",
+      "href": "https://support.google.com/hotelprices/announcements/9652284"
+     },
+     {
+      "_type": "link",
+      "_key": "m003q",
+      "href": "/blog/apple-maps-for-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003j",
+      "text": "Google's ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003l",
+      "text": "free booking links",
+      "marks": [
+       "m003k"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003m",
+      "text": " show your direct rate on your hotel profile at no charge. Since 30 July 2025 those rates have to come ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003o",
+      "text": "through a booking engine or another connected partner",
+      "marks": [
+       "m003n"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003p",
+      "text": ", not typed in by hand. An ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003r",
+      "text": "Apple Maps listing with your own booking link",
+      "marks": [
+       "m003q"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003s",
+      "text": " does a similar job for guests on iPhones.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003v",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003u",
+      "text": "6. Follow Up With People Who Looked",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0040",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003x",
+      "href": "/services/meta-ads"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003w",
+      "text": "Many visitors leave without booking the first time. Ads on Facebook and Instagram can bring back the people who viewed your rooms before they book on an OTA instead. See how our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": "Meta Ads service",
+      "marks": [
+       "m003x"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003z",
+      "text": " handles this.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0042",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0041",
+      "text": "7. Release Fewer Rooms as Direct Bookings Grow",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0044",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0043",
+      "text": "Once your own channels fill the busy dates, release fewer rooms to OTAs for those periods. Keep the platforms for shoulder season and last-minute gaps.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0046",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0045",
+      "text": "How to Track Your Effective Commission Rate",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0048",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0047",
+      "text": "Once a month, add up everything OTAs cost you: base commission, visibility programmes, sponsored placement, payment fees and any discounts you had to fund. Divide that by the revenue those bookings brought in. The result is your effective commission rate. Compare it with the rate in your contract.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0049",
+      "text": "Put it beside your direct booking share. You want the direct share going up and the effective rate coming down. If only one moves, you know where to look.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004c",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004b",
+      "text": "What Not to Do",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004d",
+      "text": "Do not delist overnight. If you cut the OTAs before your own channels can replace them, you swap commission for empty rooms. Work in this order:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004g",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004f",
+      "text": "Fix the website and booking engine.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004i",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004h",
+      "text": "Start collecting guest details at every stay.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004k",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004j",
+      "text": "Add a direct booking benefit and show it clearly.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004m",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004l",
+      "text": "Build your own demand with search ads, content and follow-up ads.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004o",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004n",
+      "text": "Check the numbers monthly and cut OTA allotment as direct bookings grow.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004t",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004q",
+      "href": "/blog/direct-booking-strategy-lodges-boutique-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004p",
+      "text": "Expect this to take months, not weeks. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004r",
+      "text": "direct booking strategy guide",
+      "marks": [
+       "m004q"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004s",
+      "text": " sets out the full plan.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004v",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004u",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004x",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004w",
+      "text": "Can I offer lower prices on my own website than on OTAs?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0052",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004z",
+      "href": "https://digital-markets-act.ec.europa.eu/factsheet-how-dma-ensures-businesses-using-bookingcom-are-free-set-their-prices-and-bookingcom-2026-09-28_en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004y",
+      "text": "In South Africa, yes, as far as Booking.com is concerned: it agreed in 2024 to remove its parity clauses here. In the European Economic Area it ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0050",
+      "text": "removed them in July 2024",
+      "marks": [
+       "m004z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0051",
+      "text": ". Other platforms and countries may differ, so check each contract. Where parity still applies, match the rate and win on extras.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0054",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0053",
+      "text": "Should my lodge leave OTAs completely?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0056",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0055",
+      "text": "No. They are useful for new markets and quiet periods. The aim is to stop depending on them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0058",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0057",
+      "text": "Which commission costs can I negotiate?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0059",
+      "text": "You can usually decline visibility boosters and preferred programmes, and larger properties can sometimes negotiate the base rate. Check which paid programmes actually bring extra bookings, and drop the ones that do not pay for themselves.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005c",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005b",
+      "text": "How much of my booking mix should stay with OTAs?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005d",
+      "text": "There is no single right figure. A sensible first target is to have at least half your bookings come direct, then use OTAs for the dates and markets you cannot fill yourself.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005g",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005f",
+      "text": "Is OTA dependency still a problem if I am full?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005h",
+      "text": "Yes. You are paying commission on almost every room, and a ranking or policy change could slow bookings when you have no direct channel to fall back on.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005k",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005j",
+      "text": "Work Out Your Own Number First",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005s",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m005m",
+      "href": "/tools/ota-commission-calculator"
+     },
+     {
+      "_type": "link",
+      "_key": "m005p",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005l",
+      "text": "Put your rooms, rate and occupancy into the ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m005n",
+      "text": "OTA commission calculator",
+      "marks": [
+       "m005m"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005o",
+      "text": " and see what a year costs you. Then ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m005q",
+      "text": "book a discovery call",
+      "marks": [
+       "m005p"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005r",
+      "text": " and we will show you which of the seven changes would move it fastest at your property.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ "meta-ads-campaign-types-hotels": {
+  "title": "Meta Ads for Hotels: Every Campaign Objective, and the Creative That Works for Each",
+  "excerpt": "Meta gives you six campaign objectives, and each one looks for something different with your money. This guide explains what each does, the formats and words that suit it, and how to use Meta ads to fill off-peak rooms, from audiences and timing to measuring the result.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "For most hotels the right Meta objective is Sales, aimed first at past guests and people who have visited your website. Awareness, Traffic and Engagement support it. Leads suits properties that take bookings by message.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0003",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "The objective matters because it tells Meta what to look for. Choose Engagement and it finds people who like posts. Choose Sales and it finds people likely to book. The same advert can do very different things.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0005",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "This guide covers each objective and the creative that suits it, then shows how to use them to fill quiet months.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0007",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0006",
+      "text": "The Six Objectives at a Glance",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m0008",
+    "headers": [
+     "Objective",
+     "What Meta looks for",
+     "Use it for"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m0009",
+      "cells": [
+       "Awareness",
+       "People likely to remember your ad",
+       "Launches and new markets"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000a",
+      "cells": [
+       "Traffic",
+       "People likely to visit your page",
+       "Building an audience to follow up"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000b",
+      "cells": [
+       "Engagement",
+       "People likely to react, watch or message",
+       "Social proof and video audiences"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000c",
+      "cells": [
+       "Leads",
+       "People likely to send an enquiry",
+       "Properties that book by form, DM or WhatsApp"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000d",
+      "cells": [
+       "Sales",
+       "People likely to complete a booking",
+       "The core of the account"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000e",
+      "cells": [
+       "App promotion",
+       "People likely to install an app",
+       "Only if you have a booking app"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000f",
+      "text": "A campaign has three levels. The campaign sets the objective. The ad set holds the audience, dates and budget. The ad holds the picture and the words.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000i",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000h",
+      "text": "Awareness: Being Remembered in the Right Place",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000n",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000k",
+      "href": "/blog/festive-season-hotel-marketing-playbook"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000j",
+      "text": "Use it in short bursts: a renovation, a new feeder city, or ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000l",
+      "text": "the September festive push",
+      "marks": [
+       "m000k"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000m",
+      "text": ". It is measured in reach and recall, not clicks.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000q",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000o",
+      "text": "Format:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000p",
+      "text": " short vertical video, about six to fifteen seconds, with one strong moment: the leopard crossing the road, the storm over the deck. If you only have photos, use one great one and not a collage.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000t",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000r",
+      "text": "Words:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000s",
+      "text": " one line about the place, such as \"Ten suites. One river. No neighbours.\" No offer and no long paragraph.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000v",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000u",
+      "text": "Traffic: Building an Audience to Follow Up",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000w",
+      "text": "Traffic sends people to your site. Choose landing page views, not link clicks, so you count people who actually arrive. Judge it by how many useful visitors it adds to your follow-up audience, not by bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0010",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000y",
+      "text": "Format:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000z",
+      "text": " a carousel that walks through rooms, experiences or a sample itinerary, with one clean image a card.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0013",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0011",
+      "text": "Words:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0012",
+      "text": " a specific promise. \"See the five suites and this season's rates\" does more than \"Discover paradise\".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0015",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0014",
+      "text": "Engagement: Useful in Two Cases",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0017",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": "On its own, this buys likes. It earns its place in two ways: building comments and shares on a post you will later run as an ad, and building an audience of people who watched your video.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001a",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "Format:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0019",
+      "text": " real moments. Guest clips used with permission, staff at work, behind the scenes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001d",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001b",
+      "text": "Words:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001c",
+      "text": " a question people want to answer. Sound like a person, not a brand.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001f",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001e",
+      "text": "Leads: For Properties That Book by Conversation",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001h",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001g",
+      "text": "There are two routes. Instant forms open with details already filled in, so they bring more enquiries but often less serious ones. Message ads open a chat in WhatsApp, Messenger or Instagram, which suits lodges that close bookings by talking to people. Either way, reply quickly. A slow answer wastes the money that brought the enquiry.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001k",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001i",
+      "text": "Format:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001j",
+      "text": " one image or clip of exactly what they are asking about: the family unit, the honeymoon suite, the festive table.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001n",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001l",
+      "text": "Words:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001m",
+      "text": " ask for what you need. \"Message us your dates and group size for December availability.\"",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001p",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001o",
+      "text": "Sales: The Core of the Account",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001r",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001q",
+      "text": "Meta looks for people who will complete a booking, using your pixel and Conversions API. Both need to fire on the booking confirmation page, so check that before you spend.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001u",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001s",
+      "text": "Format:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001t",
+      "text": " carousels of rooms with rates, collection ads, and short video with the dates and offer on screen early. Add one ad built on a real guest review.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001x",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001v",
+      "text": "Words:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001w",
+      "text": " the offer, the dates, the extra, then proof. \"Third night free for December midweek stays. Includes sunset game drive.\" Follow it with your real review score.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0020",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "Button:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001z",
+      "text": " Book Now, going to the page for that offer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0022",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0021",
+      "text": "What Meta Now Decides for You",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0028",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0025",
+      "href": "https://developers.facebook.com/docs/marketing-api/audiences/reference/targeting-expansion/advantage-audience/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0023",
+      "text": "Audience.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0024",
+      "text": " New campaigns default to Advantage+ audience. Meta treats your custom audiences, lookalikes and interests as suggestions and can go beyond them. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0026",
+      "text": "Location, minimum age, language and excluded audiences stay fixed",
+      "marks": [
+       "m0025"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0027",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002e",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002b",
+      "href": "https://www.relevantaudience.com/meta/advantage-plus-placements-meta/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0029",
+      "text": "Placement.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002a",
+      "text": " Meta is ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002c",
+      "text": "removing placement choice from ad sets",
+      "marks": [
+       "m002b"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002d",
+      "text": ", including for Sales and Leads. You can still block placements for the whole ad account. Supply a vertical 9:16 version and a square or 4:5 version of every ad.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002h",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002f",
+      "text": "Budget and creative.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002g",
+      "text": " Advantage+ is a setup, not an objective, and it is where Sales campaigns now start. For a small property, fix your locations, give Meta your own audiences as a starting point and cap the budget. Hand over more only when tracking works and bookings come in steadily.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002j",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002i",
+      "text": "The Creative Cheat Sheet",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m002k",
+    "headers": [
+     "Objective",
+     "Best formats",
+     "Picture",
+     "Words",
+     "Button"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m002l",
+      "cells": [
+       "Awareness",
+       "Short vertical video",
+       "One striking moment",
+       "One line, no offer",
+       "Learn More or none"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002m",
+      "cells": [
+       "Traffic",
+       "Carousel, short video",
+       "One clean image a card",
+       "A specific promise",
+       "Learn More"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002n",
+      "cells": [
+       "Engagement",
+       "Guest video",
+       "Real, not polished",
+       "A question",
+       "None"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002o",
+      "cells": [
+       "Leads",
+       "Single image or clip",
+       "The exact thing on offer",
+       "Dates, group size, next step",
+       "Send Message"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002p",
+      "cells": [
+       "Sales",
+       "Carousel, collection, short video",
+       "Rooms, rates, offer shown early",
+       "Offer, dates, extra, proof",
+       "Book Now"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002r",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002q",
+      "text": "How to Use Meta Ads to Fill Off-Peak Rooms",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002w",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002t",
+      "href": "/blog/google-ads-campaign-types-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": "Google Ads reaches people who are already searching. In your quiet season, fewer people are. Meta puts your property in front of people who had not planned a trip, for the dates you choose. That makes it the better tool for a gap in the calendar. For the search side, see our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002u",
+      "text": "guide to Google Ads campaign types",
+      "marks": [
+       "m002t"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002v",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002y",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002x",
+      "text": "Four Audiences to Build First",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0034",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0031",
+      "href": "/blog/email-marketing-hotels-loyalty-repeat-bookings"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002z",
+      "text": "Past guests.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0030",
+      "text": " Upload your guest list, with their consent, and offer a reason to return: a green season rate, an anniversary, a midweek escape. This is where ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0032",
+      "text": "a well-kept guest email list",
+      "marks": [
+       "m0031"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0033",
+      "text": " pays off twice.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0037",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0035",
+      "text": "Website visitors who did not book.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0036",
+      "text": " They have already looked at your rooms. Show them the off-peak offer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003a",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": "The drive market.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0039",
+      "text": " People within a few hours can decide late. For many South African lodges that means Johannesburg, Pretoria, Cape Town or Durban. Location is one of the few limits Meta keeps to, so this is the audience you can define most exactly.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003g",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003d",
+      "href": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003b",
+      "text": "Lookalikes of your best guests.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": " Meta finds people similar to a list you give it. The list needs ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "at least 100 people",
+      "marks": [
+       "m003d"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003f",
+      "text": ". Leave this until the first three have shown the offer works.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003h",
+      "text": "Keep past guests and website visitors in their own ad set, so you can see what those bookings cost.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003k",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003j",
+      "text": "Sell the Season, Do Not Apologise for It",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003l",
+      "text": "Rain, mist and empty decks are a different product: privacy, quiet, fires and slow mornings, sightings without the crowds. Show the season as it is, not peak season photos.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003n",
+      "text": "Add value before you cut the rate. A third night, a spa treatment or a game drive keeps your price intact. Repeated discounts teach guests to wait. This matters most for luxury lodges, where the ad should sell privacy and space, never a slashed price.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003p",
+      "text": "Name the dates. An ad for the exact gap you need to fill is stronger than one that runs all year.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003s",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003r",
+      "text": "Structure and Timing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003t",
+      "text": "Use two layers:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003x",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003v",
+      "text": "Awareness layer:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003w",
+      "text": " video to the drive market and lookalikes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0040",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": "Booking layer:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003z",
+      "text": " a Sales campaign to people who watched, visited or stayed before, with the offer and a direct way to book.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0042",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0041",
+      "text": "Start six to eight weeks before the dates you want to fill. That gives the first layer time to build an audience for the second. If the rooms are empty this week, go straight to past guests and the drive market.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0044",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0043",
+      "text": "Send the Click to the Offer",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0049",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0046",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0045",
+      "text": "Send people to a page with that offer, those dates and live availability, with the promo code already applied if your ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0047",
+      "text": "booking engine",
+      "marks": [
+       "m0046"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0048",
+      "text": " allows it. A homepage makes them start again.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004b",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004a",
+      "text": "What Should You Spend, and How Do You Measure It?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004c",
+      "text": "Start with what a booking may cost you. If your average off-peak booking is worth $400 and an OTA would take 18%, that is $72. An ad campaign that brings direct bookings for less than $72 each is beating the OTA. Set a budget you can keep up for the whole campaign, and start with past guests and website visitors.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004i",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004f",
+      "href": "https://ppc.land/learning-phase/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004e",
+      "text": "Expect results to jump around early on. Meta says an ad set needs ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004g",
+      "text": "about 50 results in a week",
+      "marks": [
+       "m004f"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004h",
+      "text": " to finish its learning phase, and many small properties will not reach that on bookings alone. Avoid constant changes, keep the number of ad sets low, and judge the campaign over its full run.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004j",
+      "text": "Then look at three numbers:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004n",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004l",
+      "text": "Cost per direct booking",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004m",
+      "text": ", against your average OTA commission.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004q",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004o",
+      "text": "Occupancy on the dates you targeted",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004p",
+      "text": ", against the same dates last year.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004t",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004r",
+      "text": "Bookings from returning guests",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004s",
+      "text": ", which tells you whether your guest list is working.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004y",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004v",
+      "href": "/blog/measure-hotel-marketing-roi"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004u",
+      "text": "If bookings cost less than commission and the gaps are closing, spend more. If not, change the offer before you change the audience. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004w",
+      "text": "ROI guide",
+      "marks": [
+       "m004v"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004x",
+      "text": " covers the tracking behind this.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0050",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004z",
+      "text": "Common Mistakes With Hotel Meta Ads",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0053",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0051",
+      "text": "Discounting first.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0052",
+      "text": " Add value before you cut the rate.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0056",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0054",
+      "text": "One advert to everyone.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0055",
+      "text": " Match the offer, the audience and the dates.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0059",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0057",
+      "text": "Boosting posts and calling it a campaign.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0058",
+      "text": " Build it in Ads Manager, where you can choose the Sales objective and track bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005c",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005a",
+      "text": "Switching off after a quiet first week.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005b",
+      "text": " Decide the review date before you start.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005f",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005d",
+      "text": "Starting from nothing every year.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005e",
+      "text": " Keep the audiences and results from each season for the next one.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005h",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005g",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005j",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005i",
+      "text": "Which Meta campaign objective is best for a small hotel?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005l",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005k",
+      "text": "Sales. Start with one campaign to past guests and recent website visitors, a carousel of rooms and one clear offer. Set your locations tightly and watch the cost per booking.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005n",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005m",
+      "text": "What ad format works best for hotels on Meta?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005p",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005o",
+      "text": "It depends on the objective. Short vertical video suits awareness. Carousels suit Traffic and Sales, because guests can look through rooms and rates.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005r",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005q",
+      "text": "How many different ads should each campaign have?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005t",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005s",
+      "text": "Enough that Meta can compare real alternatives: a room carousel, a short video and a guest review, for example. Small changes to the same picture do not count. Replace an ad when its cost per booking starts to climb.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005v",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005u",
+      "text": "How far ahead should off-peak campaigns start?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005w",
+      "text": "Six to eight weeks before the dates you need to fill.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005z",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005y",
+      "text": "Do Meta ads cheapen a luxury lodge?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0061",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0060",
+      "text": "Not if the ad matches the property. Sell privacy, space and extras, and leave the headline rate alone.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0063",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0062",
+      "text": "Pick One Gap in Your Calendar",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006b",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0065",
+      "href": "/services/meta-ads"
+     },
+     {
+      "_type": "link",
+      "_key": "m0068",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0064",
+      "text": "Choose the quiet weeks that hurt most, build one offer for them, and show it to past guests first. If you would like it done for you, our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0066",
+      "text": "Meta Ads service",
+      "marks": [
+       "m0065"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0067",
+      "text": " is built for hospitality businesses. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0069",
+      "text": "Book a discovery call",
+      "marks": [
+       "m0068"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m006a",
+      "text": " and bring your occupancy calendar.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+}
