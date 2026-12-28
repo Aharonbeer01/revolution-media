@@ -1,15 +1,8 @@
-import { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { EmailLink } from "@/components/ui/EmailOff";
+import { PAGE_SEO, pageMeta } from "@/lib/page-seo";
 
-export const metadata: Metadata = {
-  title: "Terms of Service",
-  description:
-    "Terms of Service for Revolution Media Agency. Read our terms and conditions for using our website and services.",
-  alternates: {
-    canonical: "/terms",
-  },
-};
+export const metadata = pageMeta("/terms");
 
 export default function TermsPage() {
   return (
@@ -17,7 +10,7 @@ export default function TermsPage() {
       <Container className="max-w-3xl">
         <h1 className="text-4xl font-bold text-midnight">Terms of Service</h1>
         <p className="mt-2 text-sm text-midnight/50">
-          Last updated: {new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
+          Last updated: {new Date(PAGE_SEO["/terms"].updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
         </p>
 
         <div className="mt-10 space-y-8 text-midnight/80 leading-relaxed">

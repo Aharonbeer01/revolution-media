@@ -1,15 +1,8 @@
-import { Metadata } from "next";
 import { Container } from "@/components/ui/Container";
 import { EmailLink, EmailText } from "@/components/ui/EmailOff";
+import { PAGE_SEO, pageMeta } from "@/lib/page-seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description:
-    "Privacy Policy for Revolution Media Agency. Learn how we collect, use, and protect your personal information.",
-  alternates: {
-    canonical: "/privacy-policy",
-  },
-};
+export const metadata = pageMeta("/privacy-policy");
 
 export default function PrivacyPolicyPage() {
   return (
@@ -17,7 +10,7 @@ export default function PrivacyPolicyPage() {
       <Container className="max-w-3xl">
         <h1 className="text-4xl font-bold text-midnight">Privacy Policy</h1>
         <p className="mt-2 text-sm text-midnight/50">
-          Last updated: {new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
+          Last updated: {new Date(PAGE_SEO["/privacy-policy"].updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
         </p>
 
         <div className="mt-10 space-y-8 text-midnight/80 leading-relaxed">

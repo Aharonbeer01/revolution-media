@@ -7,6 +7,8 @@ import { View } from "@/v2/View";
 import { breadcrumbs, faqSchema, JsonLd } from "@/v2/meta";
 import { getPosts, article, postHtml, listItems, toRmaPost } from "@/v2/blog";
 import { SITE_URL } from "@/lib/constants";
+import { AUTHOR, personSchema } from "@/lib/business";
+import { postSeo } from "@/lib/page-seo";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -28,25 +30,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = await getPost(slug);
   if (!post) return { title: "Page not found", robots: { index: false } };
   const url = `${SITE_URL}/blog/${slug}`;
+  const seo = postSeo(post);
   const ogImage = post.coverImage?.asset ? urlFor(post.coverImage).width(1200).height(630).auto("format").url() : undefined;
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: { absolute: seo.title },
+    description: seo.description,
+    authors: [{ name: AUTHOR.name, url: `${SITE_URL}${AUTHOR.path}` }],
     alternates: { canonical: url },
     openGraph: {
       title: post.title,
-      description: post.excerpt,
+      description: seo.description,
       url,
       type: "article",
       publishedTime: post.publishedAt,
       ...(post.updatedAt && { modifiedTime: post.updatedAt }),
-      authors: [post.author],
+      authors: [`${SITE_URL}${AUTHOR.path}`],
       ...(ogImage && { images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }] }),
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
-      description: post.excerpt,
+      description: seo.description,
       ...(ogImage && { images: [ogImage] }),
     },
   };
@@ -64,8 +68,8 @@ export default async function BlogPostPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
-    description: post.excerpt,
-    author: { "@type": "Organization", name: post.author },
+    description: postSeo(post).description,
+    author: personSchema,
     publisher: { "@type": "Organization", name: "Revolution Media Agency", url: SITE_URL },
     datePublished: post.publishedAt,
     dateModified: post.updatedAt || post.publishedAt,

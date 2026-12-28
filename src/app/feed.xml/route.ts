@@ -1,6 +1,7 @@
 import { sanityClient } from "@/sanity/client";
 import { FEED_POSTS_QUERY } from "@/sanity/queries";
 import { SITE_URL } from "@/lib/constants";
+import { AUTHOR } from "@/lib/business";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -41,7 +42,7 @@ export async function GET() {
       <guid isPermaLink="true">${url}</guid>
       <pubDate>${pubDate}</pubDate>
       ${p.category ? `<category>${escapeXml(p.category)}</category>` : ""}
-      ${p.author ? `<dc:creator>${escapeXml(p.author)}</dc:creator>` : ""}
+      <dc:creator>${escapeXml(AUTHOR.name)}</dc:creator>
       <description>${escapeXml(p.excerpt || "")}</description>
     </item>`;
     })

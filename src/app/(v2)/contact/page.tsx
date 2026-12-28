@@ -1,13 +1,8 @@
-import type { Metadata } from "next";
 import { View } from "@/v2/View";
 import { page, faqSchema, breadcrumbs, JsonLd } from "@/v2/meta";
+import { pageMeta } from "@/lib/page-seo";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Book a free 30-minute discovery call with Revolution Media to discuss your property's marketing goals and how we can help drive more direct bookings.",
-  alternates: { canonical: "/contact" },
-};
+export const metadata = pageMeta("/contact");
 
 export default function ContactPage() {
   const p = page("contact");

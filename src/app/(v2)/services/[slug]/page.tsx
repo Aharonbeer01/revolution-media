@@ -5,6 +5,8 @@ import { View } from "@/v2/View";
 import { page, hasPage, describe, faqSchema, breadcrumbs, JsonLd } from "@/v2/meta";
 import routes from "@/v2/routes.json";
 import { SITE_URL } from "@/lib/constants";
+import { AREA_SERVED } from "@/lib/business";
+import { pageMeta } from "@/lib/page-seo";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -34,8 +36,7 @@ function info(slug: string) {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   if (!hasPage(slug)) return { title: "Service Not Found" };
-  const { title, description } = info(slug);
-  return { title, description, alternates: { canonical: `/services/${slug}` } };
+  return pageMeta(`/services/${slug}`);
 }
 
 export default async function ServicePage({ params }: PageProps) {
@@ -49,7 +50,7 @@ export default async function ServicePage({ params }: PageProps) {
     description,
     serviceType: p.name || title,
     url: `${SITE_URL}/services/${slug}`,
-    areaServed: "Worldwide",
+    areaServed: AREA_SERVED,
     audience: { "@type": "BusinessAudience", audienceType: "Hotels, lodges and hospitality businesses" },
     provider: { "@type": "Organization", name: "Revolution Media Agency", url: SITE_URL },
   };

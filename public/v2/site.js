@@ -650,15 +650,16 @@
     $("blogCount").textContent = list.length === DATA.posts.length ? list.length + " articles" : list.length + " of " + DATA.posts.length + " articles";
     var f = !q && list.length ? list[0] : null;
     $("blogFeat").innerHTML = f ? "<a class='feat' href='#" + f.slug + "'><span class='meta'>" + f.date + " &middot; " + f.cat + "</span><span class='t'>" + f.title + "</span><span class='d'>" + f.excerpt + "</span><span class='go'>Read the article</span></a>" : "";
-    var rest = f ? list.slice(1) : list, cap = q || blogAll ? rest.length : 8, shown = rest.slice(0, cap);
-    $("blogList").innerHTML = shown.map(postRow).join("") || (list.length ? "" : "<li class='none'>No articles match that search. Try a shorter word, or pick another category.</li>");
-    var left = rest.length - shown.length;
+    var rest = f ? list.slice(1) : list, cap = q || blogAll ? rest.length : 8;
+    /* every article stays in the page, the later ones hidden, so search engines find each link */
+    $("blogList").innerHTML = rest.map(function (x, i) { var r = postRow(x); return i < cap ? r : r.replace("<li>", "<li hidden>"); }).join("") || (list.length ? "" : "<li class='none'>No articles match that search. Try a shorter word, or pick another category.</li>");
+    var left = Math.max(0, rest.length - cap);
     $("blogMoreWrap").hidden = left <= 0;
     $("blogMore").textContent = "Show " + left + " more " + (left === 1 ? "article" : "articles");
   }
   var blogAll = false;
   $("blogMore").addEventListener("click", function () {
-    var n = $("blogList").children.length; blogAll = true; renderBlog();
+    var n = $("blogList").querySelectorAll("li:not([hidden])").length; blogAll = true; renderBlog();
     var nx = $("blogList").children[n]; if (nx) { var a = nx.querySelector("a"); if (a) a.focus({ preventScroll: true }); }
   });
   $("blogCats").addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; blogCat = b.dataset.c; blogAll = false; renderBlog(); });
@@ -900,19 +901,19 @@
     var els = root.querySelectorAll("section .head, .rows li, .who, .panel, .cases, .ap-panel, .plist li, .pcards li, .feat, .refer, .acc li, .incl li, .rel a, .sx, .gal, .season, .two-pt, .seq li, .nextp, .steps li, .fits, .pks, .cmp-wrap, .track, .ins, .build, .story, .case-block, .bigstats, .resv, .cs-sec, .flow li, .oc-in, .oc-out, .oc-explain");
     for (var q = 0; q < els.length; q++) { if (els[q].getBoundingClientRect().top > window.innerHeight) { els[q].classList.add("rv"); rv.observe(els[q]); } }
   }
-  var VIEWS = ["home", "services", "packages", "case-studies", "about", "contact", "blog", "blog-category", "ota-calculator", "sample-report"], current = "";
+  var VIEWS = ["home", "services", "packages", "case-studies", "about", "contact", "blog", "blog-category", "ota-calculator", "sample-report", "author"], current = "";
   function doRoute() {
     var h = PAGE.key || PAGE.view || "home", view = SV[h] ? "service" : PO[h] ? "post" : CPS[h] ? "case" : h;
     if (view === h && VIEWS.indexOf(h) < 0) { h = "home"; view = "home"; }
     if (h === current) return; current = h; document.documentElement.setAttribute("data-view", view);
-    var navFor = view === "service" ? "services" : (view === "post" || view === "blog-category") ? "blog" : view === "case" ? "case-studies" : h;
+    var navFor = view === "service" ? "services" : (view === "post" || view === "blog-category") ? "blog" : view === "case" ? "case-studies" : view === "author" ? "about" : h;
     if (view === "service") renderService(h); if (view === "post") renderPost(h); if (view === "blog") renderBlog(); if (view === "case") renderCase(h); if (view === "ota-calculator") ocSync();
     var vs = document.querySelectorAll(".view"), links = top.querySelectorAll("nav a"), k;
     for (k = 0; k < vs.length; k++) vs[k].hidden = vs[k].dataset.view !== view;
     var bk = $("book"); bk.hidden = view === "contact"; bk.classList.toggle("compact", view !== "home"); bk.classList.remove("open");
     var rsv = document.querySelector(".resv"); if (view === "contact") $("contactSlot").appendChild(rsv); else if (rsv.parentNode !== RESV_HOME) RESV_HOME.appendChild(rsv);
     var ml = document.querySelectorAll(".menu-list a"); for (k = 0; k < ml.length; k++) ml[k].setAttribute("aria-current", ml[k].getAttribute("href") === pathFor(navFor) ? "true" : "false");
-    var NX = { home: ["services", "Services"], services: ["packages", "Packages"], packages: ["case-studies", "Case Studies"], "case-studies": ["about", "About"], about: ["blog", "Blog"], blog: ["contact", "Contact"], "blog-category": ["blog", "All articles"], contact: ["home", "Home"], "sample-report": ["contact", "Contact"] }, nx, nk = "Next page";
+    var NX = { home: ["services", "Services"], services: ["packages", "Packages"], packages: ["case-studies", "Case Studies"], "case-studies": ["about", "About"], about: ["blog", "Blog"], blog: ["contact", "Contact"], "blog-category": ["blog", "All articles"], author: ["blog", "All articles"], contact: ["home", "Home"], "sample-report": ["contact", "Contact"] }, nx, nk = "Next page";
     if (view === "service") { var si = DATA.services.indexOf(SV[h]), sn = DATA.services[(si + 1) % DATA.services.length]; nx = [sn.slug, sn.name]; nk = "Next service"; }
     else if (view === "post") { nx = ["blog", "All articles"]; nk = "Keep reading"; }
     else if (view === "case") { var ci = CP.indexOf(CPS[h]), cn = CP[(ci + 1) % CP.length]; nx = [cn.slug, cn.place]; nk = "Next case study"; }

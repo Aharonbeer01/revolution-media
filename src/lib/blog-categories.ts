@@ -21,7 +21,7 @@ export const blogCategories: BlogCategory[] = [
     intro:
       "Every article in this section serves one goal: shifting your booking mix away from 15 to 25% OTA commissions and toward direct reservations you own, then squeezing more revenue from each one. Start with our complete direct booking strategy for lodges and boutique hotels, then work through the OTA economics, the commission maths, and the tactics that lift yield.",
     metaDescription:
-      "Guides on direct booking strategy, OTA leakage, booking engine conversion, and hotel yield, from Revolution Media.",
+      "Learn how to win more direct bookings and pay less OTA commission, with guides on strategy, booking engines and the real cost of every OTA reservation.",
     pillarSlug: "direct-booking-strategy-lodges-boutique-hotels",
     pillarPhrase: "complete direct booking strategy for lodges and boutique hotels",
   },
@@ -31,7 +31,7 @@ export const blogCategories: BlogCategory[] = [
     intro:
       "Google, Meta, TikTok, and local search put your property in front of travellers at the exact moment they are choosing, provided the right campaigns are funded in the right order. Start with our complete Google Ads guide for hotels, then use the campaign type comparisons and search-visibility guides to build accounts that report in bookings, not clicks.",
     metaDescription:
-      "Google Ads, Meta Ads, TikTok Ads, and local SEO guides for hotels: campaigns and search visibility that convert, from Revolution Media.",
+      "Get more from your hotel's ad budget, with practical guides to Google Ads, Meta ads and local search that explain what to fund, test and leave alone.",
     pillarSlug: "google-ads-for-hotels-guide-2026",
     pillarPhrase: "complete Google Ads guide for hotels",
   },
@@ -41,7 +41,7 @@ export const blogCategories: BlogCategory[] = [
     intro:
       "Content that earns likes is easy. Content that fills rooms is a system, and these guides cover it end to end: video strategy, storytelling, where to publish, how travellers discover you, and how to make every piece bookable. Start with hotel content creation that drives bookings.",
     metaDescription:
-      "Video strategy, storytelling, Instagram, and TikTok content: guides for social content that books rooms, from Revolution Media.",
+      "Plan hotel content that leads to bookings, with guides on social media strategy, Instagram, TikTok, website content and filming on the phone you own.",
     pillarSlug: "hotel-content-creation-drives-bookings",
     pillarPhrase: "hotel content creation that drives bookings",
   },
@@ -51,7 +51,7 @@ export const blogCategories: BlogCategory[] = [
     intro:
       "Your booking engine, PMS, channel manager, and tracking stack decide whether your marketing can convert at all. These guides review the software and cover the integrations behind direct bookings, starting with how to set up a booking engine that drives more direct reservations.",
     metaDescription:
-      "Software reviews, channel managers, PMS, and tech stack integrations: the hospitality technology guides behind direct bookings, from Revolution Media.",
+      "Choose hotel technology that helps you sell rooms direct, with plain guides to booking engines, property management systems and channel managers.",
     pillarSlug: "booking-engine-setup-direct-reservations",
     pillarPhrase: "how to set up a booking engine that drives more direct reservations",
   },
@@ -61,7 +61,7 @@ export const blogCategories: BlogCategory[] = [
     intro:
       "Strategy decides where your marketing money goes, and measurement proves whether it worked. These guides cover the thinking layer: answer engine optimisation, seasonal planning, ROI, and the analytics that keep every channel and every agency honest. Start with how to measure hotel marketing ROI.",
     metaDescription:
-      "AEO, marketing ROI, GA4, and seasonal planning: strategy and measurement guides for hotels, from Revolution Media.",
+      "Decide where your hotel's marketing money should go and check whether it worked, with guides on ROI, audits, AI search, seasonal planning and tracking.",
     pillarSlug: "measure-hotel-marketing-roi",
     pillarPhrase: "how to measure hotel marketing ROI",
   },

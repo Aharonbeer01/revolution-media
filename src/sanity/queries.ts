@@ -19,6 +19,8 @@ export const POST_BY_SLUG_QUERY = groq`
     title,
     "slug": slug.current,
     excerpt,
+    seoTitle,
+    metaDescription,
     body,
     coverImage,
     category,
@@ -62,8 +64,7 @@ export const SITEMAP_POSTS_QUERY = groq`
   *[_type == "post" && publishedAt <= now()] {
     "slug": slug.current,
     publishedAt,
-    updatedAt,
-    _updatedAt
+    updatedAt
   }
 `;
 

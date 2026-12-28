@@ -2,14 +2,12 @@ import type { Metadata } from "next";
 import { View } from "@/v2/View";
 import { page, breadcrumbs, JsonLd } from "@/v2/meta";
 import { SITE_URL } from "@/lib/constants";
+import { pageMeta } from "@/lib/page-seo";
 
 const PAGE_PATH = "/tools/ota-commission-calculator";
 
 export const metadata: Metadata = {
-  title: "Free Hotel OTA Commission Calculator",
-  description:
-    "Calculate how much your hotel or lodge pays Booking.com, Expedia, Agoda and other OTAs in commission every year, by platform mix and payout delay. A free tool for hospitality operators.",
-  alternates: { canonical: PAGE_PATH },
+  ...pageMeta(PAGE_PATH),
   openGraph: {
     title: "Free Hotel OTA Commission Calculator | Revolution Media",
     description:

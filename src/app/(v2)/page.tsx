@@ -1,8 +1,11 @@
 import home from "@/v2/fragments/home";
 import { View } from "@/v2/View";
 import { getPosts, postRow } from "@/v2/blog";
+import { pageMeta } from "@/lib/page-seo";
 
 export const revalidate = 3600;
+
+export const metadata = pageMeta("/");
 
 // The hero film: a button on the hero scene opens it (public/v2/film). Bump the
 // versions whenever those files change, so browsers fetch the new copies.

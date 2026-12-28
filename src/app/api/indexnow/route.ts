@@ -25,7 +25,7 @@ const staticPaths = [
   "/packages",
   "/tools/ota-commission-calculator",
   "/contact",
-  "/referral-program",
+  "/about/aharon-beer",
   "/privacy-policy",
   "/terms",
 ];

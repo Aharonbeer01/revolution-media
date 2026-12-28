@@ -1,17 +1,10 @@
-import type { Metadata } from "next";
 import html from "@/v2/fragments/packages";
 import packages from "@/v2/packages.json";
 import { View } from "@/v2/View";
 import { SITE_URL } from "@/lib/constants";
+import { pageMeta } from "@/lib/page-seo";
 
-export const metadata: Metadata = {
-  title: { absolute: "Packages | Revolution Media: Digital Marketing for Hospitality" },
-  description:
-    "Monthly marketing packages built for hotels, lodges and guest houses. Every package starts with booking tracking, search listings and a live Advantage Pro dashboard.",
-  alternates: {
-    canonical: "/packages",
-  },
-};
+export const metadata = pageMeta("/packages");
 
 // The packages as they appear on the page, without prices: quotes come from
 // the package builder and the discovery call.

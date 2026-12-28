@@ -3,7 +3,8 @@ import { DM_Sans } from "next/font/google";
 import { GoogleTagManagerNoScript, AhrefsAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { DeferredTags } from "@/components/analytics/DeferredTags";
 import { PreferredSourceScript } from "@/components/seo/PreferredSourceButton";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_URL, SOCIAL_LINKS } from "@/lib/constants";
+import { AREA_SERVED, AUTHOR, BUSINESS } from "@/lib/business";
 
 /*
  * Shared by both root layouts: the classic pages in app/(classic) and the
@@ -100,12 +101,25 @@ export function RootBodyTags() {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
+              "@id": `${SITE_URL}/#organization`,
               name: "Revolution Media Agency",
               description:
                 "Specialist digital marketing agency for travel and hospitality businesses. We drive direct bookings and reduce OTA dependency.",
               url: SITE_URL,
-              email: "info@revolutionmedia.agency",
-              areaServed: "Worldwide",
+              logo: `${SITE_URL}/v2/rma-icon-gold.png`,
+              email: BUSINESS.email,
+              telephone: BUSINESS.phone,
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: BUSINESS.street,
+                addressLocality: BUSINESS.city,
+                addressRegion: BUSINESS.region,
+                postalCode: BUSINESS.postalCode,
+                addressCountry: "ZA",
+              },
+              sameAs: Object.values(SOCIAL_LINKS),
+              founder: { "@type": "Person", "@id": `${SITE_URL}${AUTHOR.path}#person`, name: AUTHOR.name },
+              areaServed: AREA_SERVED,
               serviceType: [
                 "Digital Marketing",
                 "Google Ads Management",

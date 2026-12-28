@@ -62,7 +62,7 @@ export async function GET() {
     ...posts.map((p) => line(decode(p.title), p.path, decode(p.excerpt))),
     "",
     "## Optional",
-    line("Referral programme", "/referral-program"),
+    line("About Aharon Beer, the author", "/about/aharon-beer"),
     line("Privacy policy", "/privacy-policy"),
     line("Terms", "/terms"),
     line("RSS feed", "/feed.xml"),

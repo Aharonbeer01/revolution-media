@@ -26,6 +26,21 @@ export const post = defineType({
       validation: (Rule) => Rule.required().max(300),
     }),
     defineField({
+      name: "seoTitle",
+      title: "Search title",
+      type: "string",
+      description: "The title Google shows. Under 60 characters, main search term near the start. Leave empty to use the post title.",
+      validation: (Rule) => Rule.max(60).warning("Keep it under 60 characters."),
+    }),
+    defineField({
+      name: "metaDescription",
+      title: "Search description",
+      type: "text",
+      rows: 2,
+      description: "The text under the title in Google. 140 to 155 characters, starting with what the reader gets.",
+      validation: (Rule) => Rule.min(140).max(155).warning("Aim for 140 to 155 characters."),
+    }),
+    defineField({
       name: "body",
       title: "Body",
       type: "array",
@@ -182,7 +197,7 @@ export const post = defineType({
       name: "author",
       title: "Author",
       type: "string",
-      initialValue: "Revolution Media",
+      initialValue: "Aharon Beer",
       validation: (Rule) => Rule.required(),
     }),
     defineField({

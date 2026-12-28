@@ -32,5 +32,9 @@ Then `npm run build` and check the pages. Do not edit the generated files by han
 - No custom cursor ring, paper grain, live "paid since midnight" ticker or page curtain;
   pages open with a plain fade. The pinned guest journey is shorter.
 - Links point at real URLs, never `#views`.
-- WhatsApp buttons open WhatsApp; "Refer a business" goes to /referral-program.
+- WhatsApp buttons open WhatsApp; the "Refer a business" box was removed in December 2026.
+- Edited by hand since the last build, and not in the mockup: the footer business details,
+  the homepage location line, the contact address, the author view, the full article list on
+  /blog, the hero film and the calculator platforms. Put these in the mockup and build.py
+  before running build.py again, or they will be lost.
 - Forms show a preview notice and send nothing until the inbox is confirmed.

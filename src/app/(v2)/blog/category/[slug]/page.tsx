@@ -19,11 +19,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const category = getCategoryBySlug((await params).slug);
   if (!category) return {};
   const url = `${SITE_URL}/blog/category/${category.slug}`;
-  const title = `${category.name} for Hotels | Blog`;
+  const title = `${category.name} for Hotels`;
   return {
-    title,
+    title: { absolute: title },
     description: category.metaDescription,
     alternates: { canonical: url },
+    // Live for visitors and still passing links, but kept out of search: these
+    // lists compete with the posts they point at.
+    robots: { index: false, follow: true },
     openGraph: { title, description: category.metaDescription, url, type: "website" },
   };
 }

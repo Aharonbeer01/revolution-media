@@ -5,6 +5,7 @@ import { View } from "@/v2/View";
 import { page, hasPage, breadcrumbs, JsonLd } from "@/v2/meta";
 import routes from "@/v2/routes.json";
 import { SITE_URL } from "@/lib/constants";
+import { pageMeta } from "@/lib/page-seo";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -33,8 +34,7 @@ function info(slug: string) {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   if (!hasPage(`case-${slug}`)) return { title: "Case Study Not Found" };
-  const { title, description } = info(slug);
-  return { title, description, alternates: { canonical: `/case-studies/${slug}` } };
+  return pageMeta(`/case-studies/${slug}`);
 }
 
 export default async function CaseStudyPage({ params }: PageProps) {

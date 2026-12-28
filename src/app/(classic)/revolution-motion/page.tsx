@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { CTABanner } from "@/components/sections/CTABanner";
 import { Container } from "@/components/ui/Container";
@@ -6,15 +5,9 @@ import { FadeIn } from "@/components/motion/FadeIn";
 import { SlideUp } from "@/components/motion/SlideUp";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
+import { pageMeta } from "@/lib/page-seo";
 
-export const metadata: Metadata = {
-  title: "Revolution Motion | Video Production for Hospitality",
-  description:
-    "Professional video production for hotels, lodges, and hospitality properties. Cinematic content that inspires guests to book direct.",
-  alternates: {
-    canonical: "/revolution-motion",
-  },
-};
+export const metadata = pageMeta("/revolution-motion");
 
 const contentTypes = [
   {

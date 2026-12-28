@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { blogCategories } from "@/lib/blog-categories";
 import { SOCIAL_LINKS } from "@/lib/constants";
+import { BUSINESS } from "@/lib/business";
 import { PreferredSourceButton } from "@/components/seo/PreferredSourceButton";
 import { EmailLink } from "@/components/ui/EmailOff";
 
@@ -29,9 +30,6 @@ const quickLinks = [
   { label: "Packages", href: "/packages" },
   { label: "Case Studies", href: "/case-studies" },
   { label: "Blog", href: "/blog" },
-  { label: "Referral Program", href: "/referral-program" },
-  // The programme runs on the agency's client portal since October 2026.
-  { label: "Ambassador Sign In", href: "https://portal.revolutionmedia.agency/login" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -181,11 +179,25 @@ export function Footer() {
               Get in Touch
             </h3>
             <p className="text-sm text-soft-white/60">
-              <EmailLink email="info@revolutionmedia.agency" className="hover:text-gold" />
+              <EmailLink email={BUSINESS.email} className="hover:text-gold" />
             </p>
             <p className="mt-1 text-sm text-soft-white/60">
-              revolutionmedia.agency
+              Phone:{" "}
+              <a href={BUSINESS.phoneHref} className="hover:text-gold">{BUSINESS.phone}</a>
             </p>
+            <p className="mt-1 text-sm text-soft-white/60">
+              WhatsApp:{" "}
+              <a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-gold">{BUSINESS.phone}</a>
+            </p>
+            <address className="mt-4 text-sm not-italic text-soft-white/60">
+              {BUSINESS.name}
+              <br />
+              {BUSINESS.street}
+              <br />
+              {BUSINESS.city}, {BUSINESS.region} {BUSINESS.postalCode}
+              <br />
+              {BUSINESS.country}
+            </address>
             <div className="mt-6">
               <Link
                 href="/contact"

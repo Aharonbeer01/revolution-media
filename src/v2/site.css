@@ -1390,3 +1390,20 @@ a.addr { text-decoration: underline; text-decoration-thickness: 1px; text-underl
 .wa-line { margin: 12px 0 0; }
 .wa-line a { color: inherit; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .opts button:disabled { opacity: .4; cursor: not-allowed; }
+
+/* where we are: the hero line, the footer details, the byline and the author page */
+.hero-loc { font-size: 15px; line-height: 1.45; color: var(--g600); max-width: 46ch; }
+@media (min-width: 960px) {
+  .copy > .eyebrow { grid-column: 1; grid-row: 1; }
+  .copy > h1 { grid-row: 2; }
+  .copy > .hero-loc { grid-column: 2; grid-row: 1; justify-self: end; align-self: center; max-width: none; font-size: 14px; text-align: right; text-wrap: balance; }
+}
+@media (min-width: 1200px) { .copy > .hero-loc { grid-column: 1 / -1; } }
+.nap { display: grid; gap: 8px; margin-top: 20px; font-style: normal; }
+.nap b { color: var(--soft); font-weight: 600; }
+.nap a, .foot .soc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.foot .soc { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; }
+.po-by { color: var(--g600); font-size: 16px; }
+.po-by a { color: var(--black); font-weight: 600; text-underline-offset: 3px; text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
+.author-pic { width: min(100%, 320px); height: auto; aspect-ratio: 1; border-radius: 12px; margin-top: 28px; display: block; }
+.story .txt a { color: var(--black); font-weight: 600; text-underline-offset: 3px; }

@@ -8,6 +8,7 @@ import { sanityClient } from "@/sanity/client";
 import { V2_POSTS_QUERY } from "@/sanity/queries";
 import { urlFor } from "@/sanity/image";
 import { blogCategories } from "@/lib/blog-categories";
+import { AUTHOR } from "@/lib/business";
 import routes from "./routes.json";
 import data from "./blog-data.json";
 
@@ -91,8 +92,9 @@ export function blogIndexHtml(posts: RmaPost[]) {
     .join("");
   const f = posts[0];
   const rest = posts.slice(1);
-  const shown = rest.slice(0, 8);
-  const left = rest.length - shown.length;
+  // Every article is linked in the HTML; "Show more" only reveals the later ones.
+  const SHOWN = 8;
+  const left = Math.max(0, rest.length - SHOWN);
   const { tabs, body } = pathsHtml(posts);
   const catLinks = blogCategories.map((c) => `<a href="/blog/category/${c.slug}">${catLabel(c.name)}</a>`).join("");
   return `<section class="page-head"><div class="wrap">
@@ -115,7 +117,7 @@ export function blogIndexHtml(posts: RmaPost[]) {
     </div>
     <p class="bcount" id="blogCount" aria-live="polite">${posts.length} articles</p>
     <div id="blogFeat">${f ? `<a class="feat" href="${f.path}"><span class="meta">${f.date} &middot; ${f.cat}</span><span class="t">${f.title}</span><span class="d">${f.excerpt}</span><span class="go">Read the article</span></a>` : ""}</div>
-    <ul class="plist" id="blogList">${shown.map(postRow).join("")}</ul>
+    <ul class="plist" id="blogList">${rest.map((p, i) => (i < SHOWN ? postRow(p) : postRow(p).replace("<li>", "<li hidden>"))).join("")}</ul>
     <div class="more-wrap" id="blogMoreWrap"${left > 0 ? "" : " hidden"}><button class="btn btn-sec" type="button" id="blogMore">Show ${left} more ${left === 1 ? "article" : "articles"}</button></div>
     <nav class="cat-links" aria-label="Blog topics"><span class="k">Browse by topic</span>${catLinks}</nav>
   </div></section>` + nextBand("/contact", "Contact");
@@ -137,6 +139,30 @@ export function categoryHtml(cat: (typeof blogCategories)[number], posts: RmaPos
     <div class="head" style="margin-bottom:28px"><div class="eyebrow">Library</div><h2>${posts.length} ${posts.length === 1 ? "article" : "articles"}</h2></div>
     <ul class="plist">${posts.map(postRow).join("")}</ul>
     <nav class="cat-links" aria-label="Other blog topics"><span class="k">Other topics</span>${others}</nav>
+  </div></section>` + nextBand("/blog", "All articles");
+}
+
+/* ---------- the author ---------- */
+export function authorHtml(posts: RmaPost[]) {
+  const [linkedin, instagram] = AUTHOR.sameAs;
+  const photo = AUTHOR.photo ? `<img class="author-pic" src="${AUTHOR.photo}" alt="${AUTHOR.photoAlt}" width="640" height="640">` : "";
+  return `<section class="page-head"><div class="wrap">
+    <a class="crumb" href="/about">About</a>
+    <div class="eyebrow">Author</div>
+    <h1>${AUTHOR.name}</h1>
+    <p class="sub">${AUTHOR.role}</p>
+  </div></section>
+  <section class="band light"><div class="wrap story">
+    <div><h2>About Aharon</h2>${photo}</div>
+    <div class="txt">
+      <p>Aharon Beer is the founder of Revolution Media, a digital marketing agency in Johannesburg for travel and hospitality businesses.</p>
+      <p>Aharon works with lodges, boutique hotels and private islands in South Africa and internationally, helping them win more direct bookings and rely less on OTAs. You can see some of that work in our <a href="/case-studies">case studies</a>.</p>
+      <p>Connect with Aharon on <a href="${linkedin}" target="_blank" rel="me noopener">LinkedIn</a> or <a href="${instagram}" target="_blank" rel="me noopener">Instagram</a>, or <a href="/contact">book a discovery call</a>.</p>
+    </div>
+  </div></section>
+  <section class="band light"><div class="wrap">
+    <div class="head" style="margin-bottom:28px"><div class="eyebrow">Library</div><h2>Articles by Aharon</h2></div>
+    <ul class="plist">${posts.map(postRow).join("")}</ul>
   </div></section>` + nextBand("/blog", "All articles");
 }
 
@@ -280,6 +306,7 @@ export function postHtml(post: any, all: RmaPost[], built: ReturnType<typeof art
     <a class="crumb" href="/blog">All articles</a>
     <div class="eyebrow" id="poMeta"><time datetime="${esc(post.publishedAt)}">${me.date}</time> &middot; ${catHtml}</div>
     <h1 class="long" id="poTitle">${me.title}</h1>
+    <p class="po-by">By <a href="${AUTHOR.path}" rel="author">${AUTHOR.name}</a>, founder of Revolution Media</p>
   </div></section>
   <section class="band po"><div class="wrap po-grid">
     <aside class="po-side">
