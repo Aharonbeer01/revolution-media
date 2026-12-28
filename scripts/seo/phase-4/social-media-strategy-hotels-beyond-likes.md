@@ -106,7 +106,7 @@ Choose a schedule you can keep in your busiest week. Two good posts a week all y
 
 Put these at the top: enquiries, clicks to the booking engine, promo code bookings, and cost per booking from ads. Our [ROI guide](/blog/measure-hotel-marketing-roi) shows how to work them out.
 
-Put reach, likes and followers underneath. They help explain a good or bad month. You can also connect your accounts to Search Console to see [how your posts perform on Google](/blog/google-search-console-platform-properties-hotels).
+Put reach, likes and followers underneath. They help explain a good or bad month. You can also connect Instagram, TikTok, YouTube and X to Search Console (not Facebook) to see [how your posts perform on Google](/blog/google-search-console-platform-properties-hotels).
 
 ## Frequently Asked Questions
 
