@@ -108,7 +108,12 @@ export function RootBodyTags() {
               url: SITE_URL,
               logo: `${SITE_URL}/v2/rma-icon-gold.png`,
               email: BUSINESS.email,
-              telephone: BUSINESS.phone,
+              contactPoint: {
+                "@type": "ContactPoint",
+                contactType: "customer service",
+                name: "WhatsApp",
+                url: BUSINESS.whatsappHref,
+              },
               address: {
                 "@type": "PostalAddress",
                 streetAddress: BUSINESS.street,

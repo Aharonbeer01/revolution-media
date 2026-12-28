@@ -1,7 +1,7 @@
 import { SITE_URL, SOCIAL_LINKS } from "./constants";
 
 /*
- * Name, address and phone, in one place. They must match the Sandler Road
+ * Name, address and contact details, in one place. They must match the Sandler Road
  * Google Business Profile exactly, everywhere they appear: the footers, the
  * contact page and the schema. The two generated fragments
  * (src/v2/fragments/chrome-bottom.ts and contact.ts) carry their own copy.
@@ -14,8 +14,9 @@ export const BUSINESS = {
   postalCode: "2192",
   country: "South Africa",
   email: "info@revolutionmedia.agency",
-  phone: "+27 68 816 1597",
-  phoneHref: "tel:+27688161597",
+  // WhatsApp only: this number does not take ordinary phone calls, so it is
+  // never a tel: link or a schema telephone.
+  whatsapp: "+27 68 816 1597",
   whatsappHref: "https://wa.me/27688161597",
 } as const;
 
