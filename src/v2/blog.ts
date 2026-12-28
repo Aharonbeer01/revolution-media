@@ -9,6 +9,7 @@ import { V2_POSTS_QUERY } from "@/sanity/queries";
 import { urlFor } from "@/sanity/image";
 import { blogCategories } from "@/lib/blog-categories";
 import { AUTHOR } from "@/lib/business";
+import { previewMerge } from "@/lib/merge-preview";
 import routes from "./routes.json";
 import data from "./blog-data.json";
 import picks from "./guide-picks.json";
@@ -51,7 +52,7 @@ export function toRmaPost(p: any): RmaPost {
 export async function getPosts(): Promise<RmaPost[]> {
   try {
     const raw: any[] = await sanityClient.fetch(V2_POSTS_QUERY);
-    return raw.map(toRmaPost);
+    return raw.map(previewMerge).map(toRmaPost);
   } catch {
     return [];
   }

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { sanityClient } from "@/sanity/client";
 import { POST_BY_SLUG_QUERY, ALL_POST_SLUGS_QUERY } from "@/sanity/queries";
+import { previewMerge } from "@/lib/merge-preview";
 import { urlFor } from "@/sanity/image";
 import { View } from "@/v2/View";
 import { breadcrumbs, faqSchema, JsonLd } from "@/v2/meta";
@@ -23,7 +24,7 @@ export async function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
 }
 
-const getPost = (slug: string): Promise<any> => sanityClient.fetch(POST_BY_SLUG_QUERY, { slug });
+const getPost = async (slug: string): Promise<any> => previewMerge(await sanityClient.fetch(POST_BY_SLUG_QUERY, { slug }));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -78,12 +79,14 @@ export default async function BlogPostPage({ params }: Props) {
     articleSection: post.category,
     ...(post.coverImage?.asset && { image: urlFor(post.coverImage).width(1200).height(630).auto("format").url() }),
   };
-  // Ranked-list posts also describe their list.
+  // List posts also describe their list.
   const items = slug === "best-digital-marketing-agencies-hotels-2026" ? listItems(post.body, /best hotel marketing agencies/i) : [];
   const itemList = items.length
     ? {
         "@context": "https://schema.org",
         "@type": "ItemList",
+        // The list is alphabetical, not ranked.
+        itemListOrder: "https://schema.org/ItemListUnordered",
         itemListElement: items.map((name, i) => ({ "@type": "ListItem", position: i + 1, name })),
       }
     : null;

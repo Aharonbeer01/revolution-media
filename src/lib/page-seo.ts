@@ -186,9 +186,9 @@ export const PAGE_SEO: Record<string, PageSeo> = {
 /** Title and description for posts written before Sanity had its own fields for them. */
 export const POST_SEO: Record<string, { title: string; description: string }> = {
   "best-digital-marketing-agencies-hotels-2026": {
-    title: "Best Hotel Marketing Agencies in 2026, Compared",
+    title: "Best Hotel Marketing Agencies 2026: 12 Compared",
     description:
-      "Compare ten leading hotel marketing agencies for 2026 by specialism and fit, how to weigh up their fees, and the questions to ask before you hire one.",
+      "Compare 12 hotel marketing agencies for 2026 by location, services and fit, four of them in South Africa, plus five questions to ask before you hire.",
   },
   "how-to-reduce-ota-commissions": {
     title: "How to Reduce OTA Commissions: 7 Ways and the Real Cost",
@@ -213,7 +213,7 @@ export const POST_SEO: Record<string, { title: string; description: string }> = 
   "aeo-for-hotels-ai-recommendations": {
     title: "How to Get Your Hotel Recommended by ChatGPT and Gemini",
     description:
-      "Get your hotel onto the shortlist when travellers ask ChatGPT, Gemini or Claude where to stay, with seven practical moves and a 30-day starter plan.",
+      "Get your hotel into AI answers with six practical steps, learn what Google says you can ignore, and run a free half-hour test to see where you stand.",
   },
   "hotel-marketing-beyond-google": {
     title: "Hotel Marketing Beyond Google: Bing, Apple and Clarity",
@@ -246,9 +246,9 @@ export const POST_SEO: Record<string, { title: string; description: string }> = 
       "Score your own hotel marketing in eight categories, out of forty points. The full audit we use, what your total means and which problems to fix first.",
   },
   "measure-hotel-marketing-roi": {
-    title: "How to Measure Hotel Marketing ROI, Channel by Channel",
+    title: "How to Measure Hotel Marketing ROI, With Examples",
     description:
-      "Find out which marketing spend produced which bookings. Set up tracking once, follow the right numbers for each channel and use a one-page dashboard.",
+      "See whether your hotel marketing beats your OTA commission, with three simple sums, a worked example, break-even returns and a one-page monthly report.",
   },
   "hotel-content-creation-drives-bookings": {
     title: "Hotel Content Creation That Drives Bookings, Not Likes",
@@ -261,9 +261,9 @@ export const POST_SEO: Record<string, { title: string; description: string }> = 
       "Reach travellers before they start comparing hotels. The four types of website content that work for hotels, a quarterly plan and how to measure results.",
   },
   "social-media-strategy-hotels-beyond-likes": {
-    title: "Social Media Strategy for Hotels: Likes to Revenue",
+    title: "Social Media Strategy for Hotels: A 90-Day Plan",
     description:
-      "Plan hotel social media around revenue: which platforms to choose, who does the work, how to split the budget and what to do in your first 90 days.",
+      "Turn hotel social media into bookings: choose two platforms, fix the path from post to booking, plan around your seasons and follow a 90-day plan.",
   },
   "tiktok-marketing-hotels-vs-instagram": {
     title: "TikTok vs Instagram for Hotels: Where to Spend",
@@ -281,9 +281,9 @@ export const POST_SEO: Record<string, { title: string; description: string }> = 
       "Set up a hotel booking engine step by step: the features you need, software worth shortlisting, secure payment gateways and how to avoid overbookings.",
   },
   "best-pms-independent-boutique-hotels": {
-    title: "Best PMS for Independent Boutique Hotels: 10 Compared",
+    title: "Best PMS for Boutique Hotels in 2026: 10 Compared",
     description:
-      "Compare ten property management systems for small and boutique hotels, including South African options, and learn what to ask before you sign or switch.",
+      "Compare ten hotel PMS options by property size and pricing, including NightsBridge, Semper and RoomRaccoon, and see what a system costs over a full year.",
   },
   "email-marketing-hotels-loyalty-repeat-bookings": {
     title: "Email Marketing for Hotels: Win Repeat Bookings",

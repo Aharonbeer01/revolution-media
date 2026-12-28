@@ -1,0 +1,7380 @@
+{
+ "aeo-for-hotels-ai-recommendations": {
+  "title": "How to Get Your Hotel Recommended by ChatGPT, Gemini, and Claude: AEO for Hospitality",
+  "excerpt": "AI assistants recommend hotels they can find, read and check. This guide shows how to make sure yours is one of them, what Google says you can ignore, and a simple monthly test you can run in half an hour.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "To be recommended by ChatGPT, Gemini or Claude, your hotel needs three things: a website their search crawlers can read, clear facts that match everywhere you appear, and pages that answer what guests really ask. Good reviews and mentions on other sites help too. There is no special code or file that puts you on the list.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0003",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "This is often called answer engine optimisation, or AEO. Most of it is good SEO done properly. This guide covers what to do, what to skip, and how to check whether it is working.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0005",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "Do Travellers Really Use AI to Choose Hotels?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000a",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0007",
+      "href": "https://www.deloitte.com/us/en/about/press-room/deloitte-holiday-travelers-adjust-budgets.html"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0006",
+      "text": "A growing number use it to plan. In Deloitte's 2026 holiday travel survey of Americans, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0008",
+      "text": "29% planned to use generative AI",
+      "marks": [
+       "m0007"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": " to find or plan travel, up from 24% in 2025 and 8% in 2023. Among those using it, activities and restaurants were the most common requests.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000b",
+      "text": "That is American data, and planning is not booking. We have not found a reliable figure for South Africa. Treat AI as a new way for guests to find you, not a replacement for search, OTAs or word of mouth.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000e",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000d",
+      "text": "How Do AI Assistants Pick Hotels?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000f",
+      "text": "Two ways. They know some things from the text they were trained on, and many now search the web while they answer. You cannot edit the first. You can influence the second.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000h",
+      "text": "When an assistant searches, it needs to find your page, read it and trust it. So being missing usually comes down to one of these:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000k",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000j",
+      "text": "Its crawler cannot read your site.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000m",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000l",
+      "text": "Your site does not state the fact it needs, such as whether children are welcome.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000o",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000n",
+      "text": "Different sites give different facts about you.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000q",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000p",
+      "text": "Better-known sources, often OTAs, answer the question and you do not.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000s",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000r",
+      "text": "What Google Says You Can Ignore",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000x",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000u",
+      "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000t",
+      "text": "Google publishes ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000v",
+      "text": "its own guide to AI search",
+      "marks": [
+       "m000u"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000w",
+      "text": ", and it is refreshingly blunt. For AI Overviews and AI Mode, it says you do not need:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000z",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000y",
+      "text": "a special AI text file, known as llms.txt",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0011",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0010",
+      "text": "content chopped into small pieces for machines",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0013",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0012",
+      "text": "a different writing style for AI",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0015",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0014",
+      "text": "special schema markup",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0017",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": "It also says that, for Google, optimising for AI search is still SEO. That is worth remembering when someone offers you a separate \"AEO package\". Ask what they would do that good SEO does not cover.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0019",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "Other assistants set their own rules, but the basics below help with all of them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001b",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001a",
+      "text": "Six Steps to Get Your Hotel Into AI Answers",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001d",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001c",
+      "text": "1. Check That the Crawlers Can Read Your Site",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001e",
+      "text": "Open yourhotel.com/robots.txt in a browser. Look for lines that block these names:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m001g",
+    "headers": [
+     "Crawler",
+     "What it is for"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m001h",
+      "cells": [
+       "Googlebot",
+       "Google Search, including AI Overviews and AI Mode"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m001i",
+      "cells": [
+       "Bingbot",
+       "Bing and Microsoft Copilot"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m001j",
+      "cells": [
+       "OAI-SearchBot",
+       "ChatGPT's search answers"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m001k",
+      "cells": [
+       "Claude-SearchBot",
+       "Claude's search results"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m001l",
+      "cells": [
+       "PerplexityBot",
+       "Perplexity's search results"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001q",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001n",
+      "href": "https://developers.openai.com/api/docs/bots"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001m",
+      "text": "These are separate from training crawlers. OpenAI, for example, lets you ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001o",
+      "text": "allow OAI-SearchBot and block GPTBot",
+      "marks": [
+       "m001n"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001p",
+      "text": ", so you can appear in ChatGPT's search answers without offering your content for training.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001v",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001s",
+      "href": "https://support.google.com/webmasters/answer/16908024?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001r",
+      "text": "Check Google too. In Search Console settings there is now a ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001t",
+      "text": "control for AI features",
+      "marks": [
+       "m001s"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001u",
+      "text": ". Your site is normally included, but make sure nobody has switched it off.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001x",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001w",
+      "text": "2. Put Your Facts in Plain Text",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001z",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "Assistants cannot recommend you for something your site does not say. A photo of your family room does not tell them that children are welcome. Write down:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0021",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0020",
+      "text": "where you are, the nearest airport or gate, and the drive time",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0023",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0022",
+      "text": "number of rooms, and which suit families",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0025",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0024",
+      "text": "whether children are welcome, and from what age",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0027",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0026",
+      "text": "what the rate includes: meals, drives, drinks, park fees",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0029",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0028",
+      "text": "malaria risk, in plain words",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002b",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002a",
+      "text": "power backup and wifi",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002d",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002c",
+      "text": "the best months for what you offer, and why",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002e",
+      "text": "For a South African lodge, take extra care with the last four. An overseas guest may not know what a drive package includes, or what load shedding means for a stay. If the answers are only in a PDF or an image, move them onto the page.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002h",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002g",
+      "text": "3. Make Your Details Match Everywhere",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002m",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002j",
+      "href": "/services/seo-google-business-profile"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002i",
+      "text": "Use the same name, address, phone number and description on your website, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002k",
+      "text": "Google Business Profile",
+      "marks": [
+       "m002j"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002l",
+      "text": ", Bing Places, Apple Maps, OTAs, LekkeSlaap and social profiles. Look for old names, a previous owner's number, or a room count that has changed.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002o",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002n",
+      "text": "4. Answer Real Guest Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002t",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002q",
+      "href": "/blog/content-marketing-hotels-attract-guests"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002p",
+      "text": "Take ten questions from your inbox or WhatsApp. Those are better than any keyword tool, because real guests asked them. Give each a short, direct answer first, then the detail. Our guide to ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002r",
+      "text": "content marketing for hotels",
+      "marks": [
+       "m002q"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": " shows how to turn them into pages.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002u",
+      "text": "Be specific. \"Is June a good month for a Kruger safari?\" answered by someone who drives those roads is worth more than another \"ten reasons to visit\".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002x",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002w",
+      "text": "5. Look After Your Reviews",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0032",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002z",
+      "href": "https://support.google.com/business/answer/7091?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002y",
+      "text": "Ask every happy guest for a review, and reply to the ones you get. Google says that ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0030",
+      "text": "reviews and replies can help a business stand out",
+      "marks": [
+       "m002z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0031",
+      "text": " in local results. Reviews also describe you in guests' own words: \"quiet\", \"good for toddlers\", \"brilliant guide\". Those are the words people use when they ask for a recommendation.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0034",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0033",
+      "text": "6. Get Mentioned Where Guests Already Look",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0036",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0035",
+      "text": "Ask an assistant for the best lodges in your area and see which articles it cites. Those are the lists to be on. Contact the writer or tourism body, offer accurate facts and good photos, and invite them to see the place. Do not pay for fake mentions.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0038",
+      "href": "/blog/best-digital-marketing-agencies-hotels-2026"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0037",
+      "text": "If you publish a comparison yourself, be open about your interest. We say so at the top of our own ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0039",
+      "text": "comparison of hotel marketing agencies",
+      "marks": [
+       "m0038"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": ", because we are in it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003d",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": "The Half-Hour Monthly Test",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "This costs nothing and shows you where you stand.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003h",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003g",
+      "text": "Write ten questions a guest would ask, without your hotel's name. For example: \"Where can we stay near Hoedspruit with two children under six?\"",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003j",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003i",
+      "text": "Ask each one in ChatGPT, Gemini and Claude. Use a new chat each time.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003l",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003k",
+      "text": "Record whether you appear, who does, and which websites are cited.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003n",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003m",
+      "text": "Ask one more: \"What do you know about [your hotel]?\" Check every fact in the answer.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003p",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003o",
+      "text": "Fix one thing: a wrong fact, a missing answer or a list you should be on.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m003q",
+    "headers": [
+     "Question",
+     "Do we appear?",
+     "Who does?",
+     "Source cited",
+     "What to fix"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m003r",
+      "cells": [
+       "Family lodge near Hoedspruit",
+       "No",
+       "Two competitors",
+       "A travel blog",
+       "Add child policy to the rooms page"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m003s",
+      "cells": [
+       "Lodge with backup power",
+       "Yes",
+       "Us and one other",
+       "Our own site",
+       "Nothing"
+      ]
+     }
+    ],
+    "caption": "An example of how to record it. These rows are made up."
+   },
+   {
+    "_type": "block",
+    "_key": "m003u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003t",
+      "text": "Answers change from day to day and person to person, so do not worry about one result. Look for a pattern over three months.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003w",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003v",
+      "text": "How to Measure It",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0042",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003z",
+      "href": "https://support.google.com/webmasters/answer/16984139?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003x",
+      "text": "Google:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": " Search Console has a ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0040",
+      "text": "generative AI report",
+      "marks": [
+       "m003z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0041",
+      "text": " with impressions and clicks from AI Overviews and AI Mode. It reached all sites by 31 August 2026.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0048",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0045",
+      "href": "https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0043",
+      "text": "Bing and Copilot:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0044",
+      "text": " Bing Webmaster Tools has an ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0046",
+      "text": "AI Performance report",
+      "marks": [
+       "m0045"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0047",
+      "text": " showing how often your pages are cited.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004b",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0049",
+      "text": "Visits:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004a",
+      "text": " look for chatgpt.com, perplexity.ai and similar names among your traffic sources in Google Analytics.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004e",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004c",
+      "text": "Bookings:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004d",
+      "text": " add \"an AI assistant\" to the \"How did you hear about us?\" question on your enquiry form.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004m",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004g",
+      "href": "/blog/google-search-console-platform-properties-hotels"
+     },
+     {
+      "_type": "link",
+      "_key": "m004j",
+      "href": "/blog/measure-hotel-marketing-roi"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004f",
+      "text": "If you also post on social media, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004h",
+      "text": "Search Console can now track those accounts too",
+      "marks": [
+       "m004g"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004i",
+      "text": ". Put the numbers beside your other channels, using our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004k",
+      "text": "ROI guide",
+      "marks": [
+       "m004j"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004l",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004o",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004n",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004q",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004p",
+      "text": "Is AEO different from SEO?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004r",
+      "text": "Mostly not. The goal is being mentioned in an answer as well as ranking on a page, but the work is largely the same: a readable site, accurate facts and useful pages.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004u",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004t",
+      "text": "Do I need FAQ schema to appear in AI answers?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004w",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004v",
+      "text": "No. Google says structured data is not required for its AI features, and it stopped showing FAQ results in search in 2026. Questions and answers on the page still help guests. The markup is optional.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004y",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004x",
+      "text": "Can a small lodge compete with OTAs in AI answers?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0050",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004z",
+      "text": "Yes, on specific questions. An OTA lists thousands of properties. You can explain exactly what your own place is like for a family in July.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0052",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0051",
+      "text": "Can I pay to be recommended?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0054",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0053",
+      "text": "Some assistants show adverts, but an advert is not a recommendation. Be wary of anyone who guarantees you a place in AI answers.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0056",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0055",
+      "text": "Your Next Step",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005e",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0058",
+      "href": "/services/ai-search"
+     },
+     {
+      "_type": "link",
+      "_key": "m005b",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0057",
+      "text": "Run the ten-question test this week and write down what you find. If you would like help fixing the gaps, see our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0059",
+      "text": "AI search service",
+      "marks": [
+       "m0058"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005a",
+      "text": ", or ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m005c",
+      "text": "book a discovery call",
+      "marks": [
+       "m005b"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005d",
+      "text": " and bring your results.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ "best-digital-marketing-agencies-hotels-2026": {
+  "title": "The Best Digital Marketing Agencies for Hotels in 2026",
+  "excerpt": "Twelve hotel marketing agencies compared by what they do, where they are and which properties they suit, including four in South Africa. We wrote this list and we are on it, so it is in alphabetical order and shows you how to test every name, ours included.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "The best hotel marketing agency is the one that already works with properties like yours and will report on bookings, not clicks. For a large brand, that may be MMGY Global. For a US boutique hotel, look at Gourmet Marketing or O'Rourke. For an independent lodge in South Africa, compare The Creative Marketing Studio, TMSA, Ruby Digital and us.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0004",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "We wrote this list, and we are on it.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0003",
+      "text": " Revolution Media is a hotel marketing agency, so treat our entry as you would any seller's. To keep it fair, the list is alphabetical, nobody paid to be included, and there are no scores. Each description comes from the agency's own website, checked on 28 December 2026.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0006",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0005",
+      "text": "How We Chose These Agencies",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0008",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0007",
+      "text": "Every agency here had to meet three tests:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000a",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": "It shows hotel or accommodation work on its own website.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000c",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000b",
+      "text": "It offers marketing as a service, not only software.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000e",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000d",
+      "text": "Its website says clearly enough what it does for us to describe it fairly.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000f",
+      "text": "We have not worked with the other agencies, so we cannot tell you how good their results or service are. That is what the questions further down are for.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000i",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000h",
+      "text": "The Agencies at a Glance",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m000j",
+    "headers": [
+     "Agency",
+     "Based or focused",
+     "What it does",
+     "Suits"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m000k",
+      "cells": [
+       "Gourmet Marketing",
+       "United States",
+       "SEO, paid media, email, websites",
+       "US boutique and luxury hotels, hotel groups"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000l",
+      "cells": [
+       "MMGY Global",
+       "Worldwide",
+       "Advertising, PR, research",
+       "Large brands and destinations"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000m",
+      "cells": [
+       "O'Rourke Hospitality",
+       "United States",
+       "SEO, AI search, ads, websites",
+       "Hotels, resorts and management companies"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000n",
+      "cells": [
+       "Profitroom",
+       "International",
+       "Booking software plus marketing services",
+       "Hotels wanting one supplier for both"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000o",
+      "cells": [
+       "Revolution Media (our agency)",
+       "South Africa",
+       "Ads, content, SEO, email, booking tracking",
+       "Independent lodges and boutique hotels"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000p",
+      "cells": [
+       "Ruby Digital",
+       "South Africa",
+       "SEO, paid media, websites",
+       "Properties happy with a multi-industry agency"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000q",
+      "cells": [
+       "Screen Pilot",
+       "Denver and London",
+       "Brand, websites, CRM, social, paid media",
+       "Lifestyle and leisure brands"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000r",
+      "cells": [
+       "Sojern",
+       "International",
+       "Travel advertising platform",
+       "Hotels wanting ads on commission"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000s",
+      "cells": [
+       "Spherical",
+       "International",
+       "Brand, websites, social, paid media",
+       "Luxury and lifestyle hotels"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000t",
+      "cells": [
+       "Tambourine",
+       "International",
+       "Websites, media, booking engine, sales tools",
+       "Hotels and resorts wanting one team"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000u",
+      "cells": [
+       "The Creative Marketing Studio",
+       "Cape Town",
+       "Marketing and reservations support",
+       "Owner-managed properties"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000v",
+      "cells": [
+       "TMSA",
+       "South Africa",
+       "Websites, search, Google Ads, content",
+       "Independent accommodation"
+      ]
+     }
+    ],
+    "caption": "In alphabetical order, not ranked. Based on each agency's own website, 28 December 2026."
+   },
+   {
+    "_type": "block",
+    "_key": "m000x",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000w",
+      "text": "The Best Hotel Marketing Agencies, in Alphabetical Order",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000z",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000y",
+      "text": "Gourmet Marketing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0013",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0010",
+      "href": "https://www.gourmetmarketing.net/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0011",
+      "text": "Gourmet Marketing",
+      "marks": [
+       "m0010"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0012",
+      "text": " has worked with hospitality groups since 2009, covering hotels and restaurants. It offers SEO, paid media, email, social media and web design, with separate services for boutique hotels, luxury hotels and management companies. Most of the hotel work it shows is in the United States.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0018",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0014",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0015",
+      "text": " you run a US boutique hotel or a group. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0017",
+      "text": " experience in your market if you are elsewhere.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001a",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0019",
+      "text": "MMGY Global",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001e",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001b",
+      "href": "https://www.mmgyglobal.com/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001c",
+      "text": "MMGY Global",
+      "marks": [
+       "m001b"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001d",
+      "text": " is a family of travel marketing agencies covering advertising, PR, research and social media, with more than 800 people. The family now includes R&R Partners of Las Vegas.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001j",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001f",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001g",
+      "text": " you are a large brand, a resort group or a destination. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001h",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001i",
+      "text": " the smallest account it takes on, because a single small lodge may not be a natural fit.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001l",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001k",
+      "text": "O'Rourke Hospitality",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001p",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001m",
+      "href": "https://www.orourkehospitality.com/about/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001n",
+      "text": "O'Rourke",
+      "marks": [
+       "m001m"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001o",
+      "text": " has worked only with hotels, resorts and management companies since 2001. Its services include SEO, visibility in AI search, advertising and websites, and it says it does not sell fixed packages.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001q",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001r",
+      "text": " you want a long-standing specialist. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001s",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001t",
+      "text": " who would run your account day to day.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001w",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001v",
+      "text": "Profitroom",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0020",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001x",
+      "href": "https://profitroom.com/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "Profitroom",
+      "marks": [
+       "m001x"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001z",
+      "text": " is first a hotel software company, with a booking engine and guest database. It also designs hotel websites and provides marketing services. Its customers include a hotel in Cape Town.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0025",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0021",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0022",
+      "text": " you want your booking engine and marketing from one supplier. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0023",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0024",
+      "text": " what happens to your website and guest data if you leave.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0027",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0026",
+      "text": "Revolution Media",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002o",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0029",
+      "href": "/blog/google-ads-campaign-types-hotels"
+     },
+     {
+      "_type": "link",
+      "_key": "m002c",
+      "href": "/blog/meta-ads-campaign-types-hotels"
+     },
+     {
+      "_type": "link",
+      "_key": "m002f",
+      "href": "/blog/hotel-content-creation-drives-bookings"
+     },
+     {
+      "_type": "link",
+      "_key": "m002i",
+      "href": "/services/ai-search"
+     },
+     {
+      "_type": "link",
+      "_key": "m002l",
+      "href": "/case-studies/boutique-safari-lodge"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0028",
+      "text": "This is us. We are a South African agency focused on hospitality, mainly independent lodges and boutique hotels. I have also worked with international properties. We run ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002a",
+      "text": "Google",
+      "marks": [
+       "m0029"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002b",
+      "text": ", ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002d",
+      "text": "Meta",
+      "marks": [
+       "m002c"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002e",
+      "text": " and TikTok ads, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002g",
+      "text": "content",
+      "marks": [
+       "m002f"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002h",
+      "text": ", SEO, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002j",
+      "text": "AI search",
+      "marks": [
+       "m002i"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002k",
+      "text": ", email and booking tracking. One safari lodge we worked with went from 10% direct bookings to more than 80%. The ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002m",
+      "text": "case study",
+      "marks": [
+       "m002l"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002n",
+      "text": " shows how.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002y",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002v",
+      "href": "/sample-report"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002p",
+      "text": "Consider us if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002q",
+      "text": " you are independent and want fewer OTA bookings. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002r",
+      "text": "Look elsewhere if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": " you need PR, booking software or CRM software, or you are a large chain. We do not offer those. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002t",
+      "text": "Ask us",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002u",
+      "text": " the same questions as everyone else, and look at our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002w",
+      "text": "sample report",
+      "marks": [
+       "m002v"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002x",
+      "text": " first.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0030",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002z",
+      "text": "Ruby Digital",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0034",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0031",
+      "href": "https://www.rubydigital.co.za/industries/hospitality/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0032",
+      "text": "Ruby Digital",
+      "marks": [
+       "m0031"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0033",
+      "text": " is a South African agency with a hospitality service covering SEO, paid advertising, social media and websites. It also works in other industries, including e-commerce and IT.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0039",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0035",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0036",
+      "text": " you value a broad digital team over a hospitality-only one. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0037",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": " the lodges and hotels it works with now.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": "Screen Pilot",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003f",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003c",
+      "href": "https://screenpilot.com/about/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003d",
+      "text": "Screen Pilot",
+      "marks": [
+       "m003c"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": " is an independent agency for hospitality, travel and leisure, with offices in Denver and London. It covers branding, campaigns, websites, CRM, social media, production and performance marketing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003g",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003h",
+      "text": " your brand and creative work need as much attention as your ads. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003i",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003j",
+      "text": " how it reports bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003m",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003l",
+      "text": "Sojern",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003t",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003n",
+      "href": "https://www.sojern.com/pricing"
+     },
+     {
+      "_type": "link",
+      "_key": "m003q",
+      "href": "https://www.sojern.com/press-release/rategain-consolidates-martech-under-sojern"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003o",
+      "text": "Sojern",
+      "marks": [
+       "m003n"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003p",
+      "text": " is an advertising platform more than a classic agency. It uses travel data to place ads across several channels. It is owned by RateGain, which ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003r",
+      "text": "merged its Adara business into Sojern",
+      "marks": [
+       "m003q"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003s",
+      "text": " in March 2026.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003u",
+      "text": "It publishes a price. On its commission model you pay 15%, only after a guest has booked and stayed.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0040",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003w",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003x",
+      "text": " you want to try ads with little upfront risk. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003z",
+      "text": " how it decides which bookings its ads produced, and compare the 15% with your OTA rate.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0042",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0041",
+      "text": "Spherical",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0046",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0043",
+      "href": "https://spherical.co/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0044",
+      "text": "Spherical",
+      "marks": [
+       "m0043"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0045",
+      "text": " is a marketing and creative agency for luxury and lifestyle hotels. It joins up branding, websites, social media, content and paid media. Its work includes the social media launch of Rosewood Mandarina.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004b",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0047",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0048",
+      "text": " design and story are what sell your property. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0049",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004a",
+      "text": " booking results as well as the creative work.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004d",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004c",
+      "text": "Tambourine",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004h",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004e",
+      "href": "https://www.tambourine.com/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004f",
+      "text": "Tambourine",
+      "marks": [
+       "m004e"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004g",
+      "text": " serves hotels and resorts across sales, marketing, revenue and reservations. Its range is wide: websites, photography, paid media, metasearch, a booking engine and tools for group sales.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004i",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004j",
+      "text": " you want one team across several departments. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004k",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004l",
+      "text": " which parts you can buy separately.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004o",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004n",
+      "text": "The Creative Marketing Studio",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004s",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004p",
+      "href": "https://thecreativemarketingstudio.co.za/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004q",
+      "text": "The Creative Marketing Studio",
+      "marks": [
+       "m004p"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004r",
+      "text": " is a Cape Town agency for owner-managed guest houses, lodges, villas and boutique hotels. It offers reservations support as well as marketing, and says it has more than 15 years of experience in hospitality sales and reservations.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004t",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004u",
+      "text": " you run the property yourself and also need help answering enquiries. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004v",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004w",
+      "text": " its paid advertising experience.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004z",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004y",
+      "text": "TMSA",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0053",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0050",
+      "href": "https://www.tourismmarketing.co.za/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0051",
+      "text": "TMSA",
+      "marks": [
+       "m0050"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0052",
+      "text": ", also known as Tourism Marketing SA, works with independent accommodation brands. It offers booking-focused websites, search visibility, Google Ads and content.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0058",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0054",
+      "text": "Consider it if",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0055",
+      "text": " you need a new website and search marketing together. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0056",
+      "text": "Ask about",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0057",
+      "text": " reporting on direct bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005a",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0059",
+      "text": "Five Questions to Ask Any Agency",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005d",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005b",
+      "text": "Which properties like ours have you worked with, and what happened to their direct bookings?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005c",
+      "text": " Ask to speak to one.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005g",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005e",
+      "text": "Can we see a real monthly report?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005f",
+      "text": " If it opens with reach and impressions, keep looking.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005j",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005h",
+      "text": "Who will do the work?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005i",
+      "text": " Meet that person, not only the one selling.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005m",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005k",
+      "text": "Do we own the ad accounts, website, data and content?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005l",
+      "text": " The answer should be yes, in writing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005p",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005n",
+      "text": "How do we leave?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m005o",
+      "text": " Ask for the notice period and what is handed over.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005r",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005q",
+      "text": "Be careful with anyone who guarantees a ranking or an occupancy figure. Nobody controls either.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005t",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005s",
+      "text": "How to Compare Their Fees",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005u",
+      "text": "Agencies charge in different ways: a monthly fee, a share of ad spend, or a commission. To compare them, turn each quote into one number:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005w",
+      "text": "(Agency fee + ad spend) ÷ direct bookings = cost per direct booking",
+      "marks": [
+       "strong"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005z",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m005y",
+      "text": "For example, a $1,500 fee plus $1,500 in ads that brings 40 direct bookings costs $75 a booking. If your average booking is $600 and an OTA takes 18%, the OTA costs you $108. The agency is cheaper. At 25 bookings it costs $120, and the OTA is cheaper.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0064",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0061",
+      "href": "/tools/ota-commission-calculator"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0060",
+      "text": "Work out your own OTA cost first with our free ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0062",
+      "text": "OTA commission calculator",
+      "marks": [
+       "m0061"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0063",
+      "text": ", then ask each agency how many bookings it would need to beat it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0066",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0065",
+      "text": "When You Should Not Hire an Agency Yet",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006e",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0068",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     },
+     {
+      "_type": "link",
+      "_key": "m006b",
+      "href": "/blog/hotel-digital-marketing-audit"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0067",
+      "text": "Wait if your website cannot take a booking, if nobody can see where bookings come from, or if no one on your side has an hour a month to read the results. Fix those first. Start with a working ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0069",
+      "text": "booking engine",
+      "marks": [
+       "m0068"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m006a",
+      "text": ", then run our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m006c",
+      "text": "free audit checklist",
+      "marks": [
+       "m006b"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m006d",
+      "text": " yourself.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006g",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006f",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006i",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006h",
+      "text": "How much does a hotel marketing agency cost?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006n",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m006k",
+      "href": "/blog/how-to-reduce-ota-commissions"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006j",
+      "text": "It depends on the scope, the market and how the agency charges, so ask for a written quote. Judge it on cost per direct booking, fees included, against ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m006l",
+      "text": "what OTAs cost you",
+      "marks": [
+       "m006k"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m006m",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006p",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006o",
+      "text": "Should I choose a hospitality specialist or a general agency?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006r",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006q",
+      "text": "A specialist already understands OTAs, booking engines and seasons. A general agency may have a bigger team. If you choose a general one, ask who on the team has worked with hotels.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006t",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006s",
+      "text": "Is it better to hire someone in-house?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006u",
+      "text": "It can be, if you have enough work for a full-time person. A smaller property often needs several skills for a few hours each, which suits an agency. Keep ownership of your accounts either way.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m006x",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006w",
+      "text": "What should a hotel marketing agency report on?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0072",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m006z",
+      "href": "/blog/measure-hotel-marketing-roi"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m006y",
+      "text": "Direct bookings, direct revenue, cost per booking and return on ad spend for each channel. Our guide to ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0070",
+      "text": "measuring hotel marketing ROI",
+      "marks": [
+       "m006z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0071",
+      "text": " shows how each is worked out.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0074",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0073",
+      "text": "Your Next Step",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0079",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0076",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0075",
+      "text": "Pick three names that suit your property, send them the same five questions, and compare the answers side by side. If we are one of the three, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0077",
+      "text": "book a discovery call",
+      "marks": [
+       "m0076"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0078",
+      "text": " and hold us to the same list.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ "best-pms-independent-boutique-hotels": {
+  "title": "The Best PMS for Independent Boutique Hotels (And How to Choose Yours)",
+  "excerpt": "Ten property management systems for small and boutique hotels, compared by who they suit and how they charge, with South African options and prices where the vendor publishes them. Plus six questions that settle most shortlists.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "There is no single best PMS for every boutique hotel. In South Africa, start with NightsBridge for a small property, Semper if you run a restaurant, bar or events, and RoomRaccoon if you want one all-in-one system. Elsewhere, compare Little Hotelier for up to 30 rooms, and Cloudbeds or Mews if you need many integrations.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0003",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "Those are starting points. The right choice depends on your size, the systems you want to keep, and what a year really costs you. We do not sell any of these systems, and no vendor paid to be here.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0005",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "What Is a PMS, and What Else Do You Need?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0008",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0006",
+      "text": "Property management system (PMS):",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0007",
+      "text": " runs the property. Reservations, rooms, guest records, invoices and reports.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000b",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": "Channel manager:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000a",
+      "text": " sends your rates and availability to Booking.com, Airbnb, LekkeSlaap and others, and brings their bookings back.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000h",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000e",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000c",
+      "text": "Booking engine:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000d",
+      "text": " takes bookings on your own website. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000f",
+      "text": "booking engine guide",
+      "marks": [
+       "m000e"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000g",
+      "text": " covers that part in detail.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000j",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000i",
+      "text": "Many systems for small hotels include all three. That is usually simpler, because there is one supplier to call when something stops syncing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000l",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000k",
+      "text": "Ten Systems Compared",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m000m",
+    "headers": [
+     "System",
+     "Suits",
+     "How it charges"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m000n",
+      "cells": [
+       "[Cloudbeds](https://www.cloudbeds.com/pricing/)",
+       "Properties wanting an all-in-one system with many integrations",
+       "By quote"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000o",
+      "cells": [
+       "[eviivo](https://eviivo.com/pricing/)",
+       "B&Bs, inns, small hotels and holiday rentals",
+       "By property size and options"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000p",
+      "cells": [
+       "[Exely](https://exely.com/)",
+       "Hotels focused on direct bookings",
+       "Ask for a quote"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000q",
+      "cells": [
+       "[Guestline](https://www.theaccessgroup.com/en-gb/our-brands/guestline/)",
+       "Established hotels, with a UK owner",
+       "Ask for a quote"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000r",
+      "cells": [
+       "[Little Hotelier](https://www.littlehotelier.com/)",
+       "Properties of 1 to 30 rooms",
+       "Mostly by number of rooms"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000s",
+      "cells": [
+       "[Mews](https://www.mews.com/en/pricing)",
+       "Hotels wanting automation and a wider set of tools",
+       "Per room or bed, three plans"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000t",
+      "cells": [
+       "[NightsBridge](https://site.nightsbridge.com/pricing/)",
+       "South African guest houses, lodges and small hotels",
+       "Flat monthly fee, published"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000u",
+      "cells": [
+       "[Preno](https://prenohq.com/pricing)",
+       "Small independents and seasonal operators",
+       "By rooms; the entry plan adds 1% of bookings"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000v",
+      "cells": [
+       "[RoomRaccoon](https://roomraccoon.co.za/)",
+       "Independent hotels, with a Cape Town team",
+       "Monthly plans"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000w",
+      "cells": [
+       "[Semper](https://semperpms.com/)",
+       "Lodges and venues with a restaurant, bar or events",
+       "Ask for a quote"
+      ]
+     }
+    ],
+    "caption": "In alphabetical order, not ranked. Checked against vendor information on 28 December 2026. Confirm prices and features before you sign."
+   },
+   {
+    "_type": "block",
+    "_key": "m000y",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000x",
+      "text": "Which PMS Suits a South African Property?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0011",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000z",
+      "text": "NightsBridge",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0010",
+      "text": " is the easiest to budget for, because it publishes its prices. On 28 December 2026 its monthly prices started from R660 for 1 to 5 rooms, R715 for 6 to 9, R1,150 for 10 to 19, R1,380 for 20 to 29 and R1,500 for 30 or more, before VAT. There is no setup fee and no lock-in contract, though a small monthly update fee can apply for some channel connections. It includes a front desk, a channel manager with over 300 channels, and a booking button for your website.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0017",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0014",
+      "href": "https://www.satsa.com/news/nightsbridge-acquires-semper-strengthening-southern-africas-independent-hospitality-sector"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0012",
+      "text": "Semper",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0013",
+      "text": " goes further on operations. It joins up the PMS, point of sale and events, and has a version for safari lodges. NightsBridge ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0015",
+      "text": "bought Semper in March 2026",
+      "marks": [
+       "m0014"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": ". The two still run separately, and NightsBridge had already been recommending Semper to hotels that needed more reporting or PMS features. That is a useful guide to when you have outgrown the simpler one.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "RoomRaccoon",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0019",
+      "text": " combines the PMS, channel manager and booking engine. Its support and onboarding teams include a large Cape Town office, so you can get help in your own working day.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001k",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001h",
+      "href": "https://profitroom.com/"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001b",
+      "text": "Little Hotelier",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001c",
+      "text": ", ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001d",
+      "text": "Exely",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001e",
+      "text": " and ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001f",
+      "text": "Profitroom",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001g",
+      "text": " are worth a look too. Exely covers the PMS, channel manager and booking engine. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001i",
+      "text": "Profitroom",
+      "marks": [
+       "m001h"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001j",
+      "text": " offers a booking engine and guest database, so ask how it connects to the PMS you choose.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001m",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001l",
+      "text": "Whichever you look at, ask three local questions:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001o",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001n",
+      "text": "Does it connect to LekkeSlaap and the other local sites you use?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001q",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001p",
+      "text": "Which South African payment gateways does it work with, and what do they charge?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001s",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001r",
+      "text": "What happens during load shedding or when the lodge's internet drops?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001u",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001t",
+      "text": "Which PMS Suits a Small Hotel Elsewhere?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001x",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001v",
+      "text": "Up to 30 rooms and little time to learn it:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001w",
+      "text": " Little Hotelier, which is SiteMinder's product for small properties, or eviivo.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0020",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "Seasonal or very small:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001z",
+      "text": " Preno's entry plan has a low monthly fee plus 1% of bookings. Billing is in New Zealand dollars or pounds, so allow for exchange rates.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0023",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0021",
+      "text": "Many tools to connect:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0022",
+      "text": " Cloudbeds lists more than 400 integration partners.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0026",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0024",
+      "text": "Growing, with a team to use it:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0025",
+      "text": " Mews offers three plans and includes tools for housekeeping, payments and guest messages.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0029",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0027",
+      "text": "An established UK hotel:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0028",
+      "text": " Guestline, part of Access Hospitality since 2023.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002b",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002a",
+      "text": "Six Questions That Settle a Shortlist",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002e",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002c",
+      "text": "Does it fit your size?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002d",
+      "text": " A system built for large hotels can swamp a team of four.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002h",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002f",
+      "text": "Does it work with what you are keeping?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002g",
+      "text": " List your payment gateway, accounting software, door locks and point of sale. Ask for each one to be confirmed in writing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002k",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002i",
+      "text": "Is the booking engine good on a phone?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002j",
+      "text": " Make a test booking on a live customer's website.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002q",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002n",
+      "href": "/services/booking-tracking"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002l",
+      "text": "Can you track bookings from ads?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002m",
+      "text": " Ask whether Google Analytics, Google Ads and Meta tracking work on the confirmation page, with the booking value. Without that you cannot see ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002o",
+      "text": "which marketing brings bookings",
+      "marks": [
+       "m002n"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002p",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002t",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002r",
+      "text": "Who helps you, and when?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": " Ask about hours, language and whether you get phone support on your plan.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002w",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002u",
+      "text": "What does a year cost?",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002v",
+      "text": " Add the monthly fee, setup, extras, payment charges and any percentage of bookings.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002y",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002x",
+      "text": "Ask question four before you sign. It is easy to leave until later, and hard to fix once you are tied to a system.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0030",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002z",
+      "text": "What a PMS Really Costs: A Worked Example",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0032",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0031",
+      "text": "Take a 12-room lodge on the NightsBridge price above. R1,150 a month is R13,800 a year before VAT.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0034",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0033",
+      "text": "Now compare that with commission. A two-night booking at R2,500 a night is worth R5,000. At 18% commission, an OTA keeps R900. So 16 bookings a year moved from an OTA to your own website would cover the whole system.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0039",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0036",
+      "href": "/blog/how-to-reduce-ota-commissions"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0035",
+      "text": "Do the same sum for each system on your shortlist. A dearer one can still be the better buy if its booking engine wins you more direct bookings. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0037",
+      "text": "guide to cutting OTA commission",
+      "marks": [
+       "m0036"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": " explains how to win them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": "Signs You Have Outgrown Your Current System",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003d",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": "Someone still updates availability by hand on any channel.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003f",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "Your website cannot show live rates.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003j",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003g",
+      "href": "/blog/email-marketing-hotels-loyalty-repeat-bookings"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003h",
+      "text": "Guest emails",
+      "marks": [
+       "m003g"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003i",
+      "text": ", invoices or deposits are done outside the system.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003l",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003k",
+      "text": "You need a spreadsheet to work out your direct booking share.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003n",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003m",
+      "text": "One of these is a nuisance. Three means the system is costing you time every day.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003p",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003o",
+      "text": "How to Switch Without Losing Bookings",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003r",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003q",
+      "text": "Move in your quietest month, and avoid December and Easter if you rely on South African holidays.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003t",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003s",
+      "text": "Ask who moves your future reservations and guest records, and what it costs.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003v",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003u",
+      "text": "Export your own copy of both before anything changes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003x",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003w",
+      "text": "Connect the channels one at a time and check that a test booking closes the room everywhere.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003z",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": "Test a booking on your own website, including payment and the confirmation email.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0041",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0040",
+      "text": "Keep read-only access to the old system for a few months.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0043",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0042",
+      "text": "Also ask what happens to your data if you leave the new supplier one day. The answer tells you a lot about them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0045",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0044",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0047",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0046",
+      "text": "What is the difference between a PMS and a channel manager?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0049",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0048",
+      "text": "A PMS runs what happens inside the property. A channel manager keeps your rates and availability the same on every booking site. Many small-hotel systems include both.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004b",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004a",
+      "text": "Does a small guesthouse need a PMS?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004c",
+      "text": "Once you sell on more than one channel, you need at least a channel manager to avoid double bookings. A system with a simple front desk, channel manager and booking button is often enough.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004f",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004e",
+      "text": "How much does a PMS cost for a small hotel in South Africa?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004h",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004g",
+      "text": "As one published example, NightsBridge listed prices from R660 to R1,500 a month before VAT in December 2026, depending on rooms. Others quote by property, so ask for a full year's cost in writing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004j",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004i",
+      "text": "Can I keep my booking engine and change only the PMS?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004l",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004k",
+      "text": "Often, if the two connect. Ask both suppliers to confirm it, and test it before you switch.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004n",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004m",
+      "text": "Your Next Step",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004v",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004p",
+      "href": "/blog/direct-booking-strategy-lodges-boutique-hotels"
+     },
+     {
+      "_type": "link",
+      "_key": "m004s",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004o",
+      "text": "Pick two systems, ask both the six questions, and compare a full year's cost. If you want a second opinion on whether your shortlist will support ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004q",
+      "text": "direct bookings",
+      "marks": [
+       "m004p"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004r",
+      "text": ", ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004t",
+      "text": "book a discovery call",
+      "marks": [
+       "m004s"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004u",
+      "text": " and tell us which two you are considering.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ "measure-hotel-marketing-roi": {
+  "title": "How to Measure Hotel Marketing ROI (And Stop Guessing)",
+  "excerpt": "To measure hotel marketing ROI, divide what you spend on each channel by the direct bookings it brings, then compare that with your OTA commission. This guide gives you the sums, the tracking to set up and a one-page monthly report.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "To measure hotel marketing ROI, work out what each channel costs you per direct booking, then compare it with what an OTA would have charged for the same booking. If the channel costs less, it is earning its place. If it costs more, fix it or stop it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0003",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "You need two things to do that: tracking that records each booking with its value, and one page of numbers you look at every month. This guide covers both.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0005",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "The Three Sums You Need",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0008",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0006",
+      "text": "Cost per direct booking",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0007",
+      "text": " = what you spent on the channel ÷ the direct bookings it brought",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000b",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": "Return on ad spend (ROAS)",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000a",
+      "text": " = booking revenue from the ads ÷ ad spend",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000e",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000c",
+      "text": "Commission per booking",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000d",
+      "text": " = average booking value x your OTA commission rate",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000f",
+      "text": "Return on investment is stricter, because it counts profit and not revenue. For day-to-day decisions, cost per booking against commission is quicker and hard to argue with.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000i",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000h",
+      "text": "A Worked Example",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000n",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000k",
+      "href": "/sample-report"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000j",
+      "text": "These figures come from our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000l",
+      "text": "sample report",
+      "marks": [
+       "m000k"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000m",
+      "text": ", which shows a made-up 24-room lodge. Its average booking is worth $676, and an OTA would charge 18%, which is $122.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m000o",
+    "headers": [
+     "Channel",
+     "Bookings",
+     "Revenue",
+     "Ad spend",
+     "Cost per booking",
+     "ROAS"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m000p",
+      "cells": [
+       "Google Ads",
+       "18",
+       "$12,168",
+       "$1,500",
+       "$83",
+       "8.1x"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m000q",
+      "cells": [
+       "Meta Ads",
+       "12",
+       "$8,112",
+       "$1,100",
+       "$92",
+       "7.4x"
+      ]
+     }
+    ],
+    "caption": "Example figures for a fictional lodge. Management fees are not included."
+   },
+   {
+    "_type": "block",
+    "_key": "m000s",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000r",
+      "text": "Both channels beat the $122 commission. Google is cheaper per booking, so it might get the next $200. You could not make that decision from clicks or likes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000u",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000t",
+      "text": "Remember to add any agency or software fee. If the lodge paid $600 a month to have those ads managed, the 30 bookings would cost $107 each. That still beats $122, but by much less.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000w",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000v",
+      "text": "What Is a Good Return on Ad Spend for a Hotel?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000y",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000x",
+      "text": "Start with your own break-even point. It is the return at which an ad booking costs the same as an OTA booking. Divide 1 by your commission rate.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m000z",
+    "headers": [
+     "Your OTA commission",
+     "ROAS at which ads cost the same"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m0010",
+      "cells": [
+       "15%",
+       "6.7x"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0011",
+      "cells": [
+       "18%",
+       "5.6x"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0012",
+      "cells": [
+       "20%",
+       "5x"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0013",
+      "cells": [
+       "25%",
+       "4x"
+      ]
+     }
+    ],
+    "caption": "1 divided by the commission rate. Above this figure, ads are cheaper than the OTA."
+   },
+   {
+    "_type": "block",
+    "_key": "m0015",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0014",
+      "text": "A 4x return sounds healthy, but if your commission is 15%, the OTA was cheaper. It also means one target does not suit every property.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0017",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": "For reference, the average across our own clients is 8.5x. Properties, rates and seasons differ widely, so use your break-even point as the test, not our average.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0019",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "A direct booking can be worth more than the sum shows, because you keep the guest's details and can invite them back. Count that as a bonus. Do not use it to excuse a channel that loses money.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001b",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001a",
+      "text": "Set Up the Tracking Once",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001h",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001e",
+      "href": "https://support.google.com/analytics/answer/9267568?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001c",
+      "text": "Record completed bookings in Google Analytics.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001d",
+      "text": " Your booking confirmation page should send a purchase event with the booking value. Mark it as a ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001f",
+      "text": "key event",
+      "marks": [
+       "m001e"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001g",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001n",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001k",
+      "href": "https://support.google.com/analytics/answer/10071811?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001i",
+      "text": "Join your website to your booking engine.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001j",
+      "text": " If the booking engine is on another web address, set up ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001l",
+      "text": "cross-domain measurement",
+      "marks": [
+       "m001k"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001m",
+      "text": ". Without it, Analytics counts one guest as two people and loses track of where they came from.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001t",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001q",
+      "href": "https://developers.facebook.com/documentation/ads-commerce/conversions-api/deduplicate-pixel-and-server-events"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001o",
+      "text": "Send bookings to Google Ads and Meta.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001p",
+      "text": " If you use both the Meta pixel and Conversions API, ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001r",
+      "text": "make sure each booking is counted once",
+      "marks": [
+       "m001q"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001s",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001z",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001w",
+      "href": "https://support.google.com/analytics/answer/10917952?hl=en"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001u",
+      "text": "Tag your links.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001v",
+      "text": " Add ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001x",
+      "text": "campaign tags",
+      "marks": [
+       "m001w"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": " to every link in emails, bios and posts.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0022",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0020",
+      "text": "Log the bookings that happen by phone, email or WhatsApp.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0021",
+      "text": " Ask each guest how they found you, and write it down.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0024",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0023",
+      "text": "Then make a test booking on your phone and check that it appears, once, with the right value. Do it again whenever the booking engine or website changes.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0026",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0025",
+      "text": "Check Your South African Booking Engine First",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0028",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0027",
+      "text": "NightsBridge, RoomRaccoon, Semper, Little Hotelier, Exely and Profitroom do not all handle tracking the same way. Ask your supplier three questions:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002a",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0029",
+      "text": "Can we add our own Google and Meta tags?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002c",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002b",
+      "text": "Does the confirmation page send the booking value and currency?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002e",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002d",
+      "text": "Does it work when the guest pays through your payment gateway and returns?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002j",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002g",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002f",
+      "text": "If you report in rands and advertise in dollars, set the currency correctly in each place. A R5,000 booking recorded as $5,000 makes every campaign look brilliant. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002h",
+      "text": "booking engine guide",
+      "marks": [
+       "m002g"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002i",
+      "text": " covers what else to ask.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002l",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002k",
+      "text": "What to Look at for Each Channel",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002r",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002o",
+      "href": "/blog/google-ads-campaign-types-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002m",
+      "text": "Google Ads:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002n",
+      "text": " cost per booking and ROAS for each campaign. Keep searches for your own name separate, because those guests were already looking for you. See our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002p",
+      "text": "guide to campaign types",
+      "marks": [
+       "m002o"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002q",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002x",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002u",
+      "href": "/blog/meta-ads-campaign-types-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002s",
+      "text": "Meta ads:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002t",
+      "text": " cost per booking on Sales campaigns. Judge awareness campaigns by the audience they build, as our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002v",
+      "text": "Meta guide",
+      "marks": [
+       "m002u"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002w",
+      "text": " explains.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0030",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002y",
+      "text": "Email:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002z",
+      "text": " bookings and revenue for each email.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0036",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0033",
+      "href": "/blog/google-search-console-platform-properties-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0031",
+      "text": "Organic social:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0032",
+      "text": " link clicks, enquiries and promo codes used. Search Console can also show ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0034",
+      "text": "how your posts perform on Google",
+      "marks": [
+       "m0033"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0035",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0039",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0037",
+      "text": "Your website:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": " the share of visitors who book. Improve this and every channel gets cheaper.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": "Followers, reach and likes can help explain a result. They are not the result.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003d",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": "The One-Page Monthly Report",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "Use the same day each month and the same eight numbers:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003h",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003g",
+      "text": "Direct bookings",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003j",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003i",
+      "text": "Direct share of all bookings",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003l",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003k",
+      "text": "Direct revenue",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003n",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003m",
+      "text": "Cost per direct booking, for each paid channel",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003p",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003o",
+      "text": "ROAS, for each paid channel",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003r",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003q",
+      "text": "Share of website visitors who book",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003t",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003s",
+      "text": "Bookings from past guests",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003v",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003u",
+      "text": "Average OTA commission per booking",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003w",
+      "text": "Put last month and the same month last year beside each one. Comparing July with December tells a lodge nothing. Finish with one line: what we will change next month, and why.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003z",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": "Why Your Numbers Will Not Match",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0041",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0040",
+      "text": "They never match exactly, and that is normal.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0044",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0042",
+      "text": "Two platforms claim the same booking.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0043",
+      "text": " A guest clicks a Meta ad, then a Google ad, and both count it. Add up your channels from your booking engine or Analytics, never from the ad platforms.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0047",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0045",
+      "text": "Guests take their time.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0046",
+      "text": " Someone who sees you in January may book in May. Look at the attribution paths report in Analytics to see which channels started the journey.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004a",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0048",
+      "text": "Some find you on social and book on an OTA.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0049",
+      "text": " That booking will always look like the OTA's.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004d",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004b",
+      "text": "Cancellations.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004c",
+      "text": " Count revenue after cancellations, or a flexible-rate promotion will look better than it was.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004f",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004e",
+      "text": "Pick one method and keep it. A steady measure with small errors shows a trend. A new method every quarter shows nothing.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004h",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004g",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004j",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004i",
+      "text": "What is a good ROI for hotel marketing?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004l",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004k",
+      "text": "One that beats your OTA commission. At 18% commission, ads need to return more than about 5.6 times what you spend on them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004n",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004m",
+      "text": "How do I measure ROI on social media?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004p",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004o",
+      "text": "Tag every link, give each campaign its own promo code, and log enquiries that come by message. Then compare the cost with the bookings, as for any other channel.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004r",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004q",
+      "text": "How long should I wait before judging a channel?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004t",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004s",
+      "text": "Long enough to include your normal booking lead time. If guests usually book six weeks ahead, two weeks of data proves little. Decide the review date before you start.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004v",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004u",
+      "text": "Can I measure ROI without Google Analytics?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004x",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004w",
+      "text": "Partly. Promo codes, a \"how did you hear about us?\" question and your booking engine's reports give you a useful start.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004z",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004y",
+      "text": "Your Next Step",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m005a",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0051",
+      "href": "/tools/ota-commission-calculator"
+     },
+     {
+      "_type": "link",
+      "_key": "m0054",
+      "href": "/services/marketing-strategy"
+     },
+     {
+      "_type": "link",
+      "_key": "m0057",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0050",
+      "text": "Work out your commission per booking first, with our free ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0052",
+      "text": "OTA commission calculator",
+      "marks": [
+       "m0051"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0053",
+      "text": ". It is the number everything else is judged against. If you would like the tracking set up for you, that is where our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0055",
+      "text": "marketing strategy work",
+      "marks": [
+       "m0054"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0056",
+      "text": " starts. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0058",
+      "text": "Book a discovery call",
+      "marks": [
+       "m0057"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0059",
+      "text": " and tell us which booking engine you use.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ "social-media-strategy-hotels-beyond-likes": {
+  "title": "Social Media Strategy for Hotels: Beyond Likes to Direct Revenue",
+  "excerpt": "A hotel social media strategy decides what you want from social, which two platforms to use, who does the work and how a viewer becomes a booking. This guide covers each decision, with a South African calendar and a 90-day plan.",
+  "body": [
+   {
+    "_type": "block",
+    "_key": "m0001",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0000",
+      "text": "A good social media strategy for a hotel answers four questions before anyone posts: what should it bring in, which two platforms will we use, who does the work, and how does a viewer become a booking? If you cannot answer the last one, more posts will bring more likes and no more guests.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0006",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0003",
+      "href": "/blog/hotel-content-creation-drives-bookings"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0002",
+      "text": "This guide is for the owner or manager who has to sign it off. For ideas on what to film, start with our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0004",
+      "text": "hotel content guide",
+      "marks": [
+       "m0003"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0005",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0008",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0007",
+      "text": "What Does This Look Like When It Works?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0009",
+      "text": "One boutique safari lodge we worked with had 90% of its bookings coming through OTAs. Its posts reached more than 2 million organic views on Facebook and Instagram before any money went on ads. Paid campaigns then followed, and direct bookings grew from 10% to more than 80%.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000f",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m000c",
+      "href": "/case-studies/boutique-safari-lodge"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000b",
+      "text": "One finding changed what we built: 90% of visitors arrived on Android phones, inside Facebook's own browser. So we improved the booking engine for exactly that. The ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m000d",
+      "text": "full case study",
+      "marks": [
+       "m000c"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m000e",
+      "text": " has the details.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000h",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000g",
+      "text": "You can check this at your own property in two minutes. Open your page in the Facebook app on an Android phone, tap your booking link and try to book. If the calendar jumps, the page is slow or the payment step fails, fix that before you plan another post.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000j",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000i",
+      "text": "1. Decide What Social Should Bring In",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000l",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000k",
+      "text": "Choose two goals and give each a number and a date:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000n",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000m",
+      "text": "enquiries by message or WhatsApp",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000p",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000o",
+      "text": "clicks to your booking engine",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000r",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000q",
+      "text": "bookings using a social promo code",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000t",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000s",
+      "text": "new email sign-ups",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000v",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000u",
+      "text": "Record where you are today. If you had 12 enquiries from social last month, \"20 a month by June\" is a goal. \"More engagement\" is not.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000x",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000w",
+      "text": "2. Choose Two Platforms, Not Five",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m000z",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m000y",
+      "text": "Two done well beat five done now and then. Choose by where your guests are and what each platform is good at.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m0010",
+    "headers": [
+     "Platform",
+     "What it does best for a hotel",
+     "Choose it if"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m0011",
+      "cells": [
+       "Instagram",
+       "Shows guests what a stay looks like before they book",
+       "Your property photographs well and guests check you there"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0012",
+      "cells": [
+       "Facebook",
+       "Reaches local and older guests, and runs with Instagram ads",
+       "You rely on South African families, groups and drive guests"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0013",
+      "cells": [
+       "TikTok",
+       "Reaches people who have never heard of you",
+       "Someone on your team enjoys making short video"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0014",
+      "cells": [
+       "YouTube",
+       "Answers longer planning questions",
+       "You sell long, high-value trips"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m0015",
+      "cells": [
+       "LinkedIn",
+       "Reaches event and business travel buyers",
+       "You host conferences"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001a",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0017",
+      "href": "/blog/tiktok-marketing-hotels-vs-instagram"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0016",
+      "text": "Many independent properties start with Instagram and Facebook, because Meta's ads run on both. If you are choosing between video platforms, see ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0018",
+      "text": "TikTok or Instagram",
+      "marks": [
+       "m0017"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0019",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001b",
+      "text": "Not sure where your guests are? Ask the next 20 at check-in how they first heard of you. It is a small sample, but they are your guests and not an average.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001e",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001d",
+      "text": "3. Give One Person the Job",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001f",
+      "text": "When social media belongs to everyone, nobody does it. Write down four names:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001i",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001h",
+      "text": "who takes the photos and video",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001k",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001j",
+      "text": "who posts",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001m",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001l",
+      "text": "who answers messages, and how quickly",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001o",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001n",
+      "text": "who reports the results each month",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001p",
+      "text": "They can be the same person. Guides, chefs and housekeepers often have the best material, so give them an easy way to send it, such as a WhatsApp group.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001v",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m001s",
+      "href": "/blog/best-digital-marketing-agencies-hotels-2026"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001r",
+      "text": "You can do it in-house, hire an agency, or split it. A split often works well: a professional shoots the main photos and video, and the team adds daily moments. If you are considering an agency, our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m001t",
+      "text": "comparison of hotel marketing agencies",
+      "marks": [
+       "m001s"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m001u",
+      "text": " lists the questions to ask.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001x",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001w",
+      "text": "4. Build the Path From Post to Booking",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m001z",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m001y",
+      "text": "Do this before you try to grow.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0025",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m0022",
+      "href": "/blog/booking-engine-setup-direct-reservations"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0020",
+      "text": "Link to rates, not the homepage.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0021",
+      "text": " Your bio link should open live dates and prices on your ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0023",
+      "text": "booking engine",
+      "marks": [
+       "m0022"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0024",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0028",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0026",
+      "text": "Make messages easy.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0027",
+      "text": " Add a WhatsApp button, and save replies to the five questions you get most.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002b",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0029",
+      "text": "Set a reply time and keep to it.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002a",
+      "text": " A guest who messages you may be messaging other places too.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002e",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002c",
+      "text": "Give social its own promo code.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002d",
+      "text": " Then you can count bookings even when tracking misses them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002h",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002f",
+      "text": "Tag your links,",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002g",
+      "text": " so Google Analytics shows which platform sent the visit.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002k",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002i",
+      "text": "Test it in the app,",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002j",
+      "text": " on Android and iPhone.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002m",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002l",
+      "text": "5. Plan Around Your Seasons",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m002o",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002n",
+      "text": "Post for the dates you need to fill, early enough for guests to act. For a South African property the year might look like this:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m002p",
+    "headers": [
+     "When you post",
+     "What you are filling",
+     "What to show"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m002q",
+      "cells": [
+       "January to March",
+       "Easter and April school holidays",
+       "Family rooms, things to do with children"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002r",
+      "cells": [
+       "March to May",
+       "Winter safari season",
+       "Dry-season sightings, fires, early mornings"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002s",
+      "cells": [
+       "June to August",
+       "Spring, and flowers on the West Coast",
+       "Colour, walks, midweek offers"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002t",
+      "cells": [
+       "August to October",
+       "December holidays",
+       "Availability, family tables, festive plans"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m002u",
+      "cells": [
+       "October to December",
+       "Green season, January and February",
+       "Storms, newborn animals, quiet lodges"
+      ]
+     }
+    ],
+    "caption": "A starting point. Check school holiday dates each year and move the rows to fit your own quiet months."
+   },
+   {
+    "_type": "block",
+    "_key": "m002z",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002w",
+      "href": "/blog/festive-season-hotel-marketing-playbook"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002v",
+      "text": "Overseas guests often plan further ahead than local ones, so show winter safaris to them earlier. For December, use our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002x",
+      "text": "festive season playbook",
+      "marks": [
+       "m002w"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002y",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0031",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0030",
+      "text": "6. Decide How to Split Your Budget",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0033",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0032",
+      "text": "There is no standard split. Work in this order:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0035",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0034",
+      "text": "Pay for good photos and video first. Everything else uses them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0037",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0036",
+      "text": "Fix the booking path above.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0039",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0038",
+      "text": "Spend on ads to past guests and people who visited your website.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003b",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003a",
+      "text": "Then pay to reach new people, using posts that already did well.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003g",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003d",
+      "href": "/blog/meta-ads-campaign-types-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003c",
+      "text": "Set the ad budget from what a booking is worth. If an average booking is R5,000 and an OTA takes 18%, that booking costs you R900. Ads that bring direct bookings for less than R900 are doing better. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003e",
+      "text": "guide to Meta campaigns",
+      "marks": [
+       "m003d"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003f",
+      "text": " explains which type to choose.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003i",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003h",
+      "text": "Do not boost a post just because it did well. Decide first who should see it and what they should do next.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003k",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003j",
+      "text": "A 90-Day Plan",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "comparisonTable",
+    "_key": "m003l",
+    "headers": [
+     "When",
+     "What to do"
+    ],
+    "rows": [
+     {
+      "_type": "tableRow",
+      "_key": "m003m",
+      "cells": [
+       "Days 1 to 30",
+       "Set two goals, choose two platforms, name the people, fix the booking path, shoot a month of material"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m003n",
+      "cells": [
+       "Days 31 to 60",
+       "Post on a schedule you can keep, reply to every message, start one small campaign to past guests and website visitors"
+      ]
+     },
+     {
+      "_type": "tableRow",
+      "_key": "m003o",
+      "cells": [
+       "Days 61 to 90",
+       "Compare results with your goals, repeat what brought enquiries, stop what did not"
+      ]
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003q",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003p",
+      "text": "Choose a schedule you can keep in your busiest week. Two good posts a week all year beat daily posts that stop in December.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003s",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003r",
+      "text": "What to Report Each Month",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003x",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003u",
+      "href": "/blog/measure-hotel-marketing-roi"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003t",
+      "text": "Put these at the top: enquiries, clicks to the booking engine, promo code bookings, and cost per booking from ads. Our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m003v",
+      "text": "ROI guide",
+      "marks": [
+       "m003u"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m003w",
+      "text": " shows how to work them out.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0042",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m003z",
+      "href": "/blog/google-search-console-platform-properties-hotels"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003y",
+      "text": "Put reach, likes and followers underneath. They help explain a good or bad month. You can also connect your accounts to Search Console to see ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0040",
+      "text": "how your posts perform on Google",
+      "marks": [
+       "m003z"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0041",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0044",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0043",
+      "text": "Frequently Asked Questions",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0046",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0045",
+      "text": "Which social media platforms should a hotel use?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0048",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0047",
+      "text": "Two that suit your guests. Instagram and Facebook are a sensible start for many independent hotels. Add TikTok if someone on the team can make short video every week.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004a",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m0049",
+      "text": "How often should a hotel post?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004b",
+      "text": "As often as you can keep up with good material. A steady two or three posts a week is better than a burst followed by silence.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004e",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004d",
+      "text": "How much should a hotel spend on social media?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004g",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004f",
+      "text": "Start from what a booking may cost you, using your OTA commission as the limit. Begin with past guests and website visitors, and spend more only when the cost per booking is lower than commission.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004i",
+    "style": "h3",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004h",
+      "text": "Why do we get likes but no bookings?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004k",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004j",
+      "text": "Usually the path is broken. Test your booking link inside the Facebook and Instagram apps, check that it opens live rates, and see how quickly messages are answered.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004m",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004l",
+      "text": "Your Next Step",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004u",
+    "style": "normal",
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m004o",
+      "href": "/services/social-media-management"
+     },
+     {
+      "_type": "link",
+      "_key": "m004r",
+      "href": "/contact"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004n",
+      "text": "Do the two-minute booking test on an Android phone today. If it fails, you have found your first job. If you would like the strategy and the work handled for you, see our ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004p",
+      "text": "social media management service",
+      "marks": [
+       "m004o"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004q",
+      "text": " or ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m004s",
+      "text": "book a discovery call",
+      "marks": [
+       "m004r"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004t",
+      "text": ".",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+}
