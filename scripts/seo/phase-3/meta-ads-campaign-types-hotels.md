@@ -59,7 +59,7 @@ Meta looks for people who will complete a booking, using your pixel and Conversi
 ### What Meta Now Decides for You
 
 - **Audience.** New campaigns default to Advantage+ audience. Meta treats your custom audiences, lookalikes and interests as suggestions and can go beyond them. [Location, minimum age, language and excluded audiences stay fixed](https://developers.facebook.com/docs/marketing-api/audiences/reference/targeting-expansion/advantage-audience/).
-- **Placement.** Meta is [removing placement choice from ad sets](https://www.relevantaudience.com/meta/advantage-plus-placements-meta/), including for Sales and Leads. You can still block placements for the whole ad account. Supply a vertical 9:16 version and a square or 4:5 version of every ad.
+- **Placement.** Supply a vertical 9:16 version and a square or 4:5 version of every ad, so it fits wherever Meta shows it.
 - **Budget and creative.** Advantage+ is a setup, not an objective, and it is where Sales campaigns now start. For a small property, fix your locations, give Meta your own audiences as a starting point and cap the budget. Hand over more only when tracking works and bookings come in steadily.
 
 ## The Creative Cheat Sheet
@@ -110,7 +110,7 @@ Send people to a page with that offer, those dates and live availability, with t
 
 Start with what a booking may cost you. If your average off-peak booking is worth $400 and an OTA would take 18%, that is $72. An ad campaign that brings direct bookings for less than $72 each is beating the OTA. Set a budget you can keep up for the whole campaign, and start with past guests and website visitors.
 
-Expect results to jump around early on. Meta says an ad set needs [about 50 results in a week](https://ppc.land/learning-phase/) to finish its learning phase, and many small properties will not reach that on bookings alone. Avoid constant changes, keep the number of ad sets low, and judge the campaign over its full run.
+Expect results to jump around early on. The usual guidance is that an ad set needs [about 50 results in a week](https://ppc.land/learning-phase/) to finish its learning phase, and many small properties will not reach that on bookings alone. Avoid constant changes, keep the number of ad sets low, and judge the campaign over its full run.
 
 Then look at three numbers:
 

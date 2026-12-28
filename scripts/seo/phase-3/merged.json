@@ -3966,17 +3966,11 @@
    },
    {
     "_type": "block",
-    "_key": "m002e",
+    "_key": "m002b",
     "style": "normal",
     "listItem": "bullet",
     "level": 1,
-    "markDefs": [
-     {
-      "_type": "link",
-      "_key": "m002b",
-      "href": "https://www.relevantaudience.com/meta/advantage-plus-placements-meta/"
-     }
-    ],
+    "markDefs": [],
     "children": [
      {
       "_type": "span",
@@ -3989,28 +3983,14 @@
      {
       "_type": "span",
       "_key": "m002a",
-      "text": " Meta is ",
-      "marks": []
-     },
-     {
-      "_type": "span",
-      "_key": "m002c",
-      "text": "removing placement choice from ad sets",
-      "marks": [
-       "m002b"
-      ]
-     },
-     {
-      "_type": "span",
-      "_key": "m002d",
-      "text": ", including for Sales and Leads. You can still block placements for the whole ad account. Supply a vertical 9:16 version and a square or 4:5 version of every ad.",
+      "text": " Supply a vertical 9:16 version and a square or 4:5 version of every ad, so it fits wherever Meta shows it.",
       "marks": []
      }
     ]
    },
    {
     "_type": "block",
-    "_key": "m002h",
+    "_key": "m002e",
     "style": "normal",
     "listItem": "bullet",
     "level": 1,
@@ -4018,7 +3998,7 @@
     "children": [
      {
       "_type": "span",
-      "_key": "m002f",
+      "_key": "m002c",
       "text": "Budget and creative.",
       "marks": [
        "strong"
@@ -4026,7 +4006,7 @@
      },
      {
       "_type": "span",
-      "_key": "m002g",
+      "_key": "m002d",
       "text": " Advantage+ is a setup, not an objective, and it is where Sales campaigns now start. For a small property, fix your locations, give Meta your own audiences as a starting point and cap the budget. Hand over more only when tracking works and bookings come in steadily.",
       "marks": []
      }
@@ -4034,13 +4014,13 @@
    },
    {
     "_type": "block",
-    "_key": "m002j",
+    "_key": "m002g",
     "style": "h2",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m002i",
+      "_key": "m002f",
       "text": "The Creative Cheat Sheet",
       "marks": []
      }
@@ -4048,7 +4028,7 @@
    },
    {
     "_type": "comparisonTable",
-    "_key": "m002k",
+    "_key": "m002h",
     "headers": [
      "Objective",
      "Best formats",
@@ -4059,7 +4039,7 @@
     "rows": [
      {
       "_type": "tableRow",
-      "_key": "m002l",
+      "_key": "m002i",
       "cells": [
        "Awareness",
        "Short vertical video",
@@ -4070,7 +4050,7 @@
      },
      {
       "_type": "tableRow",
-      "_key": "m002m",
+      "_key": "m002j",
       "cells": [
        "Traffic",
        "Carousel, short video",
@@ -4081,7 +4061,7 @@
      },
      {
       "_type": "tableRow",
-      "_key": "m002n",
+      "_key": "m002k",
       "cells": [
        "Engagement",
        "Guest video",
@@ -4092,7 +4072,7 @@
      },
      {
       "_type": "tableRow",
-      "_key": "m002o",
+      "_key": "m002l",
       "cells": [
        "Leads",
        "Single image or clip",
@@ -4103,7 +4083,7 @@
      },
      {
       "_type": "tableRow",
-      "_key": "m002p",
+      "_key": "m002m",
       "cells": [
        "Sales",
        "Carousel, collection, short video",
@@ -4116,13 +4096,13 @@
    },
    {
     "_type": "block",
-    "_key": "m002r",
+    "_key": "m002o",
     "style": "h2",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m002q",
+      "_key": "m002n",
       "text": "How to Use Meta Ads to Fill Off-Peak Rooms",
       "marks": []
      }
@@ -4130,33 +4110,33 @@
    },
    {
     "_type": "block",
-    "_key": "m002w",
+    "_key": "m002t",
     "style": "normal",
     "markDefs": [
      {
       "_type": "link",
-      "_key": "m002t",
+      "_key": "m002q",
       "href": "/blog/google-ads-campaign-types-hotels"
      }
     ],
     "children": [
      {
       "_type": "span",
-      "_key": "m002s",
+      "_key": "m002p",
       "text": "Google Ads reaches people who are already searching. In your quiet season, fewer people are. Meta puts your property in front of people who had not planned a trip, for the dates you choose. That makes it the better tool for a gap in the calendar. For the search side, see our ",
       "marks": []
      },
      {
       "_type": "span",
-      "_key": "m002u",
+      "_key": "m002r",
       "text": "guide to Google Ads campaign types",
       "marks": [
-       "m002t"
+       "m002q"
       ]
      },
      {
       "_type": "span",
-      "_key": "m002v",
+      "_key": "m002s",
       "text": ".",
       "marks": []
      }
@@ -4164,14 +4144,58 @@
    },
    {
     "_type": "block",
-    "_key": "m002y",
+    "_key": "m002v",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m002x",
+      "_key": "m002u",
       "text": "Four Audiences to Build First",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0031",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [
+     {
+      "_type": "link",
+      "_key": "m002y",
+      "href": "/blog/email-marketing-hotels-loyalty-repeat-bookings"
+     }
+    ],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m002w",
+      "text": "Past guests.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m002x",
+      "text": " Upload your guest list, with their consent, and offer a reason to return: a green season rate, an anniversary, a midweek escape. This is where ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m002z",
+      "text": "a well-kept guest email list",
+      "marks": [
+       "m002y"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0030",
+      "text": " pays off twice.",
       "marks": []
      }
     ]
@@ -4182,40 +4206,20 @@
     "style": "normal",
     "listItem": "number",
     "level": 1,
-    "markDefs": [
-     {
-      "_type": "link",
-      "_key": "m0031",
-      "href": "/blog/email-marketing-hotels-loyalty-repeat-bookings"
-     }
-    ],
+    "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m002z",
-      "text": "Past guests.",
+      "_key": "m0032",
+      "text": "Website visitors who did not book.",
       "marks": [
        "strong"
       ]
      },
      {
       "_type": "span",
-      "_key": "m0030",
-      "text": " Upload your guest list, with their consent, and offer a reason to return: a green season rate, an anniversary, a midweek escape. This is where ",
-      "marks": []
-     },
-     {
-      "_type": "span",
-      "_key": "m0032",
-      "text": "a well-kept guest email list",
-      "marks": [
-       "m0031"
-      ]
-     },
-     {
-      "_type": "span",
       "_key": "m0033",
-      "text": " pays off twice.",
+      "text": " They have already looked at your rooms. Show them the off-peak offer.",
       "marks": []
      }
     ]
@@ -4231,30 +4235,6 @@
      {
       "_type": "span",
       "_key": "m0035",
-      "text": "Website visitors who did not book.",
-      "marks": [
-       "strong"
-      ]
-     },
-     {
-      "_type": "span",
-      "_key": "m0036",
-      "text": " They have already looked at your rooms. Show them the off-peak offer.",
-      "marks": []
-     }
-    ]
-   },
-   {
-    "_type": "block",
-    "_key": "m003a",
-    "style": "normal",
-    "listItem": "number",
-    "level": 1,
-    "markDefs": [],
-    "children": [
-     {
-      "_type": "span",
-      "_key": "m0038",
       "text": "The drive market.",
       "marks": [
        "strong"
@@ -4262,7 +4242,7 @@
      },
      {
       "_type": "span",
-      "_key": "m0039",
+      "_key": "m0036",
       "text": " People within a few hours can decide late. For many South African lodges that means Johannesburg, Pretoria, Cape Town or Durban. Location is one of the few limits Meta keeps to, so this is the audience you can define most exactly.",
       "marks": []
      }
@@ -4270,21 +4250,21 @@
    },
    {
     "_type": "block",
-    "_key": "m003g",
+    "_key": "m003d",
     "style": "normal",
     "listItem": "number",
     "level": 1,
     "markDefs": [
      {
       "_type": "link",
-      "_key": "m003d",
+      "_key": "m003a",
       "href": "https://developers.facebook.com/documentation/ads-commerce/marketing-api/audiences/guides/lookalike-audiences"
      }
     ],
     "children": [
      {
       "_type": "span",
-      "_key": "m003b",
+      "_key": "m0038",
       "text": "Lookalikes of your best guests.",
       "marks": [
        "strong"
@@ -4292,21 +4272,21 @@
      },
      {
       "_type": "span",
-      "_key": "m003c",
+      "_key": "m0039",
       "text": " Meta finds people similar to a list you give it. The list needs ",
       "marks": []
      },
      {
       "_type": "span",
-      "_key": "m003e",
+      "_key": "m003b",
       "text": "at least 100 people",
       "marks": [
-       "m003d"
+       "m003a"
       ]
      },
      {
       "_type": "span",
-      "_key": "m003f",
+      "_key": "m003c",
       "text": ". Leave this until the first three have shown the offer works.",
       "marks": []
      }
@@ -4314,13 +4294,13 @@
    },
    {
     "_type": "block",
-    "_key": "m003i",
+    "_key": "m003f",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m003h",
+      "_key": "m003e",
       "text": "Keep past guests and website visitors in their own ad set, so you can see what those bookings cost.",
       "marks": []
      }
@@ -4328,13 +4308,13 @@
    },
    {
     "_type": "block",
-    "_key": "m003k",
+    "_key": "m003h",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m003j",
+      "_key": "m003g",
       "text": "Sell the Season, Do Not Apologise for It",
       "marks": []
      }
@@ -4342,13 +4322,13 @@
    },
    {
     "_type": "block",
-    "_key": "m003m",
+    "_key": "m003j",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m003l",
+      "_key": "m003i",
       "text": "Rain, mist and empty decks are a different product: privacy, quiet, fires and slow mornings, sightings without the crowds. Show the season as it is, not peak season photos.",
       "marks": []
      }
@@ -4356,13 +4336,13 @@
    },
    {
     "_type": "block",
-    "_key": "m003o",
+    "_key": "m003l",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m003n",
+      "_key": "m003k",
       "text": "Add value before you cut the rate. A third night, a spa treatment or a game drive keeps your price intact. Repeated discounts teach guests to wait. This matters most for luxury lodges, where the ad should sell privacy and space, never a slashed price.",
       "marks": []
      }
@@ -4370,13 +4350,13 @@
    },
    {
     "_type": "block",
-    "_key": "m003q",
+    "_key": "m003n",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m003p",
+      "_key": "m003m",
       "text": "Name the dates. An ad for the exact gap you need to fill is stronger than one that runs all year.",
       "marks": []
      }
@@ -4384,14 +4364,28 @@
    },
    {
     "_type": "block",
-    "_key": "m003s",
+    "_key": "m003p",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m003r",
+      "_key": "m003o",
       "text": "Structure and Timing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m003r",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m003q",
+      "text": "Use two layers:",
       "marks": []
      }
     ]
@@ -4400,12 +4394,22 @@
     "_type": "block",
     "_key": "m003u",
     "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
     "markDefs": [],
     "children": [
      {
       "_type": "span",
+      "_key": "m003s",
+      "text": "Awareness layer:",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
       "_key": "m003t",
-      "text": "Use two layers:",
+      "text": " video to the drive market and lookalikes.",
       "marks": []
      }
     ]
@@ -4421,30 +4425,6 @@
      {
       "_type": "span",
       "_key": "m003v",
-      "text": "Awareness layer:",
-      "marks": [
-       "strong"
-      ]
-     },
-     {
-      "_type": "span",
-      "_key": "m003w",
-      "text": " video to the drive market and lookalikes.",
-      "marks": []
-     }
-    ]
-   },
-   {
-    "_type": "block",
-    "_key": "m0040",
-    "style": "normal",
-    "listItem": "bullet",
-    "level": 1,
-    "markDefs": [],
-    "children": [
-     {
-      "_type": "span",
-      "_key": "m003y",
       "text": "Booking layer:",
       "marks": [
        "strong"
@@ -4452,7 +4432,7 @@
      },
      {
       "_type": "span",
-      "_key": "m003z",
+      "_key": "m003w",
       "text": " a Sales campaign to people who watched, visited or stayed before, with the offer and a direct way to book.",
       "marks": []
      }
@@ -4460,13 +4440,13 @@
    },
    {
     "_type": "block",
-    "_key": "m0042",
+    "_key": "m003z",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m0041",
+      "_key": "m003y",
       "text": "Start six to eight weeks before the dates you want to fill. That gives the first layer time to build an audience for the second. If the rooms are empty this week, go straight to past guests and the drive market.",
       "marks": []
      }
@@ -4474,13 +4454,13 @@
    },
    {
     "_type": "block",
-    "_key": "m0044",
+    "_key": "m0041",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m0043",
+      "_key": "m0040",
       "text": "Send the Click to the Offer",
       "marks": []
      }
@@ -4488,33 +4468,33 @@
    },
    {
     "_type": "block",
-    "_key": "m0049",
+    "_key": "m0046",
     "style": "normal",
     "markDefs": [
      {
       "_type": "link",
-      "_key": "m0046",
+      "_key": "m0043",
       "href": "/blog/booking-engine-setup-direct-reservations"
      }
     ],
     "children": [
      {
       "_type": "span",
-      "_key": "m0045",
+      "_key": "m0042",
       "text": "Send people to a page with that offer, those dates and live availability, with the promo code already applied if your ",
       "marks": []
      },
      {
       "_type": "span",
-      "_key": "m0047",
+      "_key": "m0044",
       "text": "booking engine",
       "marks": [
-       "m0046"
+       "m0043"
       ]
      },
      {
       "_type": "span",
-      "_key": "m0048",
+      "_key": "m0045",
       "text": " allows it. A homepage makes them start again.",
       "marks": []
      }
@@ -4522,13 +4502,13 @@
    },
    {
     "_type": "block",
-    "_key": "m004b",
+    "_key": "m0048",
     "style": "h2",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m004a",
+      "_key": "m0047",
       "text": "What Should You Spend, and How Do You Measure It?",
       "marks": []
      }
@@ -4536,13 +4516,13 @@
    },
    {
     "_type": "block",
-    "_key": "m004d",
+    "_key": "m004a",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m004c",
+      "_key": "m0049",
       "text": "Start with what a booking may cost you. If your average off-peak booking is worth $400 and an OTA would take 18%, that is $72. An ad campaign that brings direct bookings for less than $72 each is beating the OTA. Set a budget you can keep up for the whole campaign, and start with past guests and website visitors.",
       "marks": []
      }
@@ -4550,34 +4530,48 @@
    },
    {
     "_type": "block",
-    "_key": "m004i",
+    "_key": "m004f",
     "style": "normal",
     "markDefs": [
      {
       "_type": "link",
-      "_key": "m004f",
+      "_key": "m004c",
       "href": "https://ppc.land/learning-phase/"
      }
     ],
     "children": [
      {
       "_type": "span",
-      "_key": "m004e",
-      "text": "Expect results to jump around early on. Meta says an ad set needs ",
+      "_key": "m004b",
+      "text": "Expect results to jump around early on. The usual guidance is that an ad set needs ",
       "marks": []
      },
      {
       "_type": "span",
-      "_key": "m004g",
+      "_key": "m004d",
       "text": "about 50 results in a week",
       "marks": [
-       "m004f"
+       "m004c"
       ]
      },
      {
       "_type": "span",
-      "_key": "m004h",
+      "_key": "m004e",
       "text": " to finish its learning phase, and many small properties will not reach that on bookings alone. Avoid constant changes, keep the number of ad sets low, and judge the campaign over its full run.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m004h",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004g",
+      "text": "Then look at three numbers:",
       "marks": []
      }
     ]
@@ -4586,12 +4580,22 @@
     "_type": "block",
     "_key": "m004k",
     "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
     "markDefs": [],
     "children": [
      {
       "_type": "span",
+      "_key": "m004i",
+      "text": "Cost per direct booking",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
       "_key": "m004j",
-      "text": "Then look at three numbers:",
+      "text": ", against your average OTA commission.",
       "marks": []
      }
     ]
@@ -4607,7 +4611,7 @@
      {
       "_type": "span",
       "_key": "m004l",
-      "text": "Cost per direct booking",
+      "text": "Occupancy on the dates you targeted",
       "marks": [
        "strong"
       ]
@@ -4615,7 +4619,7 @@
      {
       "_type": "span",
       "_key": "m004m",
-      "text": ", against your average OTA commission.",
+      "text": ", against the same dates last year.",
       "marks": []
      }
     ]
@@ -4631,30 +4635,6 @@
      {
       "_type": "span",
       "_key": "m004o",
-      "text": "Occupancy on the dates you targeted",
-      "marks": [
-       "strong"
-      ]
-     },
-     {
-      "_type": "span",
-      "_key": "m004p",
-      "text": ", against the same dates last year.",
-      "marks": []
-     }
-    ]
-   },
-   {
-    "_type": "block",
-    "_key": "m004t",
-    "style": "normal",
-    "listItem": "bullet",
-    "level": 1,
-    "markDefs": [],
-    "children": [
-     {
-      "_type": "span",
-      "_key": "m004r",
       "text": "Bookings from returning guests",
       "marks": [
        "strong"
@@ -4662,7 +4642,7 @@
      },
      {
       "_type": "span",
-      "_key": "m004s",
+      "_key": "m004p",
       "text": ", which tells you whether your guest list is working.",
       "marks": []
      }
@@ -4670,33 +4650,33 @@
    },
    {
     "_type": "block",
-    "_key": "m004y",
+    "_key": "m004v",
     "style": "normal",
     "markDefs": [
      {
       "_type": "link",
-      "_key": "m004v",
+      "_key": "m004s",
       "href": "/blog/measure-hotel-marketing-roi"
      }
     ],
     "children": [
      {
       "_type": "span",
-      "_key": "m004u",
+      "_key": "m004r",
       "text": "If bookings cost less than commission and the gaps are closing, spend more. If not, change the offer before you change the audience. Our ",
       "marks": []
      },
      {
       "_type": "span",
-      "_key": "m004w",
+      "_key": "m004t",
       "text": "ROI guide",
       "marks": [
-       "m004v"
+       "m004s"
       ]
      },
      {
       "_type": "span",
-      "_key": "m004x",
+      "_key": "m004u",
       "text": " covers the tracking behind this.",
       "marks": []
      }
@@ -4704,14 +4684,38 @@
    },
    {
     "_type": "block",
-    "_key": "m0050",
+    "_key": "m004x",
     "style": "h2",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m004z",
+      "_key": "m004w",
       "text": "Common Mistakes With Hotel Meta Ads",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "m0050",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "m004y",
+      "text": "Discounting first.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m004z",
+      "text": " Add value before you cut the rate.",
       "marks": []
      }
     ]
@@ -4727,7 +4731,7 @@
      {
       "_type": "span",
       "_key": "m0051",
-      "text": "Discounting first.",
+      "text": "One advert to everyone.",
       "marks": [
        "strong"
       ]
@@ -4735,7 +4739,7 @@
      {
       "_type": "span",
       "_key": "m0052",
-      "text": " Add value before you cut the rate.",
+      "text": " Match the offer, the audience and the dates.",
       "marks": []
      }
     ]
@@ -4751,7 +4755,7 @@
      {
       "_type": "span",
       "_key": "m0054",
-      "text": "One advert to everyone.",
+      "text": "Boosting posts and calling it a campaign.",
       "marks": [
        "strong"
       ]
@@ -4759,7 +4763,7 @@
      {
       "_type": "span",
       "_key": "m0055",
-      "text": " Match the offer, the audience and the dates.",
+      "text": " Build it in Ads Manager, where you can choose the Sales objective and track bookings.",
       "marks": []
      }
     ]
@@ -4775,7 +4779,7 @@
      {
       "_type": "span",
       "_key": "m0057",
-      "text": "Boosting posts and calling it a campaign.",
+      "text": "Switching off after a quiet first week.",
       "marks": [
        "strong"
       ]
@@ -4783,7 +4787,7 @@
      {
       "_type": "span",
       "_key": "m0058",
-      "text": " Build it in Ads Manager, where you can choose the Sales objective and track bookings.",
+      "text": " Decide the review date before you start.",
       "marks": []
      }
     ]
@@ -4799,30 +4803,6 @@
      {
       "_type": "span",
       "_key": "m005a",
-      "text": "Switching off after a quiet first week.",
-      "marks": [
-       "strong"
-      ]
-     },
-     {
-      "_type": "span",
-      "_key": "m005b",
-      "text": " Decide the review date before you start.",
-      "marks": []
-     }
-    ]
-   },
-   {
-    "_type": "block",
-    "_key": "m005f",
-    "style": "normal",
-    "listItem": "bullet",
-    "level": 1,
-    "markDefs": [],
-    "children": [
-     {
-      "_type": "span",
-      "_key": "m005d",
       "text": "Starting from nothing every year.",
       "marks": [
        "strong"
@@ -4830,7 +4810,7 @@
      },
      {
       "_type": "span",
-      "_key": "m005e",
+      "_key": "m005b",
       "text": " Keep the audiences and results from each season for the next one.",
       "marks": []
      }
@@ -4838,13 +4818,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005h",
+    "_key": "m005e",
     "style": "h2",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005g",
+      "_key": "m005d",
       "text": "Frequently Asked Questions",
       "marks": []
      }
@@ -4852,13 +4832,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005j",
+    "_key": "m005g",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005i",
+      "_key": "m005f",
       "text": "Which Meta campaign objective is best for a small hotel?",
       "marks": []
      }
@@ -4866,13 +4846,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005l",
+    "_key": "m005i",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005k",
+      "_key": "m005h",
       "text": "Sales. Start with one campaign to past guests and recent website visitors, a carousel of rooms and one clear offer. Set your locations tightly and watch the cost per booking.",
       "marks": []
      }
@@ -4880,13 +4860,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005n",
+    "_key": "m005k",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005m",
+      "_key": "m005j",
       "text": "What ad format works best for hotels on Meta?",
       "marks": []
      }
@@ -4894,13 +4874,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005p",
+    "_key": "m005m",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005o",
+      "_key": "m005l",
       "text": "It depends on the objective. Short vertical video suits awareness. Carousels suit Traffic and Sales, because guests can look through rooms and rates.",
       "marks": []
      }
@@ -4908,13 +4888,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005r",
+    "_key": "m005o",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005q",
+      "_key": "m005n",
       "text": "How many different ads should each campaign have?",
       "marks": []
      }
@@ -4922,13 +4902,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005t",
+    "_key": "m005q",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005s",
+      "_key": "m005p",
       "text": "Enough that Meta can compare real alternatives: a room carousel, a short video and a guest review, for example. Small changes to the same picture do not count. Replace an ad when its cost per booking starts to climb.",
       "marks": []
      }
@@ -4936,13 +4916,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005v",
+    "_key": "m005s",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005u",
+      "_key": "m005r",
       "text": "How far ahead should off-peak campaigns start?",
       "marks": []
      }
@@ -4950,13 +4930,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005x",
+    "_key": "m005u",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005w",
+      "_key": "m005t",
       "text": "Six to eight weeks before the dates you need to fill.",
       "marks": []
      }
@@ -4964,13 +4944,13 @@
    },
    {
     "_type": "block",
-    "_key": "m005z",
+    "_key": "m005w",
     "style": "h3",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m005y",
+      "_key": "m005v",
       "text": "Do Meta ads cheapen a luxury lodge?",
       "marks": []
      }
@@ -4978,13 +4958,13 @@
    },
    {
     "_type": "block",
-    "_key": "m0061",
+    "_key": "m005y",
     "style": "normal",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m0060",
+      "_key": "m005x",
       "text": "Not if the ad matches the property. Sell privacy, space and extras, and leave the headline rate alone.",
       "marks": []
      }
@@ -4992,13 +4972,13 @@
    },
    {
     "_type": "block",
-    "_key": "m0063",
+    "_key": "m0060",
     "style": "h2",
     "markDefs": [],
     "children": [
      {
       "_type": "span",
-      "_key": "m0062",
+      "_key": "m005z",
       "text": "Pick One Gap in Your Calendar",
       "marks": []
      }
@@ -5006,31 +4986,45 @@
    },
    {
     "_type": "block",
-    "_key": "m006b",
+    "_key": "m0068",
     "style": "normal",
     "markDefs": [
      {
       "_type": "link",
-      "_key": "m0065",
+      "_key": "m0062",
       "href": "/services/meta-ads"
      },
      {
       "_type": "link",
-      "_key": "m0068",
+      "_key": "m0065",
       "href": "/contact"
      }
     ],
     "children": [
      {
       "_type": "span",
-      "_key": "m0064",
+      "_key": "m0061",
       "text": "Choose the quiet weeks that hurt most, build one offer for them, and show it to past guests first. If you would like it done for you, our ",
       "marks": []
      },
      {
       "_type": "span",
-      "_key": "m0066",
+      "_key": "m0063",
       "text": "Meta Ads service",
+      "marks": [
+       "m0062"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "m0064",
+      "text": " is built for hospitality businesses. ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "m0066",
+      "text": "Book a discovery call",
       "marks": [
        "m0065"
       ]
@@ -5038,20 +5032,6 @@
      {
       "_type": "span",
       "_key": "m0067",
-      "text": " is built for hospitality businesses. ",
-      "marks": []
-     },
-     {
-      "_type": "span",
-      "_key": "m0069",
-      "text": "Book a discovery call",
-      "marks": [
-       "m0068"
-      ]
-     },
-     {
-      "_type": "span",
-      "_key": "m006a",
       "text": " and bring your occupancy calendar.",
       "marks": []
      }
