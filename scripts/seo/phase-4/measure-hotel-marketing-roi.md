@@ -57,7 +57,7 @@ Then make a test booking on your phone and check that it appears, once, with the
 
 ### Check Your South African Booking Engine First
 
-NightsBridge, RoomRaccoon, Semper, Little Hotelier, Exely and Profitroom do not all handle tracking the same way. Ask your supplier three questions:
+Before you set anything up, find out what your own booking engine allows. Ask your supplier three questions:
 
 - Can we add our own Google and Meta tags?
 - Does the confirmation page send the booking value and currency?

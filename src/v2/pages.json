@@ -16,7 +16,7 @@
   "faqs": [
    [
     "Is this different from SEO?",
-    "It builds on SEO and adds the layers most SEO skips: AI crawler access, Bing and Apple listings, and content written so an assistant can quote it."
+    "Mostly not. Google says that optimising for its AI search is still SEO. This service covers the parts that are easy to miss: whether AI search crawlers can read your site, your Bing and Apple listings, and whether your pages state the facts guests ask about."
    ],
    [
     "Can you guarantee ChatGPT will recommend us?",
@@ -342,7 +342,7 @@
    ],
    [
     "Is this the same as being found by ChatGPT and other assistants?",
-    "Related but not identical. Assistants assemble answers from published pages and consistent entity details, so the same groundwork helps, but being cited in AI answers also depends on structured content and whether your site permits those crawlers at all."
+    "Related but not identical. Assistants assemble answers from published pages and consistent entity details, so the same groundwork helps, but being cited in AI answers also depends on whether your pages state the facts guests ask about, and whether your site permits those crawlers at all."
    ]
   ]
  },
