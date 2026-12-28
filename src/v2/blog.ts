@@ -145,7 +145,7 @@ export function categoryHtml(cat: (typeof blogCategories)[number], posts: RmaPos
 /* ---------- the author ---------- */
 export function authorHtml(posts: RmaPost[]) {
   const [linkedin, instagram] = AUTHOR.sameAs;
-  const photo = AUTHOR.photo ? `<img class="author-pic" src="${AUTHOR.photo}" alt="${AUTHOR.photoAlt}" width="640" height="640">` : "";
+  const photo = `<img class="author-pic" src="${AUTHOR.photo}" alt="${AUTHOR.photoAlt}" width="640" height="640">`;
   return `<section class="page-head"><div class="wrap">
     <a class="crumb" href="/about">About</a>
     <div class="eyebrow">Author</div>
@@ -306,7 +306,7 @@ export function postHtml(post: any, all: RmaPost[], built: ReturnType<typeof art
     <a class="crumb" href="/blog">All articles</a>
     <div class="eyebrow" id="poMeta"><time datetime="${esc(post.publishedAt)}">${me.date}</time> &middot; ${catHtml}</div>
     <h1 class="long" id="poTitle">${me.title}</h1>
-    <p class="po-by">By <a href="${AUTHOR.path}" rel="author">${AUTHOR.name}</a>, founder of Revolution Media</p>
+    <p class="po-by"><img src="${AUTHOR.photo}" alt="${AUTHOR.photoAlt}" width="44" height="44"><span>By <a href="${AUTHOR.path}" rel="author">${AUTHOR.name}</a>, founder of Revolution Media</span></p>
   </div></section>
   <section class="band po"><div class="wrap po-grid">
     <aside class="po-side">

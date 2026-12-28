@@ -1403,7 +1403,8 @@ a.addr { text-decoration: underline; text-decoration-thickness: 1px; text-underl
 .nap b { color: var(--soft); font-weight: 600; }
 .nap a, .foot .soc a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .foot .soc { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; }
-.po-by { color: var(--g600); font-size: 16px; }
+.po-by { display: flex; align-items: center; gap: 12px; color: var(--g600); font-size: 16px; }
+.po-by img { width: 44px; height: 44px; border-radius: 50%; }
 .po-by a { color: var(--black); font-weight: 600; text-underline-offset: 3px; text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
 .author-pic { width: min(100%, 320px); height: auto; aspect-ratio: 1; border-radius: 12px; margin-top: 28px; display: block; }
 .story .txt a { color: var(--black); font-weight: 600; text-underline-offset: 3px; }

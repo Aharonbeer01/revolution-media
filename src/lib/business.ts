@@ -13,7 +13,7 @@ export const BUSINESS = {
   region: "Gauteng",
   postalCode: "2192",
   country: "South Africa",
-  email: "aharon@revolutionmedia.agency",
+  email: "info@revolutionmedia.agency",
   phone: "+27 68 816 1597",
   phoneHref: "tel:+27688161597",
   whatsappHref: "https://wa.me/27688161597",
@@ -26,8 +26,7 @@ export const AUTHOR = {
   name: "Aharon Beer",
   role: "Founder of Revolution Media Agency",
   path: "/about/aharon-beer",
-  // Set to "/images/aharon-beer.jpg" once the square, compressed photo is in public/images.
-  photo: null as string | null,
+  photo: "/images/aharon-beer.webp",
   photoAlt: "Aharon Beer, founder of Revolution Media",
   sameAs: [SOCIAL_LINKS.linkedin, SOCIAL_LINKS.instagram],
 } as const;
@@ -39,5 +38,5 @@ export const personSchema = {
   jobTitle: "Founder",
   url: `${SITE_URL}${AUTHOR.path}`,
   sameAs: [...AUTHOR.sameAs],
-  ...(AUTHOR.photo && { image: `${SITE_URL}${AUTHOR.photo}` }),
+  image: `${SITE_URL}${AUTHOR.photo}`,
 };
