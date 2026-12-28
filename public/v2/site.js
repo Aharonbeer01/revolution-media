@@ -622,8 +622,6 @@
   /* ---------- service pages, blog and articles ---------- */
   function rtOf(sl) { return RT[sl] || 0; }
   function postRow(x) { var rt = rtOf(x.slug); return "<li><a href='#" + x.slug + "'><span class='meta'><span>" + x.date + "</span><span>" + x.cat + "</span>" + (rt ? "<span class='rt'>" + rt + " min read</span>" : "") + "</span><span class='t'>" + x.title + "</span><span class='d'>" + x.excerpt + "</span></a></li>"; }
-  $("homePosts").innerHTML = DATA.posts.slice(0, 3).map(postRow).join("");
-  var KEY = { "marketing-strategy": /ROI|Direct Booking Strategy/, "google-ads": /Google Ads/, "meta-ads": /Meta Ads/, "tiktok-ads": /TikTok/, "social-media-management": /Social Media Strategy|Instagram/, "content-creation": /Content Creation|Filming/, "photography": /Filming|Content Creation/, "copywriting": /Content Marketing|ChatGPT/, "seo-google-business-profile": /ChatGPT|Beyond Google/, "ai-search": /ChatGPT|Beyond Google/, "booking-tracking": /ROI|Booking Engine/, "email-marketing": /Email|Direct Booking Strategy/ };
   function renderService(slug) {
     var x = SV[slug], idx = DATA.services.indexOf(x), n = DATA.services.length;
     $("svName").textContent = x.name; $("svHero").innerHTML = x.hero; $("svSub").innerHTML = x.sub;
@@ -636,10 +634,7 @@
     $("svJr").innerHTML = JN.map(function (n, j) { var on = STAGES[j].svc.some(function (q) { return q[0] === x.name; }); return "<li class='" + (on ? "" : "") + "' style='--i:" + j + "' data-on='" + on + "'>" + n + "</li>"; }).join("");
     setTimeout(function () { [].forEach.call($("svJr").children, function (li) { if (li.dataset.on === "true") li.classList.add("on"); }); }, 60);
     accordion($("svFaq"), x.faq, 0);
-    var posts = DATA.posts.filter(function (q) { return KEY[slug].test(q.title); }).slice(0, 2);
-    var rows = posts.map(function (q) { return "<a href='#" + q.slug + "'><span class='k'>Guide</span><span class='t'>" + q.title + "</span><span class='d'>" + q.excerpt + "</span></a>"; });
-    for (var k = 1; k <= 3; k++) { var o = DATA.services[(idx + k) % n], d = SERVICES[(idx + k) % n][1]; rows.push("<a href='#" + o.slug + "'><span class='k'>Service</span><span class='t'>" + o.name + "</span><span class='d'>" + d + "</span></a>"); }
-    $("svRel").innerHTML = rows.join("");
+    // Related guides and services come from the server (src/v2/guide-picks.json).
   }
   var CATS = ["All"]; DATA.posts.forEach(function (x) { if (CATS.indexOf(x.cat) < 0) CATS.push(x.cat); });
   var blogCat = "All";
@@ -674,14 +669,14 @@
   };
   var PATHS = [
     ["Cut what you pay OTAs", "For properties where most bookings arrive through Booking.com, Expedia or Airbnb.", [
-      ["post-ota-dependency-the-hidden-risk-facing-south-african-lodg", "Why a high OTA share is a business risk, not just a cost."],
       ["post-how-to-reduce-ota-commissions-the-real-maths-behind-15-to", "What commission really costs a year, and seven levers that move it."],
       ["post-the-complete-direct-booking-strategy-for-lodges-and-bout", "The full system for winning bookings direct."],
-      ["post-how-to-set-up-a-booking-engine-that-drives-more-direct-r", "Make sure the last click actually converts."]], "ota-calculator", "Work out your own commission bill"],
+      ["post-how-to-set-up-a-booking-engine-that-drives-more-direct-r", "Make sure the last click actually converts."],
+      ["post-the-best-pms-for-independent-boutique-hotels-and-how-to", "Keep rates and availability in step across every channel."]], "ota-calculator", "Work out your own commission bill"],
     ["Fill the quiet months", "For seasonal properties with midweek gaps or a low season they dread.", [
-      ["post-meta-ads-for-hotels-how-to-fill-empty-rooms-in-off-peak", "Create demand for dates nobody was searching for."],
+      ["post-meta-ads-for-hotels-every-campaign-objective-and-the-cre", "Create demand for dates nobody was searching for."],
       ["post-the-festive-season-playbook-fill-your-december-calendar", "Plan peak season early enough to protect the rate."],
-      ["post-google-ads-for-hotels-the-complete-2026-guide", "Capture travellers who are already looking."],
+      ["post-every-google-ads-campaign-type-explained-and-rated-for-h", "Capture travellers who are already looking."],
       ["post-email-marketing-for-hotels-build-loyalty-and-drive-repea", "Bring past guests back when you need them most."]], "meta-ads", "See how we run off-peak campaigns"],
     ["Prove what marketing returns", "For owners who want to know which spend is working before adding more.", [
       ["post-the-8-point-hotel-digital-marketing-audit-run-it-yoursel", "Find the gaps in an afternoon."],
@@ -709,7 +704,6 @@
   }
   $("pathTabs").addEventListener("click", function (e) { var t = e.target.closest("button"); if (!t) return; pathSel = +t.dataset.i; renderPaths(true); var nb = $("pathTabs").querySelector("[data-i='" + pathSel + "']"); if (nb) nb.focus(); });
   renderPaths(false);
-  $("homePosts").innerHTML = DATA.posts.slice(0, 3).map(postRow).join("");
   var poIO = null, poHeads = [], poWords = 0;
   function buildArticle(raw) {
     var box = document.createElement("div"); box.innerHTML = raw;

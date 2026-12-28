@@ -29,11 +29,11 @@ export const blogCategories: BlogCategory[] = [
     name: "Paid Media & Search",
     slug: "paid-media-search",
     intro:
-      "Google, Meta, TikTok, and local search put your property in front of travellers at the exact moment they are choosing, provided the right campaigns are funded in the right order. Start with our complete Google Ads guide for hotels, then use the campaign type comparisons and search-visibility guides to build accounts that report in bookings, not clicks.",
+      "Google, Meta, TikTok, and local search put your property in front of travellers at the exact moment they are choosing, provided the right campaigns are funded in the right order. Start with our guide to every Google Ads campaign type for hotels, then use the Meta ads and search-visibility guides to build accounts that report in bookings, not clicks.",
     metaDescription:
       "Get more from your hotel's ad budget, with practical guides to Google Ads, Meta ads and local search that explain what to fund, test and leave alone.",
-    pillarSlug: "google-ads-for-hotels-guide-2026",
-    pillarPhrase: "complete Google Ads guide for hotels",
+    pillarSlug: "google-ads-campaign-types-hotels",
+    pillarPhrase: "guide to every Google Ads campaign type for hotels",
   },
   {
     name: "Social & Content",

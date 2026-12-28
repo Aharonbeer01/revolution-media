@@ -3,10 +3,14 @@ import { notFound } from "next/navigation";
 import { services } from "@/lib/services";
 import { View } from "@/v2/View";
 import { page, hasPage, describe, faqSchema, breadcrumbs, JsonLd } from "@/v2/meta";
+import { getPosts, withGuides } from "@/v2/blog";
 import routes from "@/v2/routes.json";
 import { SITE_URL } from "@/lib/constants";
 import { AREA_SERVED } from "@/lib/business";
 import { pageMeta } from "@/lib/page-seo";
+
+// The guides in "Related" come from Sanity; refresh them hourly.
+export const revalidate = 3600;
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -59,7 +63,7 @@ export default async function ServicePage({ params }: PageProps) {
       <JsonLd data={service} />
       <JsonLd data={faqSchema(p.faqs)} />
       <JsonLd data={breadcrumbs(["Services", "/services"], [p.name || title, `/services/${slug}`])} />
-      <View view={p.view} html={p.html} pageKey={slug} />
+      <View view={p.view} html={withGuides(p.html, slug, await getPosts())} pageKey={slug} />
     </>
   );
 }

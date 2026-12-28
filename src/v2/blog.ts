@@ -11,6 +11,7 @@ import { blogCategories } from "@/lib/blog-categories";
 import { AUTHOR } from "@/lib/business";
 import routes from "./routes.json";
 import data from "./blog-data.json";
+import picks from "./guide-picks.json";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -61,6 +62,30 @@ export const postsJson = (posts: RmaPost[]) => JSON.stringify(posts).replace(/</
 
 export function postRow(x: RmaPost) {
   return `<li><a href="${x.path}"><span class="meta"><span>${x.date}</span><span>${x.cat}</span>${x.rt ? `<span class="rt">${x.rt} min read</span>` : ""}</span><span class="t">${x.title}</span><span class="d">${x.excerpt}</span></a></li>`;
+}
+
+/* ---------- hand-picked guides (guide-picks.json) ---------- */
+const RETIRING = new Set(picks.retiring.map((s) => `/blog/${s}`));
+/** The chosen posts in order, skipping any that are not published. */
+const pick = (posts: RmaPost[], slugs: string[] = []) =>
+  slugs.map((s) => posts.find((p) => p.path === `/blog/${s}`)).filter((p): p is RmaPost => !!p);
+
+/** Homepage "From the blog": the picks, topped up with the newest posts. */
+export function homePosts(posts: RmaPost[]) {
+  const chosen = pick(posts, picks.home);
+  return chosen.concat(posts.filter((p) => !chosen.includes(p) && !RETIRING.has(p.path))).slice(0, 3);
+}
+
+/** Puts a service page's matching guides in its "Related" list, ahead of the services. */
+export function withGuides(html: string, service: string, posts: RmaPost[]) {
+  const guides = pick(posts, (picks.services as Record<string, string[]>)[service]);
+  if (!guides.length) return html;
+  const rows = guides
+    .map((g) => `<a href="${g.path}"><span class="k">Guide</span><span class="t">${g.title}</span><span class="d">${g.excerpt}</span></a>`)
+    .join("");
+  return html.replace(/(<div class="rel" id="svRel">)([\s\S]*?)(<\/div>)/, (_, open, old, close) =>
+    open + rows + old.replace(/<a href="\/blog\/[\s\S]*?<\/a>/g, "") + close,
+  );
 }
 
 const arrow = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"></path></svg>`;
@@ -298,8 +323,9 @@ export function postHtml(post: any, all: RmaPost[], built: ReturnType<typeof art
     `<span class="k" style="padding-top:18px">Put this to work</span>` +
     cta.map((c) => `<a href="${path(c[0])}"><span class="k">${c[1]}</span><span class="t">${c[2]}</span><span class="d">${c[3]}</span><span class="ar" aria-hidden="true">&rarr;</span></a>`).join("") +
     `<a href="/contact"><span class="k">Talk to us</span><span class="t">Book a free 30-minute discovery call</span><span class="d">We look at your property and tell you where the quickest wins are.</span><span class="ar" aria-hidden="true">&rarr;</span></a>`;
-  let more = all.filter((q) => q.cat === me.cat && q.path !== me.path).slice(0, 3);
-  if (more.length < 3) more = more.concat(all.filter((q) => q.cat !== me.cat).slice(0, 3 - more.length));
+  const others = all.filter((q) => q.path !== me.path && !RETIRING.has(q.path));
+  let more = others.filter((q) => q.cat === me.cat).slice(0, 3);
+  if (more.length < 3) more = more.concat(others.filter((q) => q.cat !== me.cat).slice(0, 3 - more.length));
   const toc = tocHtml(built.toc);
   const catHtml = catSlug ? `<a href="/blog/category/${catSlug}">${me.cat}</a>` : me.cat;
   return `<section class="page-head"><div class="wrap">

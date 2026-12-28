@@ -38,3 +38,9 @@ Then `npm run build` and check the pages. Do not edit the generated files by han
   /blog, the hero film and the calculator platforms. Put these in the mockup and build.py
   before running build.py again, or they will be lost.
 - Forms show a preview notice and send nothing until the inbox is confirmed.
+
+## Hand-picked guides
+
+`src/v2/guide-picks.json` chooses the homepage "From the blog" posts and the guides on each service page. The server fills them in from Sanity and site.js leaves them alone. Reading paths live in both `src/v2/blog-data.json` and `PATHS` in site.js; change them together.
+
+`scripts/seo/phase-2-links.json` holds link edits for post bodies that are not in Sanity yet. They only show locally with `PREVIEW_LINK_EDITS=1` (`src/lib/link-edits.ts`).
