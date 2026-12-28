@@ -1408,3 +1408,4 @@ a.addr { text-decoration: underline; text-decoration-thickness: 1px; text-underl
 .po-by a { color: var(--black); font-weight: 600; text-underline-offset: 3px; text-decoration-color: var(--gold); text-decoration-thickness: 2px; }
 .author-pic { width: min(100%, 320px); height: auto; aspect-ratio: 1; border-radius: 12px; margin-top: 28px; display: block; }
 .story .txt a { color: var(--black); font-weight: 600; text-underline-offset: 3px; }
+.story .txt { align-content: start; }
