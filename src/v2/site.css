@@ -273,6 +273,13 @@ h1 { font-size: clamp(42px, 1.4rem + 4.2vw, 76px); font-weight: 700; line-height
 .opts button { border: 1px solid var(--g200); background: var(--white); color: var(--black-deep); border-radius: 8px; padding: 10px 14px; font-size: 15px; font-weight: 600; cursor: pointer; font-variant-numeric: tabular-nums; }
 .opts button:hover { border-color: var(--black); }
 .opts button[aria-pressed="true"] { background: var(--black); border-color: var(--black); color: var(--soft); }
+.opts.days { display: grid; grid-template-columns: repeat(auto-fill, minmax(126px, 1fr)); }
+.opts.days button { padding: 11px 4px; font-size: 13.5px; white-space: nowrap; }
+.opts.days .sk { height: 42px; border-radius: 8px; background: var(--g200); opacity: .45; }
+.bk-fb { display: none; }
+#resvForm.failed > :not(h3):not(.bk-fb) { display: none; }
+#resvForm.failed .bk-fb { display: block; }
+.resv .err a { color: inherit; text-decoration: underline; }
 .resv .fld { display: grid; gap: 10px; }
 .resv select { height: 48px; border: 1px solid var(--g200); border-radius: 4px; background: var(--white); color: var(--black); padding: 0 12px; font-size: 16px; }
 .agenda { display: grid; gap: 8px; border-top: 1px solid var(--g200); padding-top: 18px; }
