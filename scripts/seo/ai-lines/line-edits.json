@@ -1,0 +1,41 @@
+{
+ "content-marketing-hotels-attract-guests": [
+  {
+   "key": "34f174f2df9a",
+   "find": "the assistants disproportionately cite content that answers questions directly, carries structure, and comes from a source with genuine local authority",
+   "replace": "those pages have to state the answer clearly before anyone can repeat it"
+  },
+  {
+   "key": "34f174f2df9a",
+   "find": "A lodge's guide to its own valley, written properly, routinely outranks and out-cites a content farm",
+   "replace": "A lodge can write a guide to its own valley that nobody else can"
+  },
+  {
+   "key": "fa678618f656",
+   "find": "Structure it for citation, not just reading: clear question-based headings, a direct answer opening each section, and tables for the practical facts (distances, seasons, transfer times), because structured facts are what search engines and assistants extract",
+   "replace": "Make it easy to use: clear headings, the answer first in each section, and tables for distances, seasons and transfer times"
+  },
+  {
+   "key": "f5f8ee73fbee",
+   "find": "the win now comes from the clear question-and-answer structure on the page itself, which search engines and AI assistants can lift directly",
+   "replace": "the value is in the answer itself: a guest finds it quickly, and so can a search engine or an AI assistant"
+  },
+  {
+   "key": "322672308597",
+   "find": " applied to your destination, and it is the least competitive high-value content a property can publish right now.",
+   "replace": " applied to your destination."
+  },
+  {
+   "key": "265c89d65701",
+   "find": "the properties publishing structured, authoritative destination content are the ones the assistants name",
+   "replace": "a property that publishes accurate facts about its area gives them something to work from"
+  }
+ ],
+ "hotel-content-creation-drives-bookings": [
+  {
+   "key": "7t2l8tm5z",
+   "find": "it is precisely the material AI assistants and search engines cite when someone asks what to do in your region",
+   "replace": "it answers what people ask search engines and AI assistants about your region"
+  }
+ ]
+}
