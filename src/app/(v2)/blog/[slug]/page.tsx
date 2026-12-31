@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { sanityClient } from "@/sanity/client";
 import { POST_BY_SLUG_QUERY, ALL_POST_SLUGS_QUERY } from "@/sanity/queries";
-import { previewMerge } from "@/lib/merge-preview";
 import { urlFor } from "@/sanity/image";
 import { View } from "@/v2/View";
 import { breadcrumbs, faqSchema, JsonLd } from "@/v2/meta";
@@ -24,7 +23,7 @@ export async function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
 }
 
-const getPost = async (slug: string): Promise<any> => previewMerge(await sanityClient.fetch(POST_BY_SLUG_QUERY, { slug }));
+const getPost = (slug: string): Promise<any> => sanityClient.fetch(POST_BY_SLUG_QUERY, { slug });
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;

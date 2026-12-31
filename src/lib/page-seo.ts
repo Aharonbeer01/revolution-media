@@ -16,7 +16,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Hotel Digital Marketing Agency | Revolution Media",
     description:
       "Win more direct bookings and pay less OTA commission. Digital marketing for independent hotels, lodges and guest houses in South Africa and worldwide.",
-    updated: "2026-12-28",
+    updated: "2026-12-31",
   },
   "/about": {
     title: "About Our Hospitality Marketing Agency | Revolution Media",
@@ -46,7 +46,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Google Ads for Hotels and Lodges | Revolution Media",
     description:
       "Reach travellers while they are searching for a place to stay. We plan and run Google Ads for hotels and lodges that turn searches into direct bookings.",
-    updated: "2026-12-16",
+    updated: "2026-12-31",
   },
   "/services/meta-ads": {
     title: "Meta Ads for Hotels and Lodges | Revolution Media",
@@ -88,19 +88,19 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Hotel SEO and Google Business Profile | Revolution Media",
     description:
       "Help travellers find you when they search for a place to stay nearby. We improve your hotel's SEO and Google Business Profile to earn direct enquiries.",
-    updated: "2026-12-16",
+    updated: "2026-12-31",
   },
   "/services/ai-search": {
     title: "AI Search Optimisation for Hotels | Revolution Media",
     description:
       "Travellers now ask ChatGPT, Gemini and Claude where to stay. We make sure your property can be found, read and recommended when AI assistants answer.",
-    updated: "2026-12-16",
+    updated: "2026-12-31",
   },
   "/services/booking-tracking": {
     title: "Hotel Booking Tracking and Reporting | Revolution Media",
     description:
       "Know which search, ad or post produced each booking. We connect tracking to your booking engine and show the results live in your own dashboard.",
-    updated: "2026-12-16",
+    updated: "2026-12-31",
   },
   "/services/email-marketing": {
     title: "Hotel Email Marketing Services | Revolution Media",
