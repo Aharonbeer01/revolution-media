@@ -16,7 +16,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Hotel Digital Marketing Agency | Revolution Media",
     description:
       "Win more direct bookings and pay less OTA commission. Digital marketing for independent hotels, lodges and guest houses in South Africa and worldwide.",
-    updated: "2026-12-31",
+    updated: "2027-01-01",
   },
   "/about": {
     title: "About Our Hospitality Marketing Agency | Revolution Media",
@@ -34,7 +34,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Hotel Marketing Services | Revolution Media",
     description:
       "See every hotel marketing service we offer, from booking tracking and AI search to paid ads, SEO, social media and email, built to win direct bookings.",
-    updated: "2026-12-16",
+    updated: "2027-01-01",
   },
   "/services/marketing-strategy": {
     title: "Hotel Marketing Strategy Services | Revolution Media",
@@ -136,7 +136,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Hotel Marketing Packages | Revolution Media",
     description:
       "Compare monthly marketing packages for hotels, lodges and guest houses. Each one starts with booking tracking, search listings and a live dashboard.",
-    updated: "2026-12-16",
+    updated: "2027-01-01",
   },
   "/tools/ota-commission-calculator": {
     title: "OTA Commission Calculator for Hotels (Free)",
