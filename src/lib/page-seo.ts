@@ -46,7 +46,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Google Ads for Hotels and Lodges | Revolution Media",
     description:
       "Reach travellers while they are searching for a place to stay. We plan and run Google Ads for hotels and lodges that turn searches into direct bookings.",
-    updated: "2026-12-31",
+    updated: "2027-01-01",
   },
   "/services/meta-ads": {
     title: "Meta Ads for Hotels and Lodges | Revolution Media",
@@ -88,7 +88,7 @@ export const PAGE_SEO: Record<string, PageSeo> = {
     title: "Hotel SEO and Google Business Profile | Revolution Media",
     description:
       "Help travellers find you when they search for a place to stay nearby. We improve your hotel's SEO and Google Business Profile to earn direct enquiries.",
-    updated: "2026-12-31",
+    updated: "2027-01-01",
   },
   "/services/ai-search": {
     title: "AI Search Optimisation for Hotels | Revolution Media",

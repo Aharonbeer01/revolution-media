@@ -1,11 +1,11 @@
 // Publishes the approved AI line edits (ai-lines/line-edits.json). Small rewording, so post dates stay as they are.
 // Dry run by default; --publish writes. --rollback puts back the saved posts instead.
-// Run: node scripts/seo/publish-ai-lines.mjs <backup-file> [--rollback] [--publish]
+// Run: node scripts/seo/publish-ai-lines.mjs <backup-file> [--edits=./statements/line-edits.json] [--rollback] [--publish]
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { createClient } from "@sanity/client";
 
 const read = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url), "utf8"));
-const edits = read("./ai-lines/line-edits.json");
+const edits = read(process.argv.find((a) => a.startsWith("--edits="))?.slice(8) ?? "./ai-lines/line-edits.json");
 const [backup] = process.argv.slice(2);
 if (!backup || backup.startsWith("--")) throw new Error("give a backup file first");
 const rollback = process.argv.includes("--rollback");

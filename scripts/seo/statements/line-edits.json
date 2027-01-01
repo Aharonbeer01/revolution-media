@@ -1,0 +1,23 @@
+{
+ "best-digital-marketing-agencies-hotels-2026": [
+  {
+   "key": "m002s",
+   "find": " you need PR, booking software or CRM software, or you are a large chain. We do not offer those. ",
+   "replace": " you need PR, a booking engine or a hotel CRM, or if you're a large chain. We work with independent properties and don't offer those. "
+  }
+ ],
+ "best-pms-independent-boutique-hotels": [
+  {
+   "key": "m0002",
+   "find": "and no vendor paid to be here.",
+   "replace": "and no vendor paid to be here. We've set up booking tracking on several of them for clients. The details below come from the vendors, checked on 28 December 2026."
+  }
+ ],
+ "measure-hotel-marketing-roi": [
+  {
+   "key": "m0016",
+   "find": "the average across our own clients is 8.5x.",
+   "replace": "the average return on ad spend across our own clients is 8.5x (tracked booking revenue divided by ad spend, not including our fees)."
+  }
+ ]
+}
