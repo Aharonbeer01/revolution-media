@@ -139,6 +139,9 @@ h1 { font-size: clamp(42px, 1.4rem + 4.2vw, 76px); font-weight: 700; line-height
 .ctl .unit { color: var(--g600); font-weight: 600; font-size: 18px; }
 .step { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--g200); background: var(--white); color: var(--black); font-size: 18px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding: 0 0 2px; }
 .step:hover { border-color: var(--black); }
+/* Phones: keep every plus and minus button inside its box without making the buttons smaller. */
+@media (max-width: 430px) { .bar .field { padding-inline: 12px; } .bar .ctl { gap: 4px; } .bar .ctl .val { font-size: 20px; } .bar .ctl .unit { font-size: 15px; } }
+@media (max-width: 340px) { .bar { grid-template-columns: minmax(0, 1fr); } }
 .total { grid-column: 1 / -1; padding: 18px 20px 16px; background: var(--black-deep); color: var(--soft); display: grid; gap: 6px; align-content: center; }
 @media (min-width: 720px) { .total { grid-column: auto; } }
 @media (min-width: 1100px) { .field { border-bottom: 0; } }
@@ -632,7 +635,10 @@ h2 { letter-spacing: -.03em; }
 /* opening curtain: lifts by itself even if script never runs */
 
 /* guest journey holds still while the page scrolls through its four steps */
-.pinned { padding-block: 0; height: 330vh; }
+/* Scroll-in-place services section: wide, tall screens only. The saved page carries the class everywhere, so these
+   conditions must match pinSetup() in site.js. */
+@media (min-width: 960px) and (min-height: 760px) and (prefers-reduced-motion: no-preference) {
+.pinned { padding-block: 0; height: 230vh; }
 .pinned > .wrap { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-top: 76px; padding-bottom: 20px; }
 .pinned .head { margin-bottom: 26px; gap: 14px; }
 .pinned .panel { min-height: 0; margin-top: 18px; height: 330px; }
@@ -640,6 +646,7 @@ h2 { letter-spacing: -.03em; }
 .pinned .stage { position: relative; }
 .pinned .stage::after { content: ""; position: absolute; left: 0; top: -2px; height: 2px; width: 100%; background: var(--black); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
 @media (max-height: 900px) { .pinned .head .sub { display: none; } }
+}
 
 /* case study: drag from the day we started to today */
 .flip .wins i { transition-delay: 0s; transition-duration: 260ms; }
@@ -1354,7 +1361,6 @@ html:not([data-view="post"]) .top .prog { display: none; }
 /* restraint pass two: fewer things moving at once */
 .grain { display: none; }
 .live { display: none; }
-.pinned { height: 230vh; }
 /* the commission pill sits small in the corner above WhatsApp, not across the content */
 @media (min-width: 641px) {
   .pill { left: auto; right: calc(20px + env(safe-area-inset-right, 0px)); bottom: calc(84px + env(safe-area-inset-bottom, 0px)); transform: translateY(calc(100% + 140px + env(safe-area-inset-bottom, 0px))); gap: 12px; padding: 6px 6px 6px 16px; font-size: 13px; }
