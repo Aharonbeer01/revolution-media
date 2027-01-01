@@ -22,6 +22,13 @@ export default async function HomePage() {
     <>
       <link rel="stylesheet" href={FILM_CSS} precedence="default" />
       <View view="home" html={html} />
+      {/* Follows the visitor down this page only: the calculator it quotes is here. */}
+      <div
+        style={{ display: "contents" }}
+        dangerouslySetInnerHTML={{
+          __html: `<div class="pill" id="pill"><span><b id="pillFig">$98,600</b><i> a year to OTAs</i><small>Example from the calculator above</small></span><a class="btn btn-primary btn-sm" href="#book" data-scroll="book">Book a discovery call</a></div>`,
+        }}
+      />
       <script src={FILM_JS} defer />
       <script src={FILM_UI} defer />
     </>

@@ -42,6 +42,7 @@ export async function POST(request: NextRequest) {
     if ("error" in booking) return NextResponse.json({ error: booking.error, days: bookingDays() }, { status: 409 });
     const when = `${booking.day.long}, ${time} (Johannesburg time)`;
     const timezone = str(b.timezone, 60);
+    const note = str(b.note, 600);
     const problems = Array.isArray(b.problems) ? b.problems.map((p: unknown) => str(p, 120)).filter(Boolean).slice(0, 6) : [];
 
     const sent = await sendNotificationEmail({
@@ -57,6 +58,7 @@ export async function POST(request: NextRequest) {
         `Property: ${str(b.propertyName) || "Not given"}`,
         `Property type: ${str(b.propertyType, 60) || "Not given"}`,
         "",
+        ...(note ? ["What they would like to cover:", note, ""] : []),
         "Problems they ticked:",
         ...(problems.length ? problems.map((p: string) => `  - ${p}`) : ["  - None"]),
         "",

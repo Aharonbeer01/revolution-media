@@ -25,8 +25,11 @@
   function work(rooms, rate, occ, ota, comm, move) {
     var revenue = rooms * rate * (occ / 100) * 365;
     var commission = revenue * (ota / 100) * (comm / 100);
-    var kept = commission * (move / 100);
-    return { revenue: revenue, commission: commission, kept: kept, after: commission - kept };
+    /* Shown to the nearest 100. What is kept is the difference between the two rounded figures, so the three always add up. */
+    var exact = commission;
+    commission = r100(commission);
+    var after = r100(revenue * (ota / 100) * (comm / 100) * (1 - move / 100));
+    return { revenue: revenue, commission: commission, kept: commission - after, after: after, exact: exact };
   }
   var r100 = function (n) { return Math.round(n / 100) * 100; };
 
@@ -234,7 +237,7 @@
   function update(instant) {
     var rooms = num("rooms", 1, 999), rate = num("rate", 0, 9999), occ = num("occ", 0, 100), ota = num("ota", 0, 100), comm = num("comm", 0, 40), move = num("move", 0, 80);
     var r = work(rooms, rate, occ, ota, comm, move);
-    state.rate = rate; state.comm = comm; state.commission = r.commission;
+    state.rate = rate; state.comm = comm; state.commission = r.commission; state.exact = r.exact;
     var before = state.n, c = assign(rooms, occ, ota, move);
     if (state.n !== before || !geo) layout();
     $("nDirect").textContent = fmt.format(Math.round(c.direct * state.unit));
@@ -242,9 +245,9 @@
     $("perRoom").textContent = "$" + fmt.format(Math.round(rate * comm / 100));
     $("moveOut").textContent = move + "%";
     $("move").style.setProperty("--fill", (move / 80 * 100) + "%");
-    $("was").textContent = move > 0 ? "OTA commission falls from $" + fmt.format(r100(r.commission)) + " to $" + fmt.format(r100(r.after)) + "." : "You pay $" + fmt.format(r100(r.commission)) + " a year in OTA commission. Drag to change that.";
+    $("was").textContent = move > 0 ? "OTA commission falls from $" + fmt.format(r.commission) + " to $" + fmt.format(r.after) + "." : "You pay $" + fmt.format(r.commission) + " a year in OTA commission. Drag to change that.";
     $("revenue").textContent = "$" + fmt.format(r100(r.revenue));
-    $("pillFig").textContent = "$" + fmt.format(r100(r.commission));
+    $("pillFig").textContent = "$" + fmt.format(r.commission);
     $("scaleNote").textContent = state.unit > 1.01 ? "Each window stands for about " + state.unit.toFixed(1) + " rooms." : "";
     if (instant) { shown = r.kept; paintKept(r.kept); settle(true); draw(0); } else tween(r.kept);
     refreshAgenda();
@@ -297,10 +300,10 @@
       body: "When we began, 90% of all reservations came through third-party platforms. That left the lodge exposed to heavy commission fees, with little control over its guest relationships.",
       tags: ["Viral content", "Paid media", "Conversion optimisation"],
       stats: [["80<em>%+</em>", "Direct booking rate"], ["2<em>M+</em>", "Total digital views"], ["13<em>%</em>", "Ad click-through rate"], ["<em>+</em>67<em>%</em>", "Time on booking page"]] },
-    { place: "Ultra-luxury private island, Seychelles", short: "From hidden gem to market leader with a full-funnel digital strategy",
+    { place: "Ultra-luxury private island, Seychelles", short: "From hidden gem to market leader with a full-funnel digital strategy", figs: "+114% active users, +36% organic traffic, 7,200+ Google Ads sessions",
       tags: ["Full-funnel strategy", "Google Ads", "Meta Ads", "SEO and content"],
       stats: [["<em>+</em>114<em>%</em>", "Active user growth"], ["<em>+</em>36<em>%</em>", "Organic traffic growth"], ["7,200<em>+</em>", "Google Ads sessions"]] },
-    { place: "Event rental, Gauteng, South Africa", short: "A growth engine that outperformed at every stage",
+    { place: "Event rental, Gauteng, South Africa", short: "A growth engine that outperformed at every stage", figs: "100% year-on-year traffic growth, 120+ qualified leads",
       tags: ["Paid search", "Lead generation", "Conversion optimisation"],
       stats: [["100<em>%</em>", "Year-on-year traffic growth"], ["120<em>+</em>", "Qualified leads"], ["15.5<em>%</em>", "Top ad click-through rate"]] }
   ];
@@ -325,7 +328,7 @@
   }
   function statsHTML(c) { return "<div class='stats'>" + c.stats.map(function (x) { return "<div class='stat'><b>" + x[0] + "</b><span>" + x[1] + "</span></div>"; }).join("") + "</div>"; }
   function tagsHTML(c) { return "<div class='tags'>" + c.tags.map(function (t) { return "<span>" + t + "</span>"; }).join("") + "</div>"; }
-  $("caseTabs").innerHTML = CASES.map(function (c, j) { return "<button class='case-tab' role='tab' type='button' data-i='" + j + "' aria-selected='" + (j === 0) + "'><span class='place'>" + c.place + "</span><span class='t'>" + c.short + "</span></button>"; }).join("");
+  $("caseTabs").innerHTML = CASES.map(function (c, j) { return "<button class='case-tab' role='tab' type='button' data-i='" + j + "' aria-selected='" + (j === 0) + "'><span class='place'>" + c.place + "</span><span class='t'>" + c.short + "</span>" + (c.figs ? "<span class='figs'>" + c.figs + "</span>" : "") + "</button>"; }).join("");
   function showCase(j) {
     var c = CASES[j], tabs = $("caseTabs").children;
     for (var k = 0; k < tabs.length; k++) tabs[k].setAttribute("aria-selected", k === j ? "true" : "false");
@@ -600,10 +603,14 @@
   }
   $("days").addEventListener("click", syncTimes);
   fetch("/api/booking-days", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (x) { showDays(x.days); }).catch(function () { showDays([]); });
+  /* The problems and the calculator are on the homepage only. Other pages ask in the visitor's own words (#rvNote). */
+  var ONHOME = !!document.getElementById("rooms");
+  if (ONHOME) { $("agendaBox").className = "agenda"; $("agendaBox").innerHTML = "<span class='k'>On the agenda</span><ul id='agenda'></ul>"; }
   function agendaItems() {
-    var f = flagged(), out = document.getElementById("rooms") ? ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the calculator above</li>"] : [];
+    if (!ONHOME) return "";
+    var f = flagged(), out = ["<li>$" + fmt.format(state.commission || 0) + " a year in OTA commission, from the calculator above</li>"];
     if (f.length) out.push("<li>" + f.length + (f.length === 1 ? " problem" : " problems") + " you ticked: " + f.join(". ") + "</li>");
-    else out.push("<li class=\"empty\">The problems you tick on the homepage will appear here.</li>");
+    else out.push("<li class=\"empty\">Tick problems on the homepage and they are added here</li>");
     return out.join("");
   }
   function refreshAgenda() { if ($("agenda")) $("agenda").innerHTML = agendaItems(); }
@@ -617,7 +624,7 @@
       var dd = DAYS[picked("days")], tt = picked("times");
       if (!dd || !tt) { $("rvErr").textContent = "Please choose a day and a time."; return; }
       var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending";
-      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ date: dd.date, time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), calculator: calcFigure(), page: location.pathname, company_site: $("rvHp").value }) })
+      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ date: dd.date, time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), note: ($("rvNote").value || "").trim(), calculator: calcFigure(), page: location.pathname, company_site: $("rvHp").value }) })
         .then(function (r) {
           if (r.status === 409) return r.json().then(function (x) { btn.disabled = false; btn.textContent = label; showDays(x.days); $("rvErr").textContent = x.error; });
           if (!r.ok) throw 0;
@@ -872,7 +879,7 @@
   ocCalc();
 
   function calcFigure() {
-    if (document.getElementById("rooms")) return { from: "Homepage calculator", commission: "$" + fmt.format(r100(state.commission || 0)) + " a year", rooms: String(num("rooms", 1, 999)), rate: "$" + num("rate", 0, 9999), occupancy: num("occ", 0, 100) + "%", otaShare: num("ota", 0, 100) + "%" };
+    if (document.getElementById("rooms")) return { from: "Homepage calculator", commission: "$" + fmt.format(state.commission || 0) + " a year", rooms: String(num("rooms", 1, 999)), rate: "$" + num("rate", 0, 9999), occupancy: num("occ", 0, 100) + "%", otaShare: num("ota", 0, 100) + "%" };
     if (document.getElementById("ocRooms")) return { from: "OTA commission calculator", commission: $("ocBig").textContent + " a year", rooms: $("ocRooms").value, rate: $("ocCur").value + $("ocRate").value, occupancy: $("ocOcc").value + "%", otaShare: $("ocShare").value + "%", platforms: PLAT.filter(function (p, j) { return ocOn[j]; }).map(function (p) { return p[0]; }).join(", ") };
     return null;
   }
@@ -993,7 +1000,7 @@
   function tick() {
     if (current !== "home" || document.hidden) return;
     var d = new Date(), secs = d.getHours() * 3600 + d.getMinutes() * 60 + d.getSeconds() + d.getMilliseconds() / 1000;
-    $("liveFig").textContent = "$" + money2.format((state.commission || 0) / 365 * secs / 86400);
+    $("liveFig").textContent = "$" + money2.format((state.exact || 0) / 365 * secs / 86400);
   }
   
 

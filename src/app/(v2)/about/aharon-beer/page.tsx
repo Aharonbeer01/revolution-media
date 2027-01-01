@@ -7,7 +7,7 @@ import { SITE_URL } from "@/lib/constants";
 
 export const revalidate = 3600;
 
-export const metadata = pageMeta(AUTHOR.path);
+export const metadata = { ...pageMeta(AUTHOR.path), authors: [{ name: AUTHOR.name }] };
 
 export default async function AuthorPage() {
   const posts = await getPosts();
