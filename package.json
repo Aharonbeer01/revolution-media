@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/booking/check-dates.mjs",
     "build": "next build",
+    "test:booking": "node scripts/booking/test-dates.mjs",
     "start": "next start",
     "lint": "eslint"
   },

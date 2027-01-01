@@ -182,11 +182,7 @@ export function Footer() {
               <EmailLink email={BUSINESS.email} className="hover:text-gold" />
             </p>
             <p className="mt-1 text-sm text-soft-white/60">
-              WhatsApp call:{" "}
-              <a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-gold">{BUSINESS.whatsapp}</a>
-            </p>
-            <p className="mt-1 text-sm text-soft-white/60">
-              WhatsApp:{" "}
+              WhatsApp (calls and messages):{" "}
               <a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" className="hover:text-gold">{BUSINESS.whatsapp}</a>
             </p>
             <address className="mt-4 text-sm not-italic text-soft-white/60">

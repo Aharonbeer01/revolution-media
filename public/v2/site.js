@@ -574,22 +574,32 @@
   });
 
   /* ---------- reservation card ---------- */
-  var DAYS = [], d = new Date();
-  while (DAYS.length < 5) { d.setDate(d.getDate() + 1); if (d.getDay() !== 0 && d.getDay() !== 6) DAYS.push(new Date(d)); }
-  var dayFmt = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short" });
-  var longFmt = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long" });
-  $("days").innerHTML = DAYS.map(function (x, j) { return "<button type=\"button\" aria-pressed=\"" + (j === 0) + "\" data-v=\"" + j + "\">" + dayFmt.format(x).replace(",", "") + "</button>"; }).join("");
+  /* The server works out the days, in Johannesburg time (src/lib/booking-days.ts). */
+  var DAYS = [], WA = "<a href=\"https://wa.me/27688161597\" target=\"_blank\" rel=\"noopener\">message us on WhatsApp</a>";
+  function showDays(list) {
+    var form = $("resvForm"), was = DAYS[picked("days")];
+    DAYS = Array.isArray(list) ? list : [];
+    form.classList.toggle("ready", !!DAYS.length); form.classList.toggle("failed", !DAYS.length);
+    $("days").removeAttribute("aria-busy"); $("daysNote").textContent = "";
+    if (!DAYS.length) return;
+    var on = 0; DAYS.forEach(function (x, j) { if (was && x.date === was.date) on = j; });
+    $("days").innerHTML = DAYS.map(function (x, j) { return "<button type=\"button\" aria-pressed=\"" + (j === on) + "\" data-v=\"" + j + "\">" + x.label + "</button>"; }).join("");
+    form.querySelector("button[type=submit]").disabled = false;
+    syncTimes();
+  }
+  function picked(id) { var b = $(id).querySelector("[aria-pressed=true]"); return b ? b.dataset.v : ""; }
   ["days", "times"].forEach(function (id) {
     $(id).addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; var all = $(id).querySelectorAll("button"); for (var j = 0; j < all.length; j++) all[j].setAttribute("aria-pressed", all[j] === b ? "true" : "false"); });
   });
   /* no Friday afternoons: we are offline from Friday evening */
   function syncTimes() {
-    var sel = $("days").querySelector("[aria-pressed=true]"), fri = !!sel && DAYS[+sel.dataset.v].getDay() === 5;
+    var day = DAYS[picked("days")], fri = !!day && !day.afternoon;
     var aft = $("times").querySelector("[data-v=afternoon]"), mor = $("times").querySelector("[data-v=morning]");
     aft.disabled = fri; aft.title = fri ? "Not available on Fridays" : "";
     if (fri && aft.getAttribute("aria-pressed") === "true") { aft.setAttribute("aria-pressed", "false"); mor.setAttribute("aria-pressed", "true"); }
   }
-  $("days").addEventListener("click", syncTimes); syncTimes();
+  $("days").addEventListener("click", syncTimes);
+  fetch("/api/booking-days", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (x) { showDays(x.days); }).catch(function () { showDays([]); });
   function agendaItems() {
     var f = flagged(), out = document.getElementById("rooms") ? ["<li>$" + fmt.format(r100(state.commission || 0)) + " a year in OTA commission, from the calculator above</li>"] : [];
     if (f.length) out.push("<li>" + f.length + (f.length === 1 ? " problem" : " problems") + " you ticked: " + f.join(". ") + "</li>");
@@ -604,16 +614,20 @@
       $("rvErr").textContent = ""; $("rvEmail").removeAttribute("aria-invalid"); $("rvName").removeAttribute("aria-invalid");
       if (!nm) { $("rvName").setAttribute("aria-invalid", "true"); $("rvErr").textContent = "Add your name so we know who to expect."; $("rvName").focus(); return; }
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { $("rvEmail").setAttribute("aria-invalid", "true"); $("rvErr").textContent = em ? "That email address looks incomplete." : "Add an email so we can confirm the time."; $("rvEmail").focus(); return; }
-      var dd = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], tt = $("times").querySelector("[aria-pressed=true]").dataset.v;
+      var dd = DAYS[picked("days")], tt = picked("times");
+      if (!dd || !tt) { $("rvErr").textContent = "Please choose a day and a time."; return; }
       var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending";
-      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ day: longFmt.format(dd).replace(",", ""), time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), calculator: calcFigure(), page: location.pathname, company_site: $("rvHp").value }) })
-        .then(function (r) { if (!r.ok) throw 0; btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true })); })
-        .catch(function () { btn.disabled = false; btn.textContent = label; $("rvErr").textContent = "That did not send. Please email info@revolutionmedia.agency and we will reply from there."; });
+      fetch("/api/discovery-call", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ date: dd.date, time: tt, timezone: TZ || "", propertyType: $("ptype").value, propertyName: $("rvProp").value.trim(), name: nm, email: em, problems: flagged(), calculator: calcFigure(), page: location.pathname, company_site: $("rvHp").value }) })
+        .then(function (r) {
+          if (r.status === 409) return r.json().then(function (x) { btn.disabled = false; btn.textContent = label; showDays(x.days); $("rvErr").textContent = x.error; });
+          if (!r.ok) throw 0;
+          btn.disabled = false; btn.textContent = label; form._ok = 1; form.dispatchEvent(new Event("submit", { cancelable: true }));
+        })
+        .catch(function () { btn.disabled = false; btn.textContent = label; $("rvErr").innerHTML = "That did not send. Please " + WA + " to book a time."; });
       return;
     }
     this._ok = 0;
-    var day = DAYS[+$("days").querySelector("[aria-pressed=true]").dataset.v], time = $("times").querySelector("[aria-pressed=true]").dataset.v;
-    $("doneWhen").textContent = longFmt.format(day).replace(",", "") + ", " + time + (TZ ? " (" + TZ + ")" : "");
+    $("doneWhen").textContent = DAYS[picked("days")].long + ", " + picked("times") + " (Johannesburg time)";
     $("doneList").innerHTML = "<li>" + $("ptype").value + "</li>" + agendaItems().replace(/<li class="empty">.*?<\/li>/, "");
     $("resvForm").hidden = true; $("resvDone").hidden = false; $("resvBack").focus();
   });
@@ -1161,7 +1175,6 @@
   menu.querySelector(".menu-list").addEventListener("pointerover", function (e) { var a = e.target.closest("a"); if (a) mD.textContent = a.dataset.d; });
   menu.querySelector(".menu-list").addEventListener("focusin", function (e) { var a = e.target.closest("a"); if (a) mD.textContent = a.dataset.d; });
   var TZ = ""; try { TZ = (Intl.DateTimeFormat().resolvedOptions().timeZone || "").replace(/_/g, " "); } catch (err) {}
-  $("tz").textContent = TZ ? "This is a request, not a booking. Times are in your time zone (" + TZ + "), and we confirm the exact time by email." : "This is a request, not a booking. We confirm the exact time by email, in your time zone.";
   $("resvOpen").addEventListener("click", function () { $("book").classList.add("open"); var f = document.querySelector("#days button"); if (f) f.focus({ preventScroll: true }); });
 
   /* ---------- mock links ---------- */
