@@ -69,11 +69,8 @@ export function postRow(x: RmaPost) {
 const pick = (posts: RmaPost[], slugs: string[] = []) =>
   slugs.map((s) => posts.find((p) => p.path === `/blog/${s}`)).filter((p): p is RmaPost => !!p);
 
-/** Homepage "From the blog": the picks, topped up with the newest posts. */
-export function homePosts(posts: RmaPost[]) {
-  const chosen = pick(posts, picks.home);
-  return chosen.concat(posts.filter((p) => !chosen.includes(p))).slice(0, 3);
-}
+/** Homepage "From the blog": always the three newest posts. */
+export const homePosts = (posts: RmaPost[]) => posts.slice(0, 3);
 
 /** Puts a service page's matching guides in its "Related" list, ahead of the services. */
 export function withGuides(html: string, service: string, posts: RmaPost[]) {

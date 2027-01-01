@@ -1,11 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
-import { sendNotificationEmail } from "@/lib/email";
+import { BOOKING_EMAILS, sendNotificationEmail } from "@/lib/email";
 import { rateLimited, TOO_MANY } from "@/lib/rate-limit";
 import { bookingDays, checkBooking } from "@/lib/booking-days";
 
 /*
  * Discovery call requests from the booking card on every rebuilt page.
- * Emails the agency inbox; nothing is stored. The request includes what the
+ * Emails the owner and the agency inbox; nothing is stored. The request includes what the
  * visitor chose in the card, the problems they ticked and, when the page has a
  * calculator, the figures they worked out.
  */
@@ -45,6 +45,7 @@ export async function POST(request: NextRequest) {
     const problems = Array.isArray(b.problems) ? b.problems.map((p: unknown) => str(p, 120)).filter(Boolean).slice(0, 6) : [];
 
     const sent = await sendNotificationEmail({
+      to: BOOKING_EMAILS,
       subject: `Discovery call request: ${when} - Revolution Media`,
       body: [
         "A discovery call has been requested on the website.",

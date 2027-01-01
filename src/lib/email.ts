@@ -1,8 +1,11 @@
 const NOTIFY_EMAIL = "info@revolutionmedia.agency";
+/** Booking requests go straight to the owner, with a copy to info@. Server only: visitors never see it. */
+export const BOOKING_EMAILS = ["aharon@revolutionmedia.agency", NOTIFY_EMAIL];
 
 interface EmailPayload {
   subject: string;
   body: string;
+  to?: string[];
 }
 
 interface HtmlEmailPayload {
@@ -14,11 +17,11 @@ interface HtmlEmailPayload {
 /**
  * Send a plain-text notification email to admin via Resend.
  */
-export async function sendNotificationEmail({ subject, body }: EmailPayload) {
+export async function sendNotificationEmail({ subject, body, to = [NOTIFY_EMAIL] }: EmailPayload) {
   const apiKey = process.env.RESEND_API_KEY;
 
   if (!apiKey) {
-    console.log(`[Email Preview] To: ${NOTIFY_EMAIL}`);
+    console.log(`[Email Preview] To: ${to.join(", ")}`);
     console.log(`[Email Preview] Subject: ${subject}`);
     console.log(`[Email Preview] Body:\n${body}`);
     console.log("[Email Preview] Set RESEND_API_KEY to send real emails.");
@@ -33,7 +36,7 @@ export async function sendNotificationEmail({ subject, body }: EmailPayload) {
     },
     body: JSON.stringify({
       from: "Revolution Media <notifications@revolutionmedia.agency>",
-      to: [NOTIFY_EMAIL],
+      to,
       subject,
       text: body,
     }),

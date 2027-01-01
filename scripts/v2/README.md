@@ -41,7 +41,7 @@ Then `npm run build` and check the pages. Do not edit the generated files by han
 
 ## Hand-picked guides
 
-`src/v2/guide-picks.json` chooses the homepage "From the blog" posts and the guides on each service page. The server fills them in from Sanity and site.js leaves them alone. Reading paths live in both `src/v2/blog-data.json` and `PATHS` in site.js; change them together.
+`src/v2/guide-picks.json` chooses the guides on each service page. The homepage "From the blog" always shows the three newest posts. The server fills both in from Sanity and site.js leaves them alone. Reading paths live in both `src/v2/blog-data.json` and `PATHS` in site.js; change them together.
 
 `scripts/seo/phase-2-links.json` records the internal links added to post bodies on 28 December 2026, published to Sanity with `publish-phase-2-links.mjs`.
 
@@ -49,4 +49,4 @@ Then `npm run build` and check the pages. Do not edit the generated files by han
 
 ## Booking form days
 
-`src/config/booking-days.ts` is the one place to block days off and keep the public holidays. `src/lib/booking-days.ts` works out the days in Johannesburg time; `/api/booking-days` gives them to the form when a page opens, and `/api/discovery-call` checks each request against the same list. `node scripts/booking/test-dates.mjs --list` tests it. `scripts/booking/check-dates.mjs` runs before every build: a mistyped date stops the build, and it warns from 120 days before the holiday list runs out.
+`src/config/booking-days.ts` is the one place to block days off and keep the public and Jewish holidays. `src/lib/booking-days.ts` works out the days in Johannesburg time; `/api/booking-days` gives them to the form when a page opens, and `/api/discovery-call` checks each request against the same list. `node scripts/booking/test-dates.mjs --list` tests it. `scripts/booking/check-dates.mjs` runs before every build: a mistyped date stops the build, and it warns from 120 days before the holiday list runs out.

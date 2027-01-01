@@ -12,6 +12,24 @@ export const BLOCKED = [
 ];
 
 /*
+ * Jewish holidays, blocked at the owner's request on 1 January 2027. Same format
+ * as BLOCKED. Dates are the daytime dates, from the Hebrew calendar, as kept
+ * outside Israel. The day before Pesach, Shavuot, Rosh Hashanah, Yom Kippur and
+ * Sukkot is blocked too, because the holiday starts that evening.
+ */
+export const JEWISH_HOLIDAYS = [
+  { from: "2027-03-23", to: "2027-03-23", why: "Purim" },
+  { from: "2027-04-21", to: "2027-04-29", why: "Pesach, with the day before and the middle days" },
+  { from: "2027-06-10", to: "2027-06-12", why: "Shavuot, with the day before" },
+  { from: "2027-08-12", to: "2027-08-12", why: "Tisha B'Av" },
+  { from: "2027-10-01", to: "2027-10-03", why: "Rosh Hashanah, with the day before" },
+  { from: "2027-10-10", to: "2027-10-11", why: "Yom Kippur, with the day before" },
+  { from: "2027-10-15", to: "2027-10-24", why: "Sukkot to Simchat Torah, with the day before and the middle days" },
+  { from: "2027-12-25", to: "2028-01-01", why: "Chanukah" },
+  { from: "2028-03-12", to: "2028-03-12", why: "Purim" },
+];
+
+/*
  * South African public holidays.
  * 2027: https://www.gov.za/about-sa/public-holidays, checked 31 December 2026.
  * When a holiday falls on a Sunday, the Monday after it is one too (Public
@@ -39,9 +57,10 @@ export const PUBLIC_HOLIDAYS = [
 ];
 
 /*
- * The last day this list is complete for. The form never offers a later day.
+ * The last day both holiday lists are complete for. The form never offers a later day.
  * gov.za had not published 2028 when this was written. The Act fixes New Year's
  * Day and 21 March, and no holiday falls between them, so the list holds up to
- * 20 March 2028. Move this on when the next year's holidays are added.
+ * 20 March 2028. Move this on when the next year's
+ * public and Jewish holidays are added.
  */
 export const HOLIDAYS_KNOWN_TO = "2028-03-20";

@@ -1,4 +1,4 @@
-import { BLOCKED, HOLIDAYS_KNOWN_TO, PUBLIC_HOLIDAYS } from "../config/booking-days.ts";
+import { BLOCKED, HOLIDAYS_KNOWN_TO, JEWISH_HOLIDAYS, PUBLIC_HOLIDAYS } from "../config/booking-days.ts";
 
 /*
  * The days the discovery call form offers. Worked out on the server when a
@@ -13,7 +13,7 @@ export type BookingConfig = {
 };
 export type BookingDay = { date: string; label: string; long: string; afternoon: boolean };
 
-const CONFIG: BookingConfig = { blocked: BLOCKED, holidays: PUBLIC_HOLIDAYS, knownTo: HOLIDAYS_KNOWN_TO };
+const CONFIG: BookingConfig = { blocked: [...BLOCKED, ...JEWISH_HOLIDAYS], holidays: PUBLIC_HOLIDAYS, knownTo: HOLIDAYS_KNOWN_TO };
 const HOW_MANY = 10;
 
 /** Today in Johannesburg, as 2027-01-11. */
